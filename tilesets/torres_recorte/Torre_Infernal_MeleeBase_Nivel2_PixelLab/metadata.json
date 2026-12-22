@@ -1,0 +1,36 @@
+{
+  "group_id": "577ded2d-1cbf-4cb0-b4a2-39ecbc90a955",
+  "states": [
+    {
+      "character": {
+        "id": "6e648725-27d3-4984-83dc-bf6a09c70e98",
+        "name": "Idle",
+        "prompt": "Brand-new independent tower character; create from text only, with NO image reference and NOT as a state of another character. Archetype BASE (melee_base): compact upright short-range tower with a solid foot and no legs or hole underneath; simple Level 1 form, visible art about 32-34 px tall and at most 24 px wide within the 48x48 canvas, leaving at least 4 px clear margin. Concept: A small upright black-iron bell shrine with a glowing ember core visible through one vertical opening; one short horned cap and a sturdy foot. Keep it an early Level 1 build with room for later upgrades, not ornate or oversized. Infernal visual identity: soot-black metal and basalt, ember orange and molten red, bone-white details, ominous runic cuts. Low top-down pixel art, crisp readable 8-direction sprite, transparent background, no ground, no base plate, no baked shadow, no text.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-09-15T06:02:06.321411+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-09-15T17:16:12.498812"
+}

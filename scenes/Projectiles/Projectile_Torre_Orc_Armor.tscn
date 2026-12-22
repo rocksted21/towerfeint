@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dyqa3pe6e6ldn"]
+
+[ext_resource type="TileSet" uid="uid://jiy81ofylx4p" path="res://tilesets/Armor_Weapons.tres" id="1_shared"]
+[ext_resource type="Script" uid="uid://crxxe7roacls3" path="res://scenes/Projectiles/projectile_skin_by_level.gd" id="2_shared"]
+
+[node name="ProjectileTorreOrcArmor" type="Node2D" unique_id=385634929]
+script = ExtResource("2_shared")
+
+[node name="corpo" type="TileMapLayer" parent="." unique_id=559260518]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 2, 0, 22, 0, 2, 0, 0, 0)
+tile_set = ExtResource("1_shared")
+
+[node name="cabeca" type="TileMapLayer" parent="." unique_id=1185247318]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 2, 0, 20, 0, 2, 0, 0, 0)
+tile_set = ExtResource("1_shared")

@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c0hitslm1elit"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://jnpho5pgdm14" path="res://FX/kenney_particle_pack/PNG (Transparent)/circle_01.png" id="2_tex_bubble"]
+[ext_resource type="Texture2D" uid="uid://bunqtuffaoppw" path="res://FX/kenney_particle_pack/PNG (Transparent)/smoke_03.png" id="3_2dil4"]
+
+[sub_resource type="Curve" id="Curve_slimebubble"]
+_data = [Vector2(0, 0.2), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_slimebubble"]
+offsets = PackedFloat32Array(0.33760685, 1)
+colors = PackedColorArray(0.54901963, 0.9490196, 0.2509804, 0.9137255, 0.55, 0.95, 0.25, 0)
+
+[sub_resource type="Gradient" id="Gradient_slimespark"]
+colors = PackedColorArray(0.4, 0.9, 0.15, 1, 0.3, 0.75, 0.1, 0)
+
+[node name="Hit" type="Node2D" unique_id=959947811]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Bolha" type="CPUParticles2D" parent="." unique_id=606884210]
+z_index = 1
+emitting = false
+amount = 1
+texture = ExtResource("2_tex_bubble")
+lifetime = 0.4
+one_shot = true
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.25
+scale_amount_max = 0.25
+scale_amount_curve = SubResource("Curve_slimebubble")
+color = Color(0.54901963, 0.9490196, 0.2509804, 1)
+color_ramp = SubResource("Gradient_slimebubble")
+
+[node name="Respingo" type="CPUParticles2D" parent="." unique_id=94780547]
+z_index = 1
+emitting = false
+amount = 4
+texture = ExtResource("3_2dil4")
+lifetime = 0.2
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 90.0
+scale_amount_min = 0.07
+scale_amount_max = 0.1
+color = Color(0.4, 0.9, 0.15, 1)
+color_ramp = SubResource("Gradient_slimespark")

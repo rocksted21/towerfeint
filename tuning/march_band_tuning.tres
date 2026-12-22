@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MarchBandTuning" format=3 uid="uid://bgcjhqpxms632"]
+
+[ext_resource type="Script" uid="uid://mqt5fdfihesn" path="res://scripts/troops/march_band_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+north = 0.07
+south = 0.9
+sub_lane_offset = 0.1
+midfield_gap_fraction = 0.14
+sibling_spread = 0.0

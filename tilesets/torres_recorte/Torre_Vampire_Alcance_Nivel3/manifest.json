@@ -1,0 +1,132 @@
+{
+	"layers": [
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 44,
+						"y": 34
+					},
+					"cell": {
+						"x": -1,
+						"y": 0
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": 8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Vampire_Alcance_Nivel3/tile_001.png",
+					"region_size": {
+						"x": 32,
+						"y": 48
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 8,
+						"y": 16
+					}
+				},
+				{
+					"atlas_coords": {
+						"x": 44,
+						"y": 34
+					},
+					"cell": {
+						"x": 2,
+						"y": 0
+					},
+					"local_pos": {
+						"x": 40.0,
+						"y": 8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Vampire_Alcance_Nivel3/tile_001.png",
+					"region_size": {
+						"x": 32,
+						"y": 48
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 8,
+						"y": 16
+					}
+				}
+			],
+			"name": "Nivel3",
+			"path": "torre1/Nivel3",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 9,
+						"y": 2
+					},
+					"cell": {
+						"x": -1,
+						"y": -2
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Vampire_Alcance_Nivel3/tile_002.png",
+					"region_size": {
+						"x": 48,
+						"y": 32
+					},
+					"source_id": 2,
+					"texture_origin": {
+						"x": -8,
+						"y": 8
+					}
+				},
+				{
+					"atlas_coords": {
+						"x": 11,
+						"y": 7
+					},
+					"cell": {
+						"x": 1,
+						"y": -2
+					},
+					"local_pos": {
+						"x": 24.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Vampire_Alcance_Nivel3/tile_003.png",
+					"region_size": {
+						"x": 32,
+						"y": 48
+					},
+					"source_id": 2,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "Nivel5",
+			"path": "torre1/Nivel3/Nivel5",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "torre1/Nivel3",
+	"scene": "res://scenes/torres/Torre_Vampire_Alcance.tscn"
+}

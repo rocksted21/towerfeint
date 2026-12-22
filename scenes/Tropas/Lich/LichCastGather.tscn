@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3]
+
+; Reunindo Chamas do Lich — reescrito 2026-08-27 (pedido do usuário: "não
+; ficou bom, não é pra usar textura, use quadradinhos simples... existe um
+; jeito de fazer as partículas vir de fora pra dentro"). Sem textura
+; nenhuma (CPUParticles2D sem `texture` desenha um quadradinho sólido —
+; exatamente o pedido) e o "vem de fora pra dentro" é `radial_accel`
+; NEGATIVO: puxa cada partícula em direção ao CENTRO do emissor ao longo
+; da vida dela, em vez de só afastar (que é o padrão positivo de qualquer
+; explosão). Nasce numa borda (emission_sphere_radius) e converge sozinha
+; pro meio, mais um giro leve (orbit_velocity) pra não parecer que cai em
+; linha reta.
+
+[ext_resource type="Script" path="res://scenes/Tropas/Lich/lich_cast_gather.gd" id="1_script"]
+
+[sub_resource type="Gradient" id="Gradient_gather"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.95, 0.6, 1, 1, 0.55, 0.12, 1, 0.7, 0.15, 0.02, 0.9)
+
+[node name="LichCastGather" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Swirl" type="CPUParticles2D" parent="."]
+position = Vector2(0, -6)
+amount = 10
+lifetime = 0.7
+randomness = 0.3
+emission_shape = 1
+emission_sphere_radius = 18.0
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 6.0
+radial_accel_min = -70.0
+radial_accel_max = -45.0
+orbit_velocity_min = 1.2
+orbit_velocity_max = 1.8
+scale_amount_min = 2.0
+scale_amount_max = 3.5
+color_ramp = SubResource("Gradient_gather")

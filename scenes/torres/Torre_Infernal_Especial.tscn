@@ -1,0 +1,54 @@
+[gd_scene format=4 uid="uid://dsq4jglp8vss2"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ch4gp4dm3m2rv" path="res://scenes/Projectiles/Projectile_Infernal_Especial.tscn" id="2_ejjif"]
+[ext_resource type="TileSet" uid="uid://cymkpf361gyhx" path="res://tilesets/Crpita.tres" id="5_v022s"]
+[ext_resource type="Texture2D" uid="uid://6nctaeixwwdl" path="res://tilesets/torres_recorte/Torre_Infernal_Especial_Nivel1/tile_001.png" id="6_t1"]
+[ext_resource type="Script" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="TorreInfernalEspecial" type="Node2D" unique_id=496661188]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "InfernalEspecial"
+level_1_projectile_scene = ExtResource("2_ejjif")
+level_2_projectile_scene = ExtResource("2_ejjif")
+level_3_projectile_scene = ExtResource("2_ejjif")
+
+[node name="torre1" type="Node2D" parent="." unique_id=1609062620]
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=714161280]
+position = Vector2(-30, -3)
+
+[node name="t1" type="Sprite2D" parent="torre1/Nivel1" unique_id=1583947229]
+position = Vector2(-8, -56)
+texture = ExtResource("6_t1")
+centered = false
+
+[node name="tiro1" type="Area2D" parent="torre1/Nivel1" unique_id=563308324]
+position = Vector2(5, -3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/tiro1" unique_id=602959977]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="tiro3" type="Area2D" parent="torre1/Nivel1" unique_id=808156762]
+position = Vector2(30, -36)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/tiro3" unique_id=1210382720]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="tiro5" type="Area2D" parent="torre1/Nivel1" unique_id=1014171674]
+position = Vector2(56, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/tiro5" unique_id=1199164338]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="revive" type="Area2D" parent="torre1/Nivel1" unique_id=1158615883]
+position = Vector2(29, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/revive" unique_id=1008229951]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="."]
+script = ExtResource("bar_guide")

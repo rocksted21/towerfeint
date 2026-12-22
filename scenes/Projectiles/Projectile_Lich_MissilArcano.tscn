@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://csux0ngiiso0o"]
+
+[ext_resource type="Texture2D" uid="uid://mvhu8tkdppgs" path="res://tilesets/enemys/lich-character-sprites/Tiled_files/Fire.png" id="1_ikqaj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7iie1"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(0, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5m2xw"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(48, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5lxlo"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(96, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rgq6j"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(144, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1cqj4"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(192, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vf7ro"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(240, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ollv7"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(288, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jawno"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(336, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vbf0v"]
+atlas = ExtResource("1_ikqaj")
+region = Rect2(384, 144, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lich_missile"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7iie1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5m2xw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5lxlo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rgq6j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1cqj4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vf7ro")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ollv7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jawno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vbf0v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="ProjectileLichMissilArcano" type="Node2D" unique_id=1486193961]
+
+[node name="Core" type="CPUParticles2D" parent="." unique_id=1223203670]
+amount = 6
+lifetime = 0.16
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 16.0
+scale_amount_min = 6.0
+scale_amount_max = 9.0
+color = Color(0.45, 0.85, 0.9, 1)
+
+[node name="Trail" type="CPUParticles2D" parent="." unique_id=4620593]
+amount = 10
+lifetime = 0.28
+direction = Vector2(-1, 0)
+spread = 20.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 40.0
+initial_velocity_max = 76.0
+scale_amount_max = 2.0
+color = Color(0.5, 0.85, 0.95, 0.8)
+
+[node name="MissilArcano" type="AnimatedSprite2D" parent="." unique_id=1659988785]
+position = Vector2(2, 6)
+sprite_frames = SubResource("SpriteFrames_lich_missile")
+autoplay = "default"
+frame_progress = 0.1298501

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CrystalShopTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/shop/crystal_shop_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+product_ids = PackedStringArray("cristais_p", "cristais_m", "cristais_g", "cristais_gg")
+crystal_amounts = PackedInt32Array(500, 1100, 2400, 6500)
+badges = PackedStringArray("", "+10%", "+20%", "+30%")
+fake_in_editor = true
+fake_prices = PackedStringArray("R$ 4,99", "R$ 9,99", "R$ 19,99", "R$ 49,99")

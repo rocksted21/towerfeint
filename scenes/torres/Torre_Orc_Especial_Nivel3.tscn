@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://du2tih27wqvwa"]
+
+[ext_resource type="Texture2D" uid="uid://dvuch7apd8mhn" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel3/tile_003.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://mvj31lfint44" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel3/tile_004.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://p3c6btjyotwm" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel3/tile_005.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://xuelx03p3ah3" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel3/tile_006.png" id="6"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="Curve2D" id="Curve2D_skpy6"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 14, -66, 159, 0, -12, -4, 9, -66, 205, 10, -6, -9, 0, -88, 220, 9, 0, 3, -10, -120, 220, -4, 13, 0, 0, -112, 189)
+}
+point_count = 5
+
+[sub_resource type="Curve2D" id="Curve2D_33gby"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 14, -158, 159, 0, -12, 4, 9, -158, 205, -10, -6, 9, 0, -136, 220, -9, 0, -3, -10, -104, 220, 4, 13, 0, 0, -112, 189)
+}
+point_count = 5
+
+[node name="Nivel3" type="Node2D" unique_id=723758882]
+
+[node name="obj_atras2" type="Node2D" parent="." unique_id=52589485]
+position = Vector2(2, -21)
+
+[node name="t3" type="Sprite2D" parent="obj_atras2" unique_id=1018295656]
+visible = false
+position = Vector2(24, -24)
+texture = ExtResource("3")
+centered = false
+
+[node name="t4" type="Sprite2D" parent="obj_atras2" unique_id=1242490641]
+visible = false
+position = Vector2(-33, -10)
+texture = ExtResource("4")
+centered = false
+
+[node name="Nivel3" type="Node2D" parent="." unique_id=1374795568]
+position = Vector2(-32, -35)
+
+[node name="t6" type="Sprite2D" parent="Nivel3" unique_id=1068725468]
+position = Vector2(-16, -56)
+texture = ExtResource("6")
+centered = false
+
+[node name="t5" type="Sprite2D" parent="Nivel3" unique_id=1409283241]
+position = Vector2(-16, 24)
+texture = ExtResource("5")
+centered = false
+
+[node name="trilha_cave_direita" type="Path2D" parent="." unique_id=1889683053]
+position = Vector2(114, -214)
+curve = SubResource("Curve2D_skpy6")
+
+[node name="trilha_cave_esquerda" type="Path2D" parent="." unique_id=1351256706]
+position = Vector2(114, -214)
+curve = SubResource("Curve2D_33gby")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=935238402]
+z_index = 100
+z_as_relative = false
+position = Vector2(0, -48)
+script = ExtResource("bar_guide")
+use_custom_bar_offset = true
+custom_bar_offset = Vector2(0, -48)

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="OrcBruteSwingTuning" format=3]
+
+[ext_resource type="Script" uid="uid://be1cuhg6kwcme" path="res://scripts/effects/orc_brute_swing_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+sprite_node_name = "Torre"
+weapon_node_name = ""
+contact_frame_by_level = PackedInt32Array(3, 3, 3)
+attack_anim_up = "attack_up"
+attack_anim_left = "attack_left"
+attack_anim_right = "attack_right"

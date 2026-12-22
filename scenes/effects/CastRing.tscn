@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c7xukysnka0o"]
+
+[ext_resource type="Script" uid="uid://mphy8qpurv2b" path="res://scripts/effects/cast_ring.gd" id="1_castring"]
+[ext_resource type="Texture2D" uid="uid://e01vhpepegpt" path="res://FX/kenney_particle_pack/circle_03.png" id="2_hsdd4"]
+
+[sub_resource type="Curve" id="Curve_scale"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_col"]
+offsets = PackedFloat32Array(0, 0.18, 1)
+colors = PackedColorArray(1, 0.87, 0.52, 0, 1, 0.92, 0.58, 1, 1, 0.78, 0.36, 0)
+
+[node name="CastRing" type="Node2D" unique_id=2019820725]
+script = ExtResource("1_castring")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=414698895]
+texture = ExtResource("2_hsdd4")
+lifetime = 0.9
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 0.01
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+radial_accel_min = -48.0
+tangential_accel_min = 4.0
+tangential_accel_max = 10.0
+scale_amount_min = 0.1
+scale_amount_max = 0.12
+scale_amount_curve = SubResource("Curve_scale")
+color = Color(1, 0.87, 0.5, 1)
+color_ramp = SubResource("Gradient_col")

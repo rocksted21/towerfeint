@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bgsbuwf5666w0"]
+
+[ext_resource type="TileSet" uid="uid://b4pdxxupuylyg" path="res://tilesets/DG_Objetos.tres" id="1_fqm67"]
+[ext_resource type="Script" uid="uid://dhfj78xqh3d7x" path="res://scenes/Projectiles/projectile_caixao_vampire.gd" id="2_impact"]
+
+[sub_resource type="Gradient" id="Gradient_jvavu"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_jvavu"]
+gradient = SubResource("Gradient_jvavu")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_0lnga"]
+offsets = PackedFloat32Array(0, 0.78431374)
+colors = PackedColorArray(0.654902, 0.40392157, 0.49803922, 1, 1, 0.3529412, 1, 0)
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=353487021]
+script = ExtResource("2_impact")
+metadata/travel_end_scale = 0.5
+metadata/flight_style = "arremesso"
+metadata/travel_time = 0.55
+metadata/travel_arc_height = 72.0
+metadata/travel_spin = 0.5
+
+[node name="caixa1" type="TileMapLayer" parent="." unique_id=986116126]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 2, 0, 23, 0, 8, 0, 0, 0)
+tile_set = ExtResource("1_fqm67")
+
+[node name="caixa2" type="TileMapLayer" parent="." unique_id=1359634299]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 2, 0, 17, 0, 8, 0, 0, 0)
+tile_set = ExtResource("1_fqm67")
+
+[node name="NevoaRoxa" type="CPUParticles2D" parent="caixa2" unique_id=1816966446]
+z_index = -1
+position = Vector2(-1, 0)
+scale = Vector2(2, 1)
+amount = 30
+texture = SubResource("GradientTexture2D_jvavu")
+lifetime = 0.33
+preprocess = 1.2
+speed_scale = 0.5
+randomness = 0.6
+emission_shape = 1
+emission_sphere_radius = 26.0
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 6.0
+scale_amount_min = 0.7
+scale_amount_max = 1.6
+color = Color(0.54901963, 0.4, 0.6509804, 0.94509804)
+color_ramp = SubResource("Gradient_0lnga")

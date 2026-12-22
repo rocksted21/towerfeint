@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://t4uthfwiggwq"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://kl430vf71h5i" path="res://scenes/Projectiles/Projetcile_Vamp_base.tscn" id="2_3ilns"]
+[ext_resource type="Texture2D" uid="uid://fpynpmqmbvhc" path="res://tilesets/torres_recorte/Torre_Vampire_MeleeEspecial_Nivel1/tile_001.png" id="3_fechado"]
+[ext_resource type="Texture2D" uid="uid://pbmt4lni53jc" path="res://tilesets/torres_recorte/Torre_Vampire_MeleeEspecial_Nivel1/tile_002.png" id="4_aberto"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="Gradient" id="Gradient_3ilns"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tefru"]
+gradient = SubResource("Gradient_3ilns")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_go7no"]
+offsets = PackedFloat32Array(0, 0.6226415, 1)
+colors = PackedColorArray(0.54901963, 0.4, 0.6509804, 1, 0.5719941, 0.43056604, 0.66876066, 0.9490566, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_nevoa"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nevoa"]
+gradient = SubResource("Gradient_nevoa")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_gc20h"]
+offsets = PackedFloat32Array(0, 0.41161618)
+colors = PackedColorArray(0, 0.75686276, 0.34117648, 1, 0, 0.75686276, 0.34117648, 0.3019608)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="TorreVampireMeleeEspecial" type="Node2D" unique_id=1150815518]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "VampireMeleeEspecial"
+level_1_projectile_scene = ExtResource("2_3ilns")
+level_2_projectile_scene = ExtResource("2_3ilns")
+level_3_projectile_scene = ExtResource("2_3ilns")
+
+[node name="NevoaRoxa" type="CPUParticles2D" parent="." unique_id=1601124604]
+position = Vector2(0, -20)
+scale = Vector2(0.5, 0.5)
+amount = 3
+texture = SubResource("GradientTexture2D_tefru")
+lifetime = 1.6700000000000002
+preprocess = 1.2
+speed_scale = 0.5
+explosiveness = 0.18
+randomness = 0.6
+emission_shape = 1
+emission_sphere_radius = 36.02
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.7
+scale_amount_max = 1.6
+color = Color(0.4105646, 0.28373584, 0.49595404, 1)
+color_ramp = SubResource("Gradient_go7no")
+
+[node name="torre1" type="Node2D" parent="." unique_id=1705650410]
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=2031632527]
+position = Vector2(0, -8)
+
+[node name="NevoaVerde" type="CPUParticles2D" parent="torre1/Nivel1" unique_id=46810442]
+z_index = -1
+position = Vector2(1, -6)
+scale = Vector2(0.5, 1)
+amount = 5
+texture = SubResource("GradientTexture2D_nevoa")
+lifetime = 1.53
+preprocess = 1.2
+speed_scale = 3.8
+explosiveness = 1.0
+randomness = 0.6
+emission_shape = 1
+emission_sphere_radius = 26.0
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 20.0
+scale_amount_max = 2.0
+color = Color(0, 0.75686276, 0.34117648, 1)
+color_ramp = SubResource("Gradient_gc20h")
+
+[node name="Caixao_Fechado" type="Node2D" parent="torre1/Nivel1" unique_id=846047254]
+position = Vector2(-15, -40)
+
+[node name="t1" type="Sprite2D" parent="torre1/Nivel1/Caixao_Fechado" unique_id=1979954260]
+position = Vector2(-8, 8)
+texture = ExtResource("3_fechado")
+centered = false
+
+[node name="Caixao_Aberto" type="Node2D" parent="torre1/Nivel1" unique_id=1795942260]
+visible = false
+position = Vector2(-16, -40)
+
+[node name="t2" type="Sprite2D" parent="torre1/Nivel1/Caixao_Aberto" unique_id=876460844]
+position = Vector2(-8, 8)
+texture = ExtResource("4_aberto")
+centered = false
+
+[node name="Tiro1" type="Area2D" parent="torre1/Nivel1" unique_id=425299514]
+position = Vector2(0, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/Tiro1" unique_id=1392370385]
+position = Vector2(-1, -11)
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1553826267]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DemonTailLeashTuning" format=3 uid="uid://detbbi0q2a1a5"]
+
+[ext_resource type="Script" uid="uid://cvmnk1ng7fwva" path="res://scripts/effects/demon_tail_leash_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+idle_radius = 13.0
+max_reach = 136.0
+level_scale = null
+level_reach = PackedFloat32Array(1, 1.42, 1.6)
+level_hold = null
+whips_by_level = null

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://ckrw4c0rj1y7u"]
+
+[ext_resource type="Script" uid="uid://5cjqrq4vg0oa" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://bmfrfty7k42ld" path="res://FX/kenney_particle_pack/dirt_03.png" id="1_nucleo"]
+[ext_resource type="Texture2D" uid="uid://bi85pmr2fly00" path="res://FX/kenney_particle_pack/dirt_01.png" id="2_borda"]
+[ext_resource type="Texture2D" uid="uid://br8negvgqiaju" path="res://FX/kenney_particle_pack/smoke_01.png" id="3_poeira"]
+
+[sub_resource type="Gradient" id="Gradient_y0dxn"]
+offsets = PackedFloat32Array(0.52821314, 1)
+colors = PackedColorArray(0.54901963, 0.4, 0.21960784, 1, 0.54901963, 0.4, 0.21960784, 0)
+
+[sub_resource type="Gradient" id="Gradient_6tdt0"]
+colors = PackedColorArray(0.32156864, 0.21960784, 0.12156863, 1, 0.32156864, 0.21960784, 0.12156863, 0.11372549)
+
+[sub_resource type="Gradient" id="Gradient_a610e"]
+colors = PackedColorArray(0.4, 0.3019608, 0.2, 1, 0.4, 0.3019608, 0.2, 0)
+
+[node name="ProjectileSlimeChefeTerra" type="Node2D" unique_id=544874536]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.42, 0.3, 0.18, 0.95)
+impact_scale = 1.4
+metadata/travel_wobble_amplitude = 7.0
+metadata/travel_wobble_cycles = 1.0
+
+[node name="Borda" type="CPUParticles2D" parent="." unique_id=4833173]
+amount = 3
+texture = ExtResource("2_borda")
+lifetime = 0.26
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 6.0
+scale_amount_min = 0.1
+scale_amount_max = 0.14
+color = Color(0.55, 0.4, 0.22, 0.85)
+color_ramp = SubResource("Gradient_y0dxn")
+
+[node name="Nucleo" type="CPUParticles2D" parent="." unique_id=906372640]
+visible = false
+amount = 3
+texture = ExtResource("1_nucleo")
+lifetime = 0.26
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 4.0
+scale_amount_min = 0.06
+scale_amount_max = 0.09
+color = Color(0.9231732, 0.9231732, 0.9231732, 1)
+color_ramp = SubResource("Gradient_6tdt0")
+
+[node name="Poeira" type="CPUParticles2D" parent="." unique_id=503725424]
+texture = ExtResource("3_poeira")
+lifetime = 0.4
+direction = Vector2(-1, 0)
+spread = 30.0
+gravity = Vector2(0, 20)
+initial_velocity_min = 8.0
+initial_velocity_max = 22.0
+scale_amount_min = 0.04
+scale_amount_max = 0.07
+color = Color(0.4, 0.3, 0.2, 0.45)
+color_ramp = SubResource("Gradient_a610e")

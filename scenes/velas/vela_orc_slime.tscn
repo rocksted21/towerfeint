@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://br6a6tbb07mq0"]
+
+[ext_resource type="TileSet" uid="uid://cikdkj45rhady" path="res://tilesets/forest.tres" id="3_kr4a6"]
+
+[node name="vela_orc_slime" type="Node2D" unique_id=1424440633]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=12443959]
+position = Vector2(0, 8)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 4, 0, 0, 0, 0, 0, 0, 0, 249, 255, 4, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+tile_set = ExtResource("3_kr4a6")

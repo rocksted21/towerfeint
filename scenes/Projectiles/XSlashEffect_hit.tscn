@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://sish1jqtie1"]
+
+[ext_resource type="Script" path="res://scenes/Projectiles/hit_effect.gd" id="1_lovob"]
+[ext_resource type="Texture2D" uid="uid://45tku8d1rcfk" path="res://FX/kenney_particle_pack/scratch_01.png" id="2_oekit"]
+
+[sub_resource type="Gradient" id="Gradient_xslash"]
+colors = PackedColorArray(1, 0.15, 0.1, 1, 0.6, 0.1, 0.08, 0)
+
+[node name="Hit" type="Node2D" unique_id=819549682]
+z_as_relative = false
+script = ExtResource("1_lovob")
+
+[node name="Scratch0" type="CPUParticles2D" parent="." unique_id=1279193158]
+z_index = 1
+amount = 4
+texture = ExtResource("2_oekit")
+lifetime = 0.15000000000000002
+emitting = false
+one_shot = true
+explosiveness = 1.0
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 24.0
+initial_velocity_max = 46.0
+scale_amount_min = 0.04
+scale_amount_max = 0.08
+color = Color(1, 0.15, 0.1, 1)
+color_ramp = SubResource("Gradient_xslash")

@@ -1,0 +1,90 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://tilesets/Aseprite/nucleos_anim/nucleo_infernal_contrato_idle.png" id="1_idle"]
+[ext_resource type="Texture2D" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="AtlasTexture" id="q0"]
+atlas = ExtResource("1_idle")
+region = Rect2(0, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q1"]
+atlas = ExtResource("1_idle")
+region = Rect2(40, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q2"]
+atlas = ExtResource("1_idle")
+region = Rect2(80, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q3"]
+atlas = ExtResource("1_idle")
+region = Rect2(120, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q4"]
+atlas = ExtResource("1_idle")
+region = Rect2(160, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q5"]
+atlas = ExtResource("1_idle")
+region = Rect2(200, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q6"]
+atlas = ExtResource("1_idle")
+region = Rect2(240, 0, 40, 52)
+
+[sub_resource type="AtlasTexture" id="q7"]
+atlas = ExtResource("1_idle")
+region = Rect2(280, 0, 40, 52)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("q0")
+}, {
+"duration": 1.0,
+"texture": SubResource("q1")
+}, {
+"duration": 1.0,
+"texture": SubResource("q2")
+}, {
+"duration": 1.0,
+"texture": SubResource("q3")
+}, {
+"duration": 1.0,
+"texture": SubResource("q4")
+}, {
+"duration": 1.0,
+"texture": SubResource("q5")
+}, {
+"duration": 1.0,
+"texture": SubResource("q6")
+}, {
+"duration": 1.0,
+"texture": SubResource("q7")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="hitbox"]
+size = Vector2(30, 40)
+
+[node name="NucleoInfernalContrato" type="Node2D"]
+
+[node name="HitBox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(0, -6)
+shape = SubResource("hitbox")
+
+[node name="Sombra" type="Sprite2D" parent="."]
+position = Vector2(0.0, 17.0)
+scale = Vector2(1.052, 1.052)
+texture = ExtResource("shadow_tex")
+
+[node name="Arte" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 0)
+sprite_frames = SubResource("frames")
+animation = &"idle"
+autoplay = "idle"

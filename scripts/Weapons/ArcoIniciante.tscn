@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dlwr3akowwrn"]
+
+[ext_resource type="Script" uid="uid://c3f02sjs8xhea" path="res://Scripts/WeaponAudioProfile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dk5mrjgi76y8t" path="res://Tilesets/conteudo_chests/Bau_Armas/bow-and-crossbow-pixel-art-icons/PNG/Transperent/Icon2_no_effect.png" id="3_8pena"]
+[ext_resource type="PackedScene" path="res://Scenes/Projectiles/Projectile_ArcoIniciante.tscn" id="proj_scene"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73iqv"]
+atlas = ExtResource("3_8pena")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dxgoa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_73iqv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="ArcoIniciante" type="Node2D" unique_id=733505046]
+script = ExtResource("1")
+item_id = "arco_iniciante"
+projectile_scene = ExtResource("proj_scene")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=72652166]
+sprite_frames = SubResource("SpriteFrames_dxgoa")

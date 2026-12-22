@@ -1,0 +1,83 @@
+GIMP Palette
+Name: orc_gorlas
+Columns: 0
+#
+# familia 1
+ 37  22  17	familia1
+ 81  36  29	familia1
+131  37  36	familia1
+145  47  42	familia1
+158  57  49	familia1
+173  68  54	familia1
+187  79  60	familia1
+# familia 2
+ 45  28  20	familia2
+ 50  31  22	familia2
+ 55  35  24	familia2
+ 60  39  26	familia2
+ 64  44  28	familia2
+ 70  50  32	familia2
+ 76  56  36	familia2
+ 91  59  25	familia2
+107  62  13	familia2
+237 112  20	familia2
+# familia 3
+109  91  51	familia3
+134 105  44	familia3
+161 118  35	familia3
+181 141  44	familia3
+201 164  54	familia3
+# familia 4
+240 223  62	familia4
+211 203 113	familia4
+189 187 157	familia4
+199 197 167	familia4
+208 206 178	familia4
+218 216 189	familia4
+228 226 201	familia4
+240 238 213	familia4
+249 247 228	familia4
+# familia 5
+111 189 107	familia5
+# familia 6
+ 91 160  99	familia6
+# familia 7
+ 76 133  95	familia7
+# familia 8
+ 30  52  45	familia8
+ 37  66  56	familia8
+ 43  81  66	familia8
+ 51  94  76	familia8
+ 60 107  85	familia8
+# familia 9
+213 252 255	familia9
+# familia 10
+154 193 213	familia10
+161 209 229	familia10
+171 225 242	familia10
+200 226 240	familia10
+225 234 242	familia10
+# familia 11
+129 149 171	familia11
+# familia 12
+ 52  54  74	familia12
+ 59  62  85	familia12
+ 65  71  96	familia12
+ 73  82 108	familia12
+ 81  94 120	familia12
+ 95 104 129	familia12
+109 115 138	familia12
+# familia 13
+ 33  32  38	familia13
+ 37  37  44	familia13
+ 41  41  51	familia13
+ 41  41  57	familia13
+ 40  41  63	familia13
+ 52  51  72	familia13
+ 65  64  79	familia13
+# familia 14
+ 81  15  26	familia14
+ 95  20  31	familia14
+109  25  36	familia14
+120  30  38	familia14
+131  36  40	familia14

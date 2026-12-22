@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://qlvjsdu7kcpl"
+path="res://.godot/imported/sfx_sounds_error7.wav-bccb4263e0f82383a1699c3e75622bf6.sample"
+
+[deps]
+
+source_file="res://audio/512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_error7.wav"
+dest_files=["res://.godot/imported/sfx_sounds_error7.wav-bccb4263e0f82383a1699c3e75622bf6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

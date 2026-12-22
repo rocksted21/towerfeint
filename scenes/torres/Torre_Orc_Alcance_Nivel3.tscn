@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b2tspk1p67rrl"]
+
+[ext_resource type="PackedScene" uid="uid://ca8oc5ym54uxi" path="res://scenes/Tropas/StoneGnoll/StoneGnoll.tscn" id="3_golem"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="Nivel3" type="Node2D" unique_id=1304309688]
+position = Vector2(8, 24)
+
+[node name="Golem" parent="." unique_id=1639645997 instance=ExtResource("3_golem")]
+position = Vector2(-7, -36)
+
+[node name="Tiro_Esquerda" type="Area2D" parent="." unique_id=1784672853]
+position = Vector2(-6, -22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro_Esquerda" unique_id=1472228249]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1898984106]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

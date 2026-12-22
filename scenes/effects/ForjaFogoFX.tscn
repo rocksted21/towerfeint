@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://d23uo8uiwnvc7"]
+
+[ext_resource type="Texture2D" uid="uid://wq246318oj6y" path="res://FX/kenney_particle_pack/light_01.png" id="1_brilho"]
+[ext_resource type="Texture2D" uid="uid://dqb73oh5whdoq" path="res://FX/kenney_particle_pack/flame_04.png" id="3_chama"]
+[ext_resource type="Texture2D" uid="uid://br8negvgqiaju" path="res://FX/kenney_particle_pack/smoke_01.png" id="5_fumaca"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[sub_resource type="Curve" id="Curve_pulso"]
+_data = [Vector2(0, 0.55), 0.0, 0.0, 0, 0, Vector2(0.45, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.35), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Grad_brilho"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.55, 0.22, 0, 1, 0.5, 0.2, 0.4, 0.9, 0.32, 0.1, 0)
+
+[sub_resource type="Curve" id="Curve_chama"]
+_data = [Vector2(0, 0.35), 0.0, 0.0, 0, 0, Vector2(0.25, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Grad_chama"]
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 0.96, 0.72, 0.9, 1, 0.56, 0.16, 0.7, 0.8, 0.2, 0.05, 0)
+
+[sub_resource type="Gradient" id="Gradient_dmt6j"]
+colors = PackedColorArray(0.8746921, 0.49851102, 3.85046e-07, 1, 1, 1, 1, 1)
+
+[sub_resource type="Curve" id="Curve_fumaca"]
+_data = [Vector2(0, 0.3), 0.0, 0.0, 0, 0, Vector2(1, 1.1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Grad_fumaca"]
+offsets = PackedFloat32Array(0.00625, 0.6125, 1)
+colors = PackedColorArray(0.24709871, 0.21645308, 0.19805658, 1, 0.51726377, 0.12325781, 0.113696806, 0.90588236, 0.18, 0.16, 0.15, 0)
+
+[node name="ForjaFogoFX" type="Node2D" unique_id=300945913]
+z_index = 1
+
+[node name="Brilho" type="CPUParticles2D" parent="." unique_id=2114844801]
+z_index = -1
+material = SubResource("CanvasItemMaterial_add")
+amount = 6
+texture = ExtResource("1_brilho")
+lifetime = 1.48
+randomness = 0.4
+emission_shape = 1
+emission_sphere_radius = 4.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.32
+scale_amount_max = 0.42
+scale_amount_curve = SubResource("Curve_pulso")
+color_ramp = SubResource("Grad_brilho")
+
+[node name="Chamas" type="CPUParticles2D" parent="." unique_id=1351990906]
+material = SubResource("CanvasItemMaterial_add")
+amount = 30
+texture = ExtResource("3_chama")
+lifetime = 1.02
+randomness = 0.55
+emission_shape = 3
+emission_rect_extents = Vector2(3.5, 1)
+direction = Vector2(0, -1)
+spread = 25.5
+gravity = Vector2(0, -400)
+initial_velocity_min = 28.0
+initial_velocity_max = 58.0
+scale_amount_min = 0.15
+scale_amount_max = 0.27
+scale_amount_curve = SubResource("Curve_chama")
+color_ramp = SubResource("Grad_chama")
+color_initial_ramp = SubResource("Gradient_dmt6j")
+
+[node name="Fumaca" type="CPUParticles2D" parent="." unique_id=334755493]
+z_index = -1
+position = Vector2(0, -9)
+amount = 3
+texture = ExtResource("5_fumaca")
+lifetime = 1.5
+randomness = 0.6
+emission_shape = 3
+emission_rect_extents = Vector2(4, 1)
+direction = Vector2(0, -1)
+spread = 22.0
+gravity = Vector2(0, -22)
+initial_velocity_min = 7.0
+initial_velocity_max = 18.0
+angular_velocity_min = -50.0
+angular_velocity_max = 50.0
+scale_amount_min = 0.2
+scale_amount_max = 0.3
+scale_amount_curve = SubResource("Curve_fumaca")
+color_ramp = SubResource("Grad_fumaca")

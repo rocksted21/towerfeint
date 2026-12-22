@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="IslandMapTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/match/island_map_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+tower_rows = Array[int]([2, 3, 4, 5])
+sub_lane_offset = 0.04

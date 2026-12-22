@@ -1,0 +1,104 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://5cjqrq4vg0oa" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Slime_MeleeBase_Nivel2/cabeca.png" id="1_cabeca"]
+[ext_resource type="Texture2D" uid="uid://cjvlp82q17np4" path="res://FX/kenney_particle_pack/dirt_02.png" id="2_drop"]
+
+[sub_resource type="Gradient" id="Gradient_pingo"]
+offsets = PackedFloat32Array(0.0, 1.0)
+colors = PackedColorArray(0.14901961, 0.38039216, 0.16862746, 1, 0.14901961, 0.38039216, 0.16862746, 0)
+
+[sub_resource type="AtlasTexture" id="AT_voo_0"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(0, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_1"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(22, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_2"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(44, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_3"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(66, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_4"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(88, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_5"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(110, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_6"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(132, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_7"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(154, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AT_voo_8"]
+atlas = ExtResource("1_cabeca")
+region = Rect2(176, 0, 22, 20)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_voo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_voo_8")
+}],
+"loop": 1,
+"name": &"voo",
+"speed": 12.0
+}]
+
+[node name="ProjectileSlimeCabeca" type="Node2D"]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.35, 0.75, 0.36, 0.9)
+impact_scale = 1.1
+
+[node name="Cabeca" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SF")
+autoplay = "voo"
+
+[node name="Pingos" type="CPUParticles2D" parent="."]
+amount = 6
+texture = ExtResource("2_drop")
+lifetime = 0.45
+direction = Vector2(-1, 0)
+spread = 25.0
+gravity = Vector2(0, 130)
+initial_velocity_min = 15.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.01
+scale_amount_max = 0.03
+color = Color(0.15, 0.38, 0.17, 0.75)
+color_ramp = SubResource("Gradient_pingo")

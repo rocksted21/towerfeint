@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://c7gaoy8sothvq"]
+
+[ext_resource type="Script" uid="uid://lqa3714j1s8g" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cbkjde47cw043" path="res://FX/kenney_particle_pack/slash_01.png" id="2_espinho"]
+[ext_resource type="Texture2D" uid="uid://dtecgqgx0kwh3" path="res://FX/kenney_particle_pack/light_03.png" id="3_brilho"]
+
+[node name="SlimeCrystalSpikeBurst" type="Node2D" unique_id=1545970915]
+z_index = 1
+script = ExtResource("1_script")
+
+[node name="Espinhos" type="CPUParticles2D" parent="." unique_id=411372844]
+emitting = false
+amount = 3
+texture = ExtResource("2_espinho")
+lifetime = 0.32
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, 70)
+initial_velocity_min = 45.0
+initial_velocity_max = 75.0
+angle_min = -90.0
+angle_max = -90.0
+scale_amount_min = 0.05
+scale_amount_max = 0.08
+color = Color(0.62, 0.4, 0.85, 0.95)
+
+[node name="Brilho" type="CPUParticles2D" parent="." unique_id=757063790]
+emitting = false
+amount = 2
+texture = ExtResource("3_brilho")
+lifetime = 0.25
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 5.0
+initial_velocity_max = 15.0
+scale_amount_min = 0.05
+scale_amount_max = 0.08
+color = Color(0.85, 0.7, 1, 0.85)

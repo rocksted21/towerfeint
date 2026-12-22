@@ -1,0 +1,82 @@
+GIMP Palette
+Name: vampire_velara
+Columns: 0
+#
+# familia 1
+ 39  36  36	familia1
+ 52  50  50	familia1
+ 64  64  64	familia1
+158  57  49	familia1
+117 114 113	familia1
+187  79  60	familia1
+168 109 109	familia1
+234  64  52	familia1
+228  63  59	familia1
+148 142 142	familia1
+207 139 130	familia1
+178 175 175	familia1
+179 176 175	familia1
+255 255 255	familia1
+# familia 2
+ 43  38  34	familia2
+ 58  51  46	familia2
+ 74  64  57	familia2
+ 91  80  68	familia2
+112 104  89	familia2
+142 139 136	familia2
+234 135  52	familia2
+237 170  51	familia2
+222 219 216	familia2
+243 241 237	familia2
+# familia 3
+132 126 108	familia3
+139 132 112	familia3
+145 138 116	familia3
+253 211  76	familia3
+183 179 169	familia3
+255 245 172	familia3
+255 254 217	familia3
+# familia 4
+213 248 252	familia4
+# familia 5
+160 182 195	familia5
+169 190 201	familia5
+187 216 225	familia5
+# familia 6
+ 60  68  83	familia6
+ 76  93 129	familia6
+106 140 177	familia6
+# familia 7
+ 23  27  44	familia7
+ 26  30  48	familia7
+ 30  33  52	familia7
+ 32  32  52	familia7
+ 32  35  55	familia7
+ 36  37  58	familia7
+ 36  40  60	familia7
+ 40  41  63	familia7
+ 39  41  65	familia7
+ 47  53  83	familia7
+# familia 8
+ 59  19  32	familia8
+ 74  10  34	familia8
+ 90   0  39	familia8
+109   0  35	familia8
+112   0  43	familia8
+ 95  34  47	familia8
+140  11  46	familia8
+124  48  61	familia8
+167  21  48	familia8
+116 112 113	familia8
+# familia 9
+ 62  10  18	familia9
+ 63  26  31	familia9
+ 59  46  48	familia9
+ 93  19  30	familia9
+109  25  36	familia9
+131  36  40	familia9
+109 100 101	familia9
+180  34  56	familia9
+132  89  96	familia9
+165  71  72	familia9
+204  43  63	familia9

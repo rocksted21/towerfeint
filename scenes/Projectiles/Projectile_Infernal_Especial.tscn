@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://ch4gp4dm3m2rv"]
+
+[ext_resource type="Texture2D" uid="uid://b8pkgb4t362b7" path="res://FX/New_All_Fire_Bullet_Pixel_16x16/All_Fire_Bullet_Pixel_16x16_05.png" id="1_rj0uu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86yx6"]
+atlas = ExtResource("1_rj0uu")
+region = Rect2(288, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svfif"]
+atlas = ExtResource("1_rj0uu")
+region = Rect2(272, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qy2np"]
+atlas = ExtResource("1_rj0uu")
+region = Rect2(256, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30t4f"]
+atlas = ExtResource("1_rj0uu")
+region = Rect2(304, 64, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_72q1x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86yx6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_svfif")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qy2np")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30t4f")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+radius = 5.0
+
+[node name="projectile_infernal_especial" type="Node2D" unique_id=1006125548]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2054727469]
+sprite_frames = SubResource("SpriteFrames_72q1x")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=172654606]
+shape = SubResource("CircleShape2D_q1ivv")

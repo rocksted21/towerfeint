@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://c7ys0xkb6vjb6"]
+
+[ext_resource type="Script" uid="uid://5cjqrq4vg0oa" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://bhfr1tdwrix2k" path="res://FX/kenney_particle_pack/circle_02.png" id="1_bolo"]
+[ext_resource type="Texture2D" uid="uid://cjvlp82q17np4" path="res://FX/kenney_particle_pack/dirt_02.png" id="2_pingo"]
+[ext_resource type="Texture2D" uid="uid://bx16uwh6fd4yt" path="res://FX/Effect and Bullet 16x16/Water Effect and Bullet 16x16.png" id="4_l3xro"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61x16"]
+atlas = ExtResource("4_l3xro")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4eu67"]
+atlas = ExtResource("4_l3xro")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tfvm"]
+atlas = ExtResource("4_l3xro")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jv385"]
+atlas = ExtResource("4_l3xro")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ub83a"]
+atlas = ExtResource("4_l3xro")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12nrq"]
+atlas = ExtResource("4_l3xro")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c0tj5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61x16")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4eu67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5tfvm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jv385")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ub83a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12nrq")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="ProjectileSlimeGelo" type="Node2D" unique_id=304229315]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.62, 0.85, 1, 0.95)
+impact_scale = 1.5
+metadata/travel_wobble_amplitude = 6.0
+metadata/travel_wobble_cycles = 1.2
+
+[node name="Bolo" type="CPUParticles2D" parent="." unique_id=102601400]
+visible = false
+amount = 4
+texture = ExtResource("1_bolo")
+lifetime = 0.28
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 7.0
+scale_amount_min = 0.07
+scale_amount_max = 0.11
+color = Color(0.55, 0.8, 1, 0.95)
+
+[node name="Pingos" type="CPUParticles2D" parent="." unique_id=1579438794]
+amount = 5
+texture = ExtResource("2_pingo")
+lifetime = 0.5
+direction = Vector2(-1, 0)
+spread = 18.0
+gravity = Vector2(0, 110)
+initial_velocity_min = 10.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.025
+scale_amount_max = 0.05
+color = Color(0.4, 0.65, 0.85, 0.7)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1340336487]
+rotation = -1.5707964
+sprite_frames = SubResource("SpriteFrames_c0tj5")
+autoplay = "default"

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cvotw7nlxk7dg"]
+
+[ext_resource type="Script" uid="uid://cilolg8klbwh2" path="res://Scripts/chest.gd" id="1_xiv52"]
+[ext_resource type="Texture2D" uid="uid://d3besdo7uvjfo" path="res://Tilesets/conteudo_chests/Bau_MesaRoxa_Utilidades/chest-and-treasure-pixel-art-game-icons/PNG/Transperent/Icon28.png" id="3_7loeu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mp5uc"]
+radius = 15.033297
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4ybj"]
+atlas = ExtResource("3_7loeu")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0s4d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4ybj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1449704701]
+
+[node name="chave" type="Area2D" parent="." unique_id=2080927280]
+z_index = 1
+position = Vector2(124, 85)
+script = ExtResource("1_xiv52")
+gives_key = true
+random_search_count = false
+max_searches = 1
+show_name_badge = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="chave" unique_id=67128421]
+shape = SubResource("CircleShape2D_mp5uc")
+debug_color = Color(0.9328025, 2.4931729e-05, 0.6492991, 0.41960785)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="chave" unique_id=1051248319]
+position = Vector2(5, -2)
+sprite_frames = SubResource("SpriteFrames_u0s4d")

@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://dsc38k8ogio67"]
+
+[ext_resource type="Script" uid="uid://dw4jn2kc4jxy" path="res://scenes/Projectiles/infernal_dragon_breath.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://umqvdbsynkw6" path="res://FX/fire-magic-effects-pixel-art/PNG/Fire/fire_2.png" id="2_fire"]
+[ext_resource type="Texture2D" uid="uid://dqb73oh5whdoq" path="res://FX/kenney_particle_pack/flame_04.png" id="3_smoke_tex"]
+[ext_resource type="Texture2D" uid="uid://cmap6xnqtxxa2" path="res://FX/kenney_particle_pack/fire_01.png" id="3_sxbac"]
+
+[sub_resource type="Gradient" id="Gradient_nv1"]
+offsets = PackedFloat32Array(0, 0.27732792, 0.5728745, 1)
+colors = PackedColorArray(1, 1, 0.85, 1, 1, 0.75, 0.2, 1, 1, 0.4, 0.08, 0.9, 0.6, 0.1, 0.03, 0)
+
+[sub_resource type="Gradient" id="Gradient_smoke"]
+colors = PackedColorArray(0.16, 0.1, 0.12, 0.6, 0.05, 0.03, 0.04, 0)
+
+[sub_resource type="Gradient" id="Gradient_nv2"]
+offsets = PackedFloat32Array(0, 0.3, 0.7, 1)
+colors = PackedColorArray(1, 1, 0.9, 1, 1, 0.8, 0.25, 1, 1, 0.45, 0.1, 0.95, 0.65, 0.12, 0.04, 0)
+
+[sub_resource type="Gradient" id="Gradient_nv3"]
+offsets = PackedFloat32Array(0, 0.25, 0.65, 1)
+colors = PackedColorArray(1, 1, 0.95, 1, 1, 0.85, 0.3, 1, 1, 0.5, 0.1, 1, 0.7, 0.15, 0.04, 0)
+
+[node name="InfernalDragonBreath" type="Node2D" unique_id=587740471]
+z_index = 1
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Nivel1" type="CPUParticles2D" parent="." unique_id=1606664880]
+emitting = false
+amount = 15
+texture = ExtResource("3_smoke_tex")
+lifetime = 0.4
+one_shot = true
+explosiveness = 0.9
+randomness = 0.35
+local_coords = true
+spread = 16.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 130.0
+initial_velocity_max = 230.0
+damping_min = 420.0
+damping_max = 520.0
+scale_amount_min = 0.04
+scale_amount_max = 0.08
+color_ramp = SubResource("Gradient_nv1")
+
+[node name="Smoke" type="CPUParticles2D" parent="Nivel1" unique_id=419067935]
+emitting = false
+amount = 20
+texture = ExtResource("3_smoke_tex")
+lifetime = 1.49
+one_shot = true
+direction = Vector2(-1, 0)
+spread = 26.0
+gravity = Vector2(0, -18)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.03
+scale_amount_max = 0.06
+color = Color(0.16, 0.1, 0.12, 0.55)
+color_ramp = SubResource("Gradient_smoke")
+
+[node name="Nivel2" type="CPUParticles2D" parent="." unique_id=282485265]
+emitting = false
+amount = 34
+texture = ExtResource("3_sxbac")
+lifetime = 0.45
+one_shot = true
+explosiveness = 0.75
+randomness = 0.4
+local_coords = true
+spread = 20.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 130.0
+initial_velocity_max = 230.0
+damping_min = 420.0
+damping_max = 520.0
+scale_amount_min = 0.04
+scale_amount_max = 0.08
+color_ramp = SubResource("Gradient_nv2")
+
+[node name="Nivel3" type="CPUParticles2D" parent="." unique_id=705731503]
+emitting = false
+amount = 50
+texture = ExtResource("2_fire")
+lifetime = 0.45
+one_shot = true
+explosiveness = 0.7
+randomness = 0.4
+local_coords = true
+spread = 24.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 130.0
+initial_velocity_max = 230.0
+damping_min = 420.0
+damping_max = 520.0
+scale_amount_min = 0.04
+scale_amount_max = 0.08
+color_ramp = SubResource("Gradient_nv3")

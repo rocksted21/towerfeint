@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://d2m4hljyqjxye"]
+
+[ext_resource type="Texture2D" uid="uid://ce6p8vv44vspk" path="res://tilesets/enemys/goblin-pixel-art-character-sprite-pack/Tiled_files/Attack_spear_back.png" id="1_vngml"]
+[ext_resource type="Texture2D" uid="uid://p48vgy7206oy" path="res://tilesets/enemys/goblin-pixel-art-character-sprite-pack/Tiled_files/Attack_spear_back3.png" id="2_q0eae"]
+[ext_resource type="Script" path="res://scripts/troops/projectile_spear.gd" id="3_spear"]
+[ext_resource type="Texture2D" uid="uid://cjvlp82q17np4" path="res://FX/kenney_particle_pack/dirt_02.png" id="4_dust"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkkqx"]
+atlas = ExtResource("1_vngml")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_usqa7"]
+atlas = ExtResource("2_q0eae")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vjtmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkkqx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_usqa7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=457184920]
+script = ExtResource("3_spear")
+metadata/travel_arc_height = 13.0
+
+[node name="Core" type="CPUParticles2D" parent="." unique_id=470791724]
+emitting = false
+amount = 7
+lifetime = 0.26
+one_shot = true
+explosiveness = 0.9
+texture = ExtResource("4_dust")
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 24.0
+initial_velocity_max = 72.0
+scale_amount_min = 0.05
+scale_amount_max = 0.11
+color = Color(0.95, 0.9, 0.7, 1)
+
+[node name="Trail" type="CPUParticles2D" parent="." unique_id=715620825]
+amount = 10
+lifetime = 0.34
+texture = ExtResource("4_dust")
+direction = Vector2(-1, 0)
+spread = 20.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 18.0
+initial_velocity_max = 44.0
+scale_amount_min = 0.04
+scale_amount_max = 0.075
+color = Color(0.86, 0.76, 0.52, 0.62)
+
+[node name="Spear_Nivel3" type="AnimatedSprite2D" parent="." unique_id=590678540]
+position = Vector2(7, -10)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_vjtmy")
+
+[node name="ponta" type="Area2D" parent="."]
+position = Vector2(5, 0)

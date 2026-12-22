@@ -1,0 +1,273 @@
+extends VBoxContainer
+class_name LoadoutSection
+## loadout_section.gd — uma SEÇÃO SANFONADA da janela de loadout (2026-09-04,
+## pedido do usuário: "as opções de loadout viram botão onde clica e expande
+## pra baixo, ficaria mais organizado").
+##
+## Cabeçalho em pílula clicável + corpo que aparece/some embaixo dele. Quem
+## decide QUEM está aberto é quem MONTA as seções (LoadoutModal pras cinco de
+## cima, TowerLoadoutRow pras quatro de dentro de TROPAS): elas são MUTUAMENTE
+## EXCLUSIVAS dentro do mesmo grupo.
+##
+## ─── AS IRMÃS SOMEM ENQUANTO UMA ESTÁ ABERTA (2026-09-04) ───
+## Não basta fechar as irmãs: elas TAMBÉM se escondem. A janela tem ~360px de
+## conteúdo, e só as cinco pílulas de cima já comem 264 — com quatro
+## sub-pílulas abertas embaixo, HINO e EMOTES caíam fora da tela e ULTIMATES
+## aparecia cortada no meio (print do usuário). Escondendo as irmãs, o que fica
+## na tela é o CAMINHO (TROPAS ▾ / TORRE DE PORRADA ▾) mais o conteúdo, e tudo
+## cabe inteiro em qualquer nível.
+##
+## Voltar é fechar: tocar no cabeçalho aberto o fecha e devolve as irmãs. Por
+## isso a setinha importa — ▾ é "estou dentro, toque pra sair".
+##
+## ─── DOIS TAMANHOS ───
+## `create` monta o cabeçalho GRANDE (as cinco seções da janela: TROPAS,
+## TORRES, ULTIMATES, HINO, EMOTES) e `create_sub` o PEQUENO, pra sanfona
+## dentro de sanfona — hoje só os 4 arquétipos dentro de TROPAS. A diferença é
+## altura, corpo de fonte e cor: sem ela, cinco pílulas iguais aninhadas em
+## quatro pílulas iguais não leem como "dentro de".
+##
+## ─── POR QUE UMA PEÇA E NÃO CÓDIGO NAS LINHAS ───
+## As linhas de conteúdo já existiam e desenhavam o próprio título com
+## MetaCard.header. Se cada uma virasse sanfona por conta própria, seriam
+## cópias da mesma lógica de abrir/fechar — o mesmo erro que MetaCard já
+## corrigiu com os cartões (ver o cabeçalho de meta_card.gd).
+
+## Alturas de cabeçalho. Grandes porque o jogo é de CELULAR (pedido do usuário
+## 2026-09-04: "tudo sempre centralizado e sem letras pequenas") — o alvo de
+## toque tem que caber um dedo, não um cursor.
+const HEADER_H := 48.0
+const HEADER_H_SUB := 42.0
+const FONT_SIZE := 24
+const FONT_SIZE_SUB := 19
+## Setinha do estado. Texto e não ícone de propósito: não existe PNG de caret
+## no pacote de UI do projeto, e inventar um só pra isto seria arte nova por
+## causa de dois caracteres.
+const CARET_OPEN := "▾"
+const CARET_CLOSED := "▸"
+## Largura FIXA da coluna da setinha, igual nos dois tamanhos de cabeçalho.
+## Sem isto o glifo em corpo 24 é uns pixels mais largo que em 19, e o TÍTULO
+## (que vem depois dele) começava num x levemente diferente entre um nível da
+## sanfona e outro — o desalinhamento que `align_text_tree` existe pra matar,
+## reaparecendo por dentro da linha.
+const CARET_W := 22.0
+
+## Emitido em TODA mudança de estado — abrir E fechar. Quem montou o grupo
+## escuta e chama `apply_group`. Precisa dos dois: abrir esconde as irmãs,
+## fechar tem que trazê-las de volta.
+signal state_changed(section: LoadoutSection)
+
+var _button: Button
+## Cor da pílula deste cabeçalho — guardada porque `_apply_open_state` precisa
+## remontar a stylebox de repouso (acesa ou apagada) a cada abertura.
+var _tint: Color = UIKit.TINT_SELECTED
+var _caret: Label
+## A linha setinha+título. Guardada porque `align_text` a reposiciona depois
+## que o grupo inteiro está montado.
+var _row: HBoxContainer
+var _title: String = ""
+var _is_sub := false
+var _body: VBoxContainer
+var _is_open := false
+## A seção tem o que mostrar? Falso esconde a pílula de vez — é o caso de
+## HINO num herói que só tem o hino padrão (ver LoadoutModal.open). Separado de
+## `visible` porque `visible` também é mexido pela regra de grupo acima, e as
+## duas coisas se sobrescreveriam.
+var _available := true
+
+static func create(title: String) -> LoadoutSection:
+	var section := LoadoutSection.new()
+	section._title = title
+	return section
+
+## Cabeçalho menor, pra sanfona aninhada (ver o cabeçalho do arquivo).
+static func create_sub(title: String) -> LoadoutSection:
+	var section := LoadoutSection.new()
+	section._title = title
+	section._is_sub = true
+	return section
+
+func _ready() -> void:
+	add_theme_constant_override("separation", 6)
+	size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	add_child(_build_header())
+	_body = VBoxContainer.new()
+	_body.name = "Body"
+	_body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_body.add_theme_constant_override("separation", 10)
+	add_child(_body)
+	_apply_open_state()
+
+## Cabeçalho: pílula da UIKit (a mesma dos botões compridos do jogo inteiro)
+## montada à mão em vez de UIKit.pill_button, porque o conteúdo não é um texto
+## só — são duas coisas em linha (setinha e título) e pill_button só sabe
+## desenhar `text`.
+##
+## CENTRALIZADO, mas com o INÍCIO DO TEXTO no mesmo x em todos os botões do
+## grupo (pedido do usuário 2026-09-04: "alinhados no meio como eu quero,
+## porém o início do texto de cada botão alinhado verticalmente entre eles").
+##
+## Centrar cada linha por conta própria fazia "HINO" começar bem mais à
+## direita que "ULTIMATES" — a coluna de botões ficava com as primeiras letras
+## em zigue-zague. Aqui a linha é ancorada no MEIO do botão e recuada por um
+## offset que `align_text` calcula UMA vez pro grupo inteiro (metade da linha
+## mais larga): o botão mais largo fica exatamente centralizado, e todos os
+## outros começam no mesmo x que ele.
+##
+## A setinha anda JUNTO do título, e não presa na borda: presa na borda, com o
+## texto no meio, o cabeçalho lia como duas coisas soltas em vez de um botão só.
+func _build_header() -> Control:
+	var h := HEADER_H_SUB if _is_sub else HEADER_H
+	_tint = UIKit.TINT_IDLE if _is_sub else UIKit.TINT_SELECTED
+	var tint := _tint
+	_button = Button.new()
+	_button.focus_mode = Control.FOCUS_NONE
+	_button.custom_minimum_size = Vector2(0.0, h)
+	_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	UIKit.wire_pill(_button, tint, Vector2(0.0, h))
+	_button.pressed.connect(_on_pressed)
+	UISound.wire_button(_button, "Selecionar")
+
+	_row = HBoxContainer.new()
+	# IGNORE, não STOP: a linha desenha por cima do Button e engoliria o clique
+	# dele — é o mesmo cuidado das tarjas de MatchUI._style_dock_button.
+	_row.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_row.add_theme_constant_override("separation", 12)
+	# Ancorada na METADE horizontal do botão e esticada na vertical. O recuo
+	# horizontal (offset_left/right) é escrito depois por `align_text`; até lá
+	# a linha nasce centrada por si, que é o certo pra uma seção sem grupo.
+	_row.anchor_left = 0.5
+	_row.anchor_right = 0.5
+	_row.anchor_top = 0.0
+	_row.anchor_bottom = 1.0
+	_button.add_child(_row)
+
+	_caret = UIKit.label(CARET_CLOSED, FONT_SIZE_SUB if _is_sub else FONT_SIZE, tint)
+	_caret.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	_caret.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_caret.custom_minimum_size = Vector2(CARET_W, 0.0)
+	_row.add_child(_caret)
+
+	var title_label := UIKit.label(_title, FONT_SIZE_SUB if _is_sub else FONT_SIZE, tint)
+	title_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	_row.add_child(title_label)
+	_apply_text_offset(_row.get_combined_minimum_size().x * 0.5)
+	return _button
+
+## Recua a linha `off` px à esquerda do meio do botão e reserva o dobro disso
+## de largura — com o mesmo `off` em todas as seções do grupo, todas começam o
+## texto no mesmo x.
+func _apply_text_offset(off: float) -> void:
+	if _row == null:
+		return
+	_row.offset_left = -off
+	_row.offset_right = off
+	_row.offset_top = 0.0
+	_row.offset_bottom = 0.0
+
+## Alinha o INÍCIO DO TEXTO de TODAS as seções abaixo de `root` — a janela
+## inteira, os dois níveis de sanfona juntos, e não cada grupo por si.
+##
+## Por grupo não bastava (primeira tentativa, 2026-09-04): com as cinco de fora
+## alinhadas entre si e os 4 arquétipos alinhados entre si, "TROPAS" começava à
+## DIREITA de "TORRE DE PORRADA" logo abaixo dela — o pai indentado mais que o
+## filho, que é o contrário do que uma hierarquia deve parecer. Com um x só pra
+## janela toda o problema some, ao custo de as cinco de fora ficarem um pouco à
+## esquerda do centro geométrico quando estão sozinhas na tela: o bloco é
+## centrado pelo rótulo MAIS LARGO da janela ("TORRE DE DISTÂNCIA"), que nem
+## sempre está visível. Foi a troca escolhida — o usuário pediu o começo do
+## texto igual em "cada botão", não em cada grupo.
+##
+## O cálculo usa o tamanho mínimo de cada linha, já conhecido assim que o
+## rótulo tem texto e fonte, sem depender de um passo de layout.
+static func align_text_tree(root: Node) -> void:
+	var sections: Array[LoadoutSection] = []
+	_collect(root, sections)
+	var widest := 0.0
+	for section in sections:
+		if section._row != null:
+			widest = maxf(widest, section._row.get_combined_minimum_size().x)
+	for section in sections:
+		section._apply_text_offset(widest * 0.5)
+
+static func _collect(node: Node, out: Array[LoadoutSection]) -> void:
+	if node is LoadoutSection:
+		out.append(node)
+	for child in node.get_children():
+		_collect(child, out)
+
+func title_text() -> String:
+	return _title
+
+## O conteúdo da seção. Chamado por quem monta a seção logo depois de
+## adicioná-la à árvore; a linha entra como filha do corpo e é ela que
+## continua desenhando os cartões.
+func add_content(node: Control) -> void:
+	node.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_body.add_child(node)
+
+func is_open() -> bool:
+	return _is_open
+
+## `silent` = muda o estado sem avisar o grupo. É como quem monta fecha as
+## irmãs sem disparar uma cascata de sinais de volta.
+func set_open(value: bool, silent: bool = false) -> void:
+	if _is_open == value:
+		return
+	_is_open = value
+	_apply_open_state()
+	if not silent:
+		state_changed.emit(self)
+
+## A seção tem conteúdo pra mostrar? Falso esconde a pílula inteira. Quem
+## chama tem que rodar `apply_group` depois, pra a regra de visibilidade do
+## grupo levar isto em conta.
+func set_available(value: bool) -> void:
+	_available = value
+	if not _available:
+		set_open(false, true)
+
+## A REGRA DO GRUPO, num lugar só: uma aberta por vez, e as fechadas somem
+## enquanto alguém está aberta. Serve pros dois níveis de sanfona (as cinco de
+## LoadoutModal e os 4 arquétipos de TowerLoadoutRow) — está aqui, e não
+## copiada nos dois, porque é a MESMA regra.
+##
+## `changed` é quem acabou de mudar de estado; passar `null` só reavalia a
+## visibilidade (é o que LoadoutModal faz depois de mexer em `set_available`).
+static func apply_group(group: Array, changed: LoadoutSection = null) -> void:
+	if changed != null and changed.is_open():
+		for entry in group:
+			var other := entry as LoadoutSection
+			if other != null and other != changed:
+				other.set_open(false, true)
+	var open_section: LoadoutSection = null
+	for entry in group:
+		var section := entry as LoadoutSection
+		if section != null and section._available and section._is_open:
+			open_section = section
+			break
+	for entry in group:
+		var section := entry as LoadoutSection
+		if section != null:
+			section.visible = section._available and (open_section == null or section == open_section)
+
+func _on_pressed() -> void:
+	# Sem play_ui aqui: UISound.wire_button já toca o clique (e o hover) neste
+	# mesmo botão — chamar de novo empilharia o som duas vezes.
+	set_open(not _is_open)
+
+func _apply_open_state() -> void:
+	if _body != null:
+		_body.visible = _is_open
+	if _caret != null:
+		_caret.text = CARET_OPEN if _is_open else CARET_CLOSED
+	# O cabeçalho ABERTO fica ACESO mesmo sem o mouse em cima (2026-09-04,
+	# pedido do usuário: "o que estiver selecionado deixe o botão aceso, igual
+	# na seleção do herói"). É o mesmo raciocínio de UIKit.LIFT_SELECTED lá,
+	# só que em pílula: sem um repouso próprio pro estado ligado, abrir uma
+	# seção e tirar o mouse apagava a única marca de qual está aberta — a
+	# setinha ▾ sozinha é pequena demais pra carregar isso.
+	if _button != null:
+		var h := HEADER_H_SUB if _is_sub else HEADER_H
+		var state: int = UIKit.PILL_SELECTED if _is_open else UIKit.PILL_NORMAL
+		_button.add_theme_stylebox_override("normal", UIKit.pill_style(_tint, Vector2(0.0, h), state))

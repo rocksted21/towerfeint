@@ -1,0 +1,98 @@
+{
+	"layers": [
+		{
+			"cells": [],
+			"name": "Nivel1",
+			"path": "torre1/Nivel1",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 0.5,
+				"y": 0.5
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 0,
+						"y": 14
+					},
+					"cell": {
+						"x": 0,
+						"y": -2
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1/tile_001.png",
+					"region_size": {
+						"x": 80,
+						"y": 96
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "esquerda",
+			"path": "torre1/Nivel1/esquerda",
+			"position": {
+				"x": -16.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 0,
+						"y": 14
+					},
+					"cell": {
+						"x": -3,
+						"y": -2
+					},
+					"local_pos": {
+						"x": -40.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1/tile_001.png",
+					"region_size": {
+						"x": 80,
+						"y": 96
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "Direita",
+			"path": "torre1/Nivel1/Direita",
+			"position": {
+				"x": 80.0000152587891,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "torre1/Nivel1",
+	"scene": "res://scenes/torres/Torre_Infernal_Alcance.tscn"
+}

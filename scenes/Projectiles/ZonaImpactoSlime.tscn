@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cejb0bm3aujn1"]
+
+[ext_resource type="Script" uid="uid://lqa3714j1s8g" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="2_blob"]
+[ext_resource type="Texture2D" uid="uid://cjvlp82q17np4" path="res://FX/kenney_particle_pack/dirt_02.png" id="3_drop"]
+
+[sub_resource type="Gradient" id="Gradient_3ilns"]
+offsets = PackedFloat32Array(0, 0.9921384)
+colors = PackedColorArray(0.4, 0.9019608, 0.4509804, 1, 0.4, 0.9019608, 0.4509804, 0.039215688)
+
+[node name="ZonaImpactoSlime" type="Node2D" unique_id=152781863]
+z_index = 1
+script = ExtResource("1_script")
+
+[node name="Poca" type="CPUParticles2D" parent="." unique_id=1116125103]
+visible = false
+emitting = false
+amount = 1
+texture = ExtResource("2_blob")
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+spread = 0.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.9
+scale_amount_max = 0.9
+color = Color(0.35, 0.85, 0.4, 0.5)
+
+[node name="Borda" type="CPUParticles2D" parent="." unique_id=1427234047]
+visible = false
+emitting = false
+amount = 1
+texture = ExtResource("2_blob")
+lifetime = 0.35
+one_shot = true
+explosiveness = 1.0
+spread = 0.0
+gravity = Vector2(0, 0)
+scale_amount_min = 1.1
+scale_amount_max = 1.1
+color = Color(0.42, 0.95, 0.55, 0.28)
+
+[node name="Pingos" type="CPUParticles2D" parent="." unique_id=510273221]
+scale = Vector2(0.5, 0.5)
+emitting = false
+amount = 7
+texture = ExtResource("3_drop")
+lifetime = 0.4
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 45.0
+initial_velocity_max = 110.0
+scale_amount_min = 0.03
+scale_amount_max = 0.06
+color = Color(0.4, 0.9, 0.45, 0.9)
+color_ramp = SubResource("Gradient_3ilns")

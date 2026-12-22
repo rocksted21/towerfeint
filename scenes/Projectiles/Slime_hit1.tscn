@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://c0hitslm1base"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bunqtuffaoppw" path="res://FX/kenney_particle_pack/PNG (Transparent)/smoke_03.png" id="2_yhc1m"]
+
+[sub_resource type="Curve" id="Curve_slimebase"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_t55xu"]
+offsets = PackedFloat32Array(0, 0.79273504)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 0)
+
+[node name="Hit" type="Node2D" unique_id=548992698]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Respingo" type="CPUParticles2D" parent="." unique_id=1332927104]
+z_index = 1
+emitting = false
+amount = 5
+texture = ExtResource("2_yhc1m")
+lifetime = 0.4
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, -1)
+spread = 140.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 30.0
+initial_velocity_max = 55.0
+damping_min = 90.0
+damping_max = 140.0
+scale_amount_min = 0.1
+scale_amount_max = 0.14
+scale_amount_curve = SubResource("Curve_slimebase")
+color = Color(0.25, 0.75, 0.25, 1)
+color_ramp = SubResource("Gradient_t55xu")

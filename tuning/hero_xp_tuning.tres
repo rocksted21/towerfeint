@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HeroXpTuning" format=3 uid="uid://ch3p5vberfgcw"]
+
+[ext_resource type="AudioStream" uid="uid://7md553xpc4d5" path="res://audio/level_up_sound.mp3" id="1_nqwwa"]
+[ext_resource type="Script" uid="uid://b2qxyq665co62" path="res://scripts/match/hero_xp_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+level_up_sound = ExtResource("1_nqwwa")
+level_up_volume_db = -12.0

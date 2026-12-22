@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Theme" uid="uid://daff361qwd4f" path="res://themes/arcane_feint_theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://scripts/ui/ranking/ranking_screen.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/MenuBackdrop.tscn" id="3_backdrop"]
+
+[node name="Ranking" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.025, 0.085, 1)
+
+[node name="MenuBackdrop" parent="." instance=ExtResource("3_backdrop")]

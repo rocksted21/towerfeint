@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://tpyk4iewo8wk"]
+
+[ext_resource type="Script" uid="uid://bid3y58sq7vkv" path="res://scripts/troops/troop_projectiles.gd" id="1_script"]
+
+[node name="TroopProjectiles" type="Node" unique_id=1223303978]
+script = ExtResource("1_script")

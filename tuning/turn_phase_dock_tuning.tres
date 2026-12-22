@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="TurnPhaseDockTuning" format=3]
+
+[ext_resource type="Script" uid="uid://cqauiuepwbnb3" path="res://scripts/ui/turn_phase_dock_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

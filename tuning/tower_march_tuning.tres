@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TowerMarchTuning" format=3 uid="uid://bif0621nbw4sc"]
+
+[ext_resource type="Script" uid="uid://clapvmlwdt0ye" path="res://scripts/towers/tower_march_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+allowed_slots = PackedStringArray("melee_base")

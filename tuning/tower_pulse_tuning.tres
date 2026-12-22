@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TowerPulseTuning" format=3 uid="uid://6petkltb3arn"]
+
+[ext_resource type="Script" uid="uid://dlp1rsrlvitgs" path="res://scripts/towers/tower_pulse_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+melee_batch = {
+1: [1],
+2: [1, 2],
+3: [1, 2, 3],
+4: [1, 1, 1, 2, 2, 3, 3]
+}
+range_batch = {
+1: [1],
+2: [2],
+3: [3],
+4: [1, 2, 3, 3]
+}
+forge_batch = {
+1: [1],
+2: [2],
+3: [3],
+4: [3, 3]
+}

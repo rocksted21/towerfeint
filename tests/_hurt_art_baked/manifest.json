@@ -1,0 +1,142 @@
+[
+	{
+		"output": "res://tests/_hurt_art_baked/troop_00.tscn",
+		"source": "res://scenes/Tropas/Esqueleto/Esqueleto.tscn",
+		"type": "skeleton"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_01.tscn",
+		"source": "res://scenes/Tropas/Espadachim/Espadachim1.tscn",
+		"type": "swordsman"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_02.tscn",
+		"source": "res://scenes/herois/Beholder/Beholder.tscn",
+		"type": "beholder"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_03.tscn",
+		"source": "res://scenes/Tropas/OrcGrunt/OrcGrunt.tscn",
+		"type": "orc_grunt"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_04.tscn",
+		"source": "res://scenes/Tropas/OrcBerserker/OrcBerserker.tscn",
+		"type": "orc_berserker"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_05.tscn",
+		"source": "res://scenes/Tropas/OrcHunter/OrcHunter.tscn",
+		"type": "orc_hunter"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_06.tscn",
+		"source": "res://scenes/Tropas/StoneGnoll/StoneGnoll.tscn",
+		"type": "stone_gnoll"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_07.tscn",
+		"source": "res://scenes/Tropas/Zombie/Zombie.tscn",
+		"type": "zombie"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_08.tscn",
+		"source": "res://scenes/Tropas/Ghost/Ghost.tscn",
+		"type": "ghost"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_09.tscn",
+		"source": "res://scenes/Tropas/Vampire/Vampire.tscn",
+		"type": "vampire"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_10.tscn",
+		"source": "res://scenes/Tropas/Lich/Lich.tscn",
+		"type": "lich"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_11.tscn",
+		"source": "res://scenes/Tropas/Beholder/Beholder.tscn",
+		"type": "beholder_vampire"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_12.tscn",
+		"source": "res://scenes/Tropas/Ent/Ent.tscn",
+		"type": "ent"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_13.tscn",
+		"source": "res://scenes/Tropas/Lizardman/Lizardman.tscn",
+		"type": "lizardman"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_14.tscn",
+		"source": "res://scenes/Tropas/Plant/Plant.tscn",
+		"type": "plant"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_15.tscn",
+		"source": "res://scenes/Tropas/Mushroom/Mushroom.tscn",
+		"type": "mushroom"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_16.tscn",
+		"source": "res://scenes/Tropas/Demon/Demon.tscn",
+		"type": "demon"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_17.tscn",
+		"source": "res://scenes/Tropas/OssosAmaldicoados/OssosAmaldicoados.tscn",
+		"type": "skeleton_cursed"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_18.tscn",
+		"source": "res://scenes/Tropas/Imp/Imp.tscn",
+		"type": "imp"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_19.tscn",
+		"source": "res://scenes/Tropas/SlimePadrao/SlimePadrao.tscn",
+		"type": "slime_padrao"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_20.tscn",
+		"source": "res://scenes/Tropas/SlimeCria/SlimeCria.tscn",
+		"type": "slime_cria"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_21.tscn",
+		"source": "res://scenes/Tropas/SlimeMeleeElite/SlimeMeleeElite.tscn",
+		"type": "slime_melee_elite"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_22.tscn",
+		"source": "res://scenes/Tropas/SlimeRanged/SlimeRanged.tscn",
+		"type": "slime_ranged"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_23.tscn",
+		"source": "res://scenes/Tropas/SlimeBoss/SlimeBoss.tscn",
+		"type": "slime_boss"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_24.tscn",
+		"source": "res://scenes/Tropas/Swordsman1a3/Swordsman1a3.tscn",
+		"type": "swordsman_1_3"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_25.tscn",
+		"source": "res://scenes/Tropas/Swordsman4a6/Swordsman4a6.tscn",
+		"type": "swordsman_4_6"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_26.tscn",
+		"source": "res://scenes/Tropas/Rat/Rat.tscn",
+		"type": "rat"
+	},
+	{
+		"output": "res://tests/_hurt_art_baked/troop_27.tscn",
+		"source": "res://scenes/Tropas/Swordsman7a9/Swordsman7a9.tscn",
+		"type": "swordsman_7_9"
+	}
+]

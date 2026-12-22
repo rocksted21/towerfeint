@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AttackStaggerTuning" format=3]
+
+[ext_resource type="Script" uid="uid://bo5537511fbio" path="res://scripts/troops/attack_stagger_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = true
+phase_jitter = 0.35
+phase_jitter_max_seconds = 0.25
+max_swings_per_frame = 8
+min_frames_between_scans = 4.0

@@ -1,0 +1,32 @@
+[
+  {
+    "level": 1,
+    "width": 32,
+    "height": 48,
+    "monkSilhouettePixelsPreserved": 294,
+    "monkVisibleDimensions": "15x26",
+    "faceUnchanged": true,
+    "clothesEvolved": false,
+    "bytes": 710
+  },
+  {
+    "level": 2,
+    "width": 32,
+    "height": 60,
+    "monkSilhouettePixelsPreserved": 294,
+    "monkVisibleDimensions": "15x26",
+    "faceUnchanged": true,
+    "clothesEvolved": true,
+    "bytes": 878
+  },
+  {
+    "level": 3,
+    "width": 32,
+    "height": 68,
+    "monkSilhouettePixelsPreserved": 294,
+    "monkVisibleDimensions": "15x26",
+    "faceUnchanged": true,
+    "clothesEvolved": true,
+    "bytes": 938
+  }
+]

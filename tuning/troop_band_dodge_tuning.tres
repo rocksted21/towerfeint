@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="TroopBandDodgeTuning" format=3 uid="uid://c12nl6rptx75g"]
+
+[ext_resource type="Script" uid="uid://bq51oto2emsyk" path="res://scripts/troops/troop_band_dodge_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+change_rows_per_second = 1.45
+dodge_speed_mult = 1.2

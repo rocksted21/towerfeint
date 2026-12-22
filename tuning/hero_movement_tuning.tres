@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="HeroMovementTuning" format=3]
+
+[ext_resource type="Script" uid="uid://c5anqdp1r0v2o" path="res://scripts/heroes/hero_movement_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

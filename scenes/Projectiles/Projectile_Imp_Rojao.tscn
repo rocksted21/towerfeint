@@ -1,0 +1,197 @@
+[gd_scene format=3 uid="uid://dtuo8lxa2vgpd"]
+
+[ext_resource type="Script" uid="uid://dgldvq3ntc21t" path="res://scenes/Projectiles/projectile_imp_rojao.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b6dlj4t87kcyp" path="res://FX/New_All_Fire_Bullet_Pixel_16x16/All_Fire_Bullet_Pixel_16x16_01.png" id="2_bullet"]
+[ext_resource type="Texture2D" uid="uid://cdxcpj0v4vb36" path="res://FX/kenney_particle_pack/spark_05.png" id="3_spark"]
+[ext_resource type="Texture2D" uid="uid://drjfodmioi8ch" path="res://FX/Effect and Bullet 16x16/Fire Effect and Bullet 16x16.png" id="4_ai4sv"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="4_circle"]
+
+[sub_resource type="Gradient" id="Gradient_trail"]
+colors = PackedColorArray(1, 0.72, 0.2, 0.9, 0.85, 0.18, 0.05, 0)
+
+[sub_resource type="AtlasTexture" id="AT_0"]
+atlas = ExtResource("2_bullet")
+region = Rect2(288, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_1"]
+atlas = ExtResource("2_bullet")
+region = Rect2(320, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_2"]
+atlas = ExtResource("2_bullet")
+region = Rect2(352, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_3"]
+atlas = ExtResource("2_bullet")
+region = Rect2(384, 224, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rojao"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 16.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_vdr7a"]
+colors = PackedColorArray(0.16, 0.1, 0.12, 0.6, 0.05, 0.03, 0.04, 0)
+
+[sub_resource type="Gradient" id="Gradient_18775"]
+offsets = PackedFloat32Array(0, 0.982659)
+colors = PackedColorArray(1, 0.38039216, 0.078431375, 0.8509804, 1, 0.38039216, 0.078431375, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kiipy"]
+atlas = ExtResource("4_ai4sv")
+region = Rect2(384, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cphag"]
+atlas = ExtResource("4_ai4sv")
+region = Rect2(400, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uegua"]
+atlas = ExtResource("4_ai4sv")
+region = Rect2(416, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10boq"]
+atlas = ExtResource("4_ai4sv")
+region = Rect2(432, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ws0vf"]
+atlas = ExtResource("4_ai4sv")
+region = Rect2(448, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ai4sv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kiipy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cphag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uegua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10boq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ws0vf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kiipy"]
+radius = 8.0
+
+[sub_resource type="Gradient" id="Gradient_nucleo"]
+colors = PackedColorArray(1, 1, 0.92, 0.85, 1, 0.8, 0.35, 0)
+
+[sub_resource type="Gradient" id="Gradient_brasas"]
+colors = PackedColorArray(1, 0.5, 0.1, 1, 0.5, 0.06, 0.02, 0)
+
+[node name="Rojao" type="Node2D" unique_id=256353069]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_script")
+
+[node name="Trail" type="CPUParticles2D" parent="." unique_id=89339285]
+visible = false
+z_index = -1
+amount = 12
+texture = ExtResource("3_spark")
+lifetime = 0.22
+direction = Vector2(-1, 0)
+spread = 22.0
+gravity = Vector2(0, 26)
+initial_velocity_min = 20.0
+initial_velocity_max = 60.0
+scale_amount_min = 0.02
+scale_amount_max = 0.05
+color = Color(1, 0.72, 0.2, 0.9)
+color_ramp = SubResource("Gradient_trail")
+
+[node name="Chama" type="AnimatedSprite2D" parent="." unique_id=238134037]
+visible = false
+sprite_frames = SubResource("SpriteFrames_rojao")
+autoplay = "default"
+
+[node name="Smoke" type="CPUParticles2D" parent="." unique_id=110531061]
+z_index = -1
+amount = 7
+lifetime = 0.2
+direction = Vector2(-1, 0)
+spread = 26.0
+gravity = Vector2(0, -18)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 3.0
+scale_amount_max = 4.0
+color = Color(0.16, 0.1, 0.12, 0.55)
+color_ramp = SubResource("Gradient_vdr7a")
+
+[node name="Trail2" type="CPUParticles2D" parent="." unique_id=894258984]
+z_index = -1
+amount = 15
+lifetime = 0.15000000000000002
+direction = Vector2(-1, 0)
+spread = 18.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 38.0
+initial_velocity_max = 74.0
+scale_amount_min = 1.5
+scale_amount_max = 3.0
+color = Color(1, 0.38, 0.08, 0.85)
+color_ramp = SubResource("Gradient_18775")
+
+[node name="Tiro1" type="AnimatedSprite2D" parent="." unique_id=938945343]
+sprite_frames = SubResource("SpriteFrames_ai4sv")
+autoplay = "default"
+
+[node name="Area2D" type="Area2D" parent="Tiro1" unique_id=1404913595]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1/Area2D" unique_id=900107915]
+shape = SubResource("CircleShape2D_kiipy")
+
+[node name="Nucleo" type="CPUParticles2D" parent="." unique_id=816544837]
+emitting = false
+amount = 5
+texture = ExtResource("4_circle")
+lifetime = 0.18
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 10.0
+scale_amount_min = 0.04
+scale_amount_max = 0.07
+color = Color(1, 1, 0.92, 0.85)
+color_ramp = SubResource("Gradient_nucleo")
+
+[node name="Brasas" type="CPUParticles2D" parent="." unique_id=752728557]
+z_index = -1
+emitting = false
+amount = 7
+texture = ExtResource("3_spark")
+lifetime = 0.55
+direction = Vector2(-1, 0.3)
+spread = 30.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 10.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.02
+scale_amount_max = 0.05
+color = Color(1, 0.5, 0.1, 1)
+color_ramp = SubResource("Gradient_brasas")

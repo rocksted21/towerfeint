@@ -1,0 +1,6 @@
+Base estática: 499x658
+Cores preservadas: 48876
+Escala uniforme do sprite: 0.0729483283
+Tamanho no mundo: 36.401x48
+Com câmera 2x: 72.802x96 (antes do stretch da janela)
+Nenhum pixel opaco recolorido ou redimensionado no PNG.

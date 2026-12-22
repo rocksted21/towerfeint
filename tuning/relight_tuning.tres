@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="RelightTuning" format=3 uid="uid://b2ls7pgvgd84u"]
+
+[ext_resource type="Script" uid="uid://2lwcwnie7ka5" path="res://scripts/fx/relight_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+tile_hold_alpha = 0.45
+tile_hold_pulse_depth = 0.62

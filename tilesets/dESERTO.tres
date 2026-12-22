@@ -1,0 +1,19 @@
+[gd_resource type="TileSet" format=3 uid="uid://depdyrbaty4w2"]
+
+[ext_resource type="Texture2D" uid="uid://22smgewcabrx" path="res://tilesets/mapas/desert-tileset-top-down-pixel-art/PNG/Objects_animated.png" id="1_nc52i"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nyltb"]
+texture = ExtResource("1_nc52i")
+0:19/size_in_atlas = Vector2i(2, 4)
+0:19/animation_speed = 10.0
+0:19/animation_frame_0/duration = 1.0
+0:19/animation_frame_1/duration = 1.0
+0:19/animation_frame_2/duration = 1.0
+0:19/animation_frame_3/duration = 1.0
+0:19/animation_frame_4/duration = 1.0
+0:19/animation_frame_5/duration = 1.0
+0:19/0 = 0
+0:19/0/texture_origin = Vector2i(8, -8)
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_nyltb")

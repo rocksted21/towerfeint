@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c3cqcr3cwcscv"]
+
+[ext_resource type="TileSet" uid="uid://beup2cmpvpklc" path="res://tilesets/Cripta_Objetos.tres" id="1_e87q6"]
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="2_script"]
+
+[node name="Torre1" type="Node2D" unique_id=1582546109]
+z_index = 1
+script = ExtResource("2_script")
+
+[node name="torre1" type="TileMapLayer" parent="." unique_id=1353855227]
+tile_set = ExtResource("1_e87q6")
+
+[node name="Nivel1" type="TileMapLayer" parent="torre1" unique_id=1422874844]
+position = Vector2(-2, 0)
+scale = Vector2(1, 1)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 20, 0, 43, 0, 0, 0)
+tile_set = ExtResource("1_e87q6")
+
+[node name="Nivel2" type="TileMapLayer" parent="torre1" unique_id=865599474]
+position = Vector2(-2, 0)
+scale = Vector2(1, 1.5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 20, 0, 43, 0, 0, 0)
+tile_set = ExtResource("1_e87q6")
+
+[node name="Nivel3" type="TileMapLayer" parent="torre1" unique_id=2008557668]
+position = Vector2(-2, 0)
+scale = Vector2(1, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 20, 0, 43, 0, 0, 0)
+tile_set = ExtResource("1_e87q6")

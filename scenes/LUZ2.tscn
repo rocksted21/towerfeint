@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b3avcaym32ntd"]
+
+[ext_resource type="Texture2D" uid="uid://buuss12lhc7ip" path="res://FX/New_All_Fire_Bullet_Pixel_16x16/All_Fire_Bullet_Pixel_16x16_04.png" id="1_3unar"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xy8b"]
+atlas = ExtResource("1_3unar")
+region = Rect2(336, 128, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_he4mg"]
+atlas = ExtResource("1_3unar")
+region = Rect2(352, 128, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4yqf"]
+atlas = ExtResource("1_3unar")
+region = Rect2(368, 128, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dagtj"]
+atlas = ExtResource("1_3unar")
+region = Rect2(384, 128, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1ivv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xy8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_he4mg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4yqf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dagtj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=986061995]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2146683909]
+sprite_frames = SubResource("SpriteFrames_q1ivv")

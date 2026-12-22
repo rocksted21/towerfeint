@@ -1,0 +1,162 @@
+[gd_scene format=3]
+
+; CORROÍDO (status "corroido", exército Slime) — ver slime_acid_effect.gd
+; pro porquê e pra leitura pretendida. Cena pendurada no CORPO da tropa,
+; com z_index +1 decidido por quem pendura (troop_visuals.
+; _sync_status_effect): o ácido come a SUPERFÍCIE do alvo, então ele
+; precisa aparecer POR CIMA do sprite, igual ao escudo. Os emissores são
+; apertados de propósito (emission_rect pequeno) pra não vazar por cima das
+; tropas vizinhas, que é o motivo de o fogo e a fúria ficarem embaixo.
+;
+; ATENÇÃO — comentário em .tscn é ";", NUNCA "##". E CPUParticles2D sem
+; texture no Godot 4 é um quadrado de 1x1 pixel, ou seja, invisível.
+
+[ext_resource type="Script" path="res://scenes/effects/slime_acid_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="2_bolha"]
+[ext_resource type="Texture2D" uid="uid://c6gmte2iv70fs" path="res://FX/kenney_particle_pack/smoke_04.png" id="3_fumaca"]
+[ext_resource type="Texture2D" uid="uid://cdxcpj0v4vb36" path="res://FX/kenney_particle_pack/spark_05.png" id="4_respingo"]
+
+; Bolha ácida: verde-limão puxando pro amarelo, clara no nascimento. É a
+; cor que separa o CORROÍDO do GRUDADO — ver o comentário no .gd.
+[sub_resource type="Gradient" id="Gradient_bolha1"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(0.8, 0.98, 0.35, 0.75, 0.6, 0.85, 0.2, 0.5, 0.45, 0.65, 0.12, 0)
+
+[sub_resource type="Gradient" id="Gradient_bolha2"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.88, 1, 0.45, 0.9, 0.68, 0.9, 0.22, 0.6, 0.5, 0.7, 0.14, 0)
+
+[sub_resource type="Gradient" id="Gradient_bolha3"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.95, 1, 0.6, 1, 0.75, 0.95, 0.25, 0.72, 0.55, 0.75, 0.15, 0)
+
+; Fumaça de corrosão — cinza-esverdeada e MAGRA, sobe pouco. É o que diz
+; "isto está sendo comido", não "isto está pegando fogo".
+[sub_resource type="Gradient" id="Gradient_fumaca2"]
+colors = PackedColorArray(0.62, 0.75, 0.42, 0.4, 0.4, 0.5, 0.3, 0)
+
+[sub_resource type="Gradient" id="Gradient_fumaca3"]
+colors = PackedColorArray(0.72, 0.85, 0.48, 0.55, 0.45, 0.55, 0.32, 0)
+
+; Respingos da variação visual antiga; este grupo fica desativado.
+[sub_resource type="Gradient" id="Gradient_respingo3"]
+colors = PackedColorArray(0.9, 1, 0.5, 0.9, 0.55, 0.75, 0.15, 0)
+
+[node name="SlimeAcidEffect" type="Node2D"]
+script = ExtResource("1_script")
+
+; Grupo visual usado para o status corrosivo fixo.
+[node name="Stack1" type="Node2D" parent="."]
+
+[node name="Bolhas" type="CPUParticles2D" parent="Stack1"]
+position = Vector2(0, 0)
+amount = 4
+texture = ExtResource("2_bolha")
+lifetime = 0.45
+randomness = 0.85
+emission_shape = 3
+emission_rect_extents = Vector2(6, 7)
+direction = Vector2(0, -1)
+spread = 45.0
+gravity = Vector2(0, -10)
+initial_velocity_min = 4.0
+initial_velocity_max = 14.0
+scale_amount_min = 0.012
+scale_amount_max = 0.026
+color_ramp = SubResource("Gradient_bolha1")
+
+; Variação antiga, desativada.
+[node name="Stack2" type="Node2D" parent="."]
+
+[node name="Bolhas" type="CPUParticles2D" parent="Stack2"]
+emitting = false
+position = Vector2(0, 0)
+amount = 7
+texture = ExtResource("2_bolha")
+lifetime = 0.5
+randomness = 0.85
+emission_shape = 3
+emission_rect_extents = Vector2(7, 8)
+direction = Vector2(0, -1)
+spread = 55.0
+gravity = Vector2(0, -14)
+initial_velocity_min = 6.0
+initial_velocity_max = 20.0
+scale_amount_min = 0.015
+scale_amount_max = 0.032
+color_ramp = SubResource("Gradient_bolha2")
+
+[node name="Fumaca" type="CPUParticles2D" parent="Stack2"]
+emitting = false
+position = Vector2(0, -5)
+amount = 3
+texture = ExtResource("3_fumaca")
+lifetime = 0.7
+randomness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(5, 3)
+direction = Vector2(0, -1)
+spread = 20.0
+gravity = Vector2(0, -24)
+initial_velocity_min = 5.0
+initial_velocity_max = 15.0
+scale_amount_min = 0.018
+scale_amount_max = 0.035
+color_ramp = SubResource("Gradient_fumaca2")
+
+; Variação antiga, desativada.
+[node name="Stack3" type="Node2D" parent="."]
+
+[node name="Bolhas" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, 0)
+amount = 11
+texture = ExtResource("2_bolha")
+lifetime = 0.55
+randomness = 0.85
+emission_shape = 3
+emission_rect_extents = Vector2(8, 9)
+direction = Vector2(0, -1)
+spread = 65.0
+gravity = Vector2(0, -18)
+initial_velocity_min = 8.0
+initial_velocity_max = 28.0
+scale_amount_min = 0.018
+scale_amount_max = 0.04
+color_ramp = SubResource("Gradient_bolha3")
+
+[node name="Fumaca" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, -6)
+amount = 6
+texture = ExtResource("3_fumaca")
+lifetime = 0.8
+randomness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(6, 4)
+direction = Vector2(0, -1)
+spread = 26.0
+gravity = Vector2(0, -34)
+initial_velocity_min = 7.0
+initial_velocity_max = 22.0
+scale_amount_min = 0.022
+scale_amount_max = 0.05
+color_ramp = SubResource("Gradient_fumaca3")
+
+[node name="Respingos" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, 4)
+amount = 4
+texture = ExtResource("4_respingo")
+lifetime = 0.6
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(7, 3)
+direction = Vector2(0, 1)
+spread = 25.0
+gravity = Vector2(0, 130)
+initial_velocity_min = 4.0
+initial_velocity_max = 16.0
+scale_amount_min = 0.012
+scale_amount_max = 0.026
+color_ramp = SubResource("Gradient_respingo3")

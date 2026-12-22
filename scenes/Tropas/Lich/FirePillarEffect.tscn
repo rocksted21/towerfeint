@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c2fk1w36a0jtp"]
+
+[ext_resource type="Script" uid="uid://cbomdd2xjph55" path="res://scenes/Tropas/Lich/fire_pillar_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://sgksmlorb40f" path="res://FX/kenney_particle_pack/smoke_09.png" id="2_2w6yf"]
+
+[sub_resource type="Gradient" id="Gradient_faiscas_pilar"]
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 0.95, 0.6, 1, 1, 0.55, 0.12, 0.85, 0.5, 0.08, 0.02, 0)
+
+[node name="FirePillarEffect" type="Node2D" unique_id=1219841584]
+script = ExtResource("1_script")
+
+[node name="Sparks" type="CPUParticles2D" parent="." unique_id=1837539967]
+z_index = -2
+position = Vector2(0, 4)
+emitting = false
+amount = 9
+texture = ExtResource("2_2w6yf")
+lifetime = 0.64
+one_shot = true
+explosiveness = 1.0
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 6.0
+direction = Vector2(0, -1)
+spread = 40.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 20.0
+initial_velocity_max = 55.0
+scale_amount_min = 0.05
+scale_amount_max = 0.1
+color_ramp = SubResource("Gradient_faiscas_pilar")

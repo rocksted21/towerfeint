@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bkrw1i3a7r5h"]
+
+[ext_resource type="Texture2D" uid="uid://bkhnp7s4llrmt" path="res://FX/kenney_particle_pack/muzzle_02.png" id="1_dmt6j"]
+
+[sub_resource type="Gradient" id="Gradient_aura_lich"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(1, 0.75, 0.25, 0.9, 0.85, 0.35, 0.08, 0.55, 0.35, 0.08, 0.35, 0)
+
+[node name="LichFireAura" type="CPUParticles2D" unique_id=2143981310]
+position = Vector2(1, -19)
+amount = 6
+texture = ExtResource("1_dmt6j")
+lifetime = 0.59
+randomness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(9, 3)
+direction = Vector2(0, -1)
+spread = 20.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.2
+scale_amount_max = 0.2
+color_ramp = SubResource("Gradient_aura_lich")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=582578204]

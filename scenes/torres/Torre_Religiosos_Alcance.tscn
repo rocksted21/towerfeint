@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://davibabb1ck5m"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cpmfalisl5wyf" path="res://tilesets/torres_recorte/Torre_Religiosos_Alcance_Nivel1/base_pixelada/base_v2.png" id="3_atk"]
+[ext_resource type="PackedScene" path="res://scenes/Projectiles/Projectile_Religiosos_Luz.tscn" id="4_proj"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_default_0"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_default_1"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_default_2"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_default_3"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="AtlasTexture" id="AT_default_4"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 516, 666)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_default_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="TorreReligiososAlcance" type="Node2D" unique_id=1257454040]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "ReligiososAlcance"
+level_1_projectile_scene = ExtResource("4_proj")
+level_2_projectile_scene = ExtResource("4_proj")
+level_3_projectile_scene = ExtResource("4_proj")
+
+[node name="torre1" type="Node2D" parent="." unique_id=2076532530]
+position = Vector2(0, 16)
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=1805950976]
+
+[node name="Torre" type="AnimatedSprite2D" parent="torre1/Nivel1" unique_id=1285770592]
+texture_filter = 1
+position = Vector2(-1, -40)
+scale = Vector2(0.072072074, 0.072072074)
+sprite_frames = SubResource("SF")
+autoplay = "default"
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1356356616]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

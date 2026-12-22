@@ -1,0 +1,85 @@
+[gd_resource type="TileSet" format=3 uid="uid://bighsenx2vu2u"]
+
+[ext_resource type="Texture2D" uid="uid://beu8nduntwdas" path="res://tilesets/mapas/dungeon-pixel-tileset-for-rpg-and-roguelike-game/PNG/walls_floor.png" id="1_3p104"]
+[ext_resource type="Texture2D" uid="uid://ddhcp6wfsemfb" path="res://tilesets/mapas/dungeon-pixel-tileset-for-rpg-and-roguelike-game/PNG/doors.png" id="1_ge2tl"]
+[ext_resource type="Texture2D" uid="uid://qbq2t82r4gl4" path="res://tilesets/mapas/prison-top-down-pixel-art-pack/PNG/Door_main.png" id="3_xf27g"]
+[ext_resource type="Texture2D" uid="uid://bc255buf5y026" path="res://tilesets/mapas/prison-top-down-pixel-art-pack/PNG/Walls_floor_interrior.png" id="4_n0jdr"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xf27g"]
+texture = ExtResource("1_3p104")
+3:14/0 = 0
+3:13/0 = 0
+3:12/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3p104"]
+texture = ExtResource("1_ge2tl")
+0:15/size_in_atlas = Vector2i(2, 3)
+0:15/0 = 0
+0:15/0/texture_origin = Vector2i(8, 0)
+2:15/size_in_atlas = Vector2i(2, 3)
+2:15/0 = 0
+2:15/0/texture_origin = Vector2i(8, 0)
+0:0/size_in_atlas = Vector2i(2, 3)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(8, 0)
+2:0/size_in_atlas = Vector2i(2, 3)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(8, -8)
+0:9/size_in_atlas = Vector2i(2, 3)
+0:9/0 = 0
+0:9/0/texture_origin = Vector2i(8, 0)
+2:9/size_in_atlas = Vector2i(2, 3)
+2:9/0 = 0
+2:9/0/texture_origin = Vector2i(8, 0)
+4:0/size_in_atlas = Vector2i(2, 3)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(8, 0)
+6:0/size_in_atlas = Vector2i(2, 3)
+6:0/0 = 0
+6:0/0/texture_origin = Vector2i(8, 0)
+4:9/size_in_atlas = Vector2i(2, 3)
+4:9/0 = 0
+4:9/0/texture_origin = Vector2i(8, 0)
+6:9/size_in_atlas = Vector2i(2, 3)
+6:9/0 = 0
+6:9/0/texture_origin = Vector2i(8, 0)
+6:15/size_in_atlas = Vector2i(2, 3)
+6:15/0 = 0
+6:15/0/texture_origin = Vector2i(8, 0)
+4:3/size_in_atlas = Vector2i(2, 3)
+4:3/0 = 0
+4:3/0/texture_origin = Vector2i(8, 0)
+4:6/size_in_atlas = Vector2i(2, 3)
+4:6/0 = 0
+4:6/0/texture_origin = Vector2i(8, 0)
+6:12/size_in_atlas = Vector2i(2, 3)
+6:12/0 = 0
+6:6/size_in_atlas = Vector2i(2, 3)
+6:6/0 = 0
+6:3/size_in_atlas = Vector2i(2, 3)
+6:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n0jdr"]
+texture = ExtResource("3_xf27g")
+5:0/size_in_atlas = Vector2i(3, 2)
+5:0/animation_columns = 1
+5:0/animation_frame_0/duration = 1.0
+5:0/animation_frame_1/duration = 1.0
+5:0/animation_frame_2/duration = 1.0
+5:0/animation_frame_3/duration = 1.0
+5:0/animation_frame_4/duration = 1.0
+5:0/animation_frame_5/duration = 1.0
+5:0/animation_frame_6/duration = 1.0
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1ovw7"]
+texture = ExtResource("4_n0jdr")
+7:4/size_in_atlas = Vector2i(3, 1)
+7:4/0 = 0
+
+[resource]
+sources/1 = SubResource("TileSetAtlasSource_3p104")
+sources/0 = SubResource("TileSetAtlasSource_xf27g")
+sources/2 = SubResource("TileSetAtlasSource_n0jdr")
+sources/3 = SubResource("TileSetAtlasSource_1ovw7")

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c0hitvmp1elit"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dt0q1ohmgtev5" path="res://FX/kenney_particle_pack/PNG (Transparent)/slash_02.png" id="2_tex"]
+
+[sub_resource type="Gradient" id="Gradient_vampelite"]
+colors = PackedColorArray(0.85, 0.92, 1, 0.45, 0.85, 0.92, 1, 0)
+
+[node name="Hit" type="Node2D" unique_id=878364753]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Rasgo" type="CPUParticles2D" parent="." unique_id=273290283]
+z_index = 1
+emitting = false
+amount = 3
+texture = ExtResource("2_tex")
+lifetime = 0.25
+one_shot = true
+explosiveness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(2, 10)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 14.0
+initial_velocity_max = 20.0
+scale_amount_min = 0.07
+scale_amount_max = 0.09
+color = Color(0.85, 0.92, 1, 0.45)
+color_ramp = SubResource("Gradient_vampelite")

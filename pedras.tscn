@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cax6i6jwf15w2"]
+
+[ext_resource type="TileSet" uid="uid://de33ohynueyio" path="res://tilesets/Rocks.tres" id="1_k7pmc"]
+
+[node name="Node2D" type="Node2D" unique_id=1798520488]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=125563710]
+tile_set = ExtResource("1_k7pmc")

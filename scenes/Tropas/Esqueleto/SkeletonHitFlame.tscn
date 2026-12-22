@@ -1,0 +1,56 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/fire_01.png" id="2_fire"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/spark_02.png" id="3_spark"]
+
+; Fogo do golpe de Ossos Amaldiçoados (ver "hit_flame" "light" em
+; troop_registry.gd/troop_combat.gd) — nasce em cima do alvo no instante do
+; impacto. LEVE de propósito: golpe rápido de linha de frente numerosa,
+; não pode competir visualmente com o golpe do Demônio (DemonHitFlame.tscn)
+; — poucas partículas, vida curta, sem fumaça.
+
+[sub_resource type="Gradient" id="Gradient_fogo"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.9, 0.55, 1, 1, 0.5, 0.12, 0.85, 0.6, 0.1, 0.03, 0)
+
+[sub_resource type="Gradient" id="Gradient_faisca"]
+colors = PackedColorArray(1, 0.8, 0.4, 1, 0.9, 0.3, 0.08, 0)
+
+[node name="SkeletonHitFlame" type="Node2D"]
+z_index = 1
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Fogo" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 4
+texture = ExtResource("2_fire")
+lifetime = 0.2
+one_shot = true
+explosiveness = 0.9
+direction = Vector2(0, -1)
+spread = 110.0
+gravity = Vector2(0, -25)
+initial_velocity_min = 16.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.02
+scale_amount_max = 0.04
+color = Color(1, 0.6, 0.2, 1)
+color_ramp = SubResource("Gradient_fogo")
+
+[node name="Faisca" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 2
+texture = ExtResource("3_spark")
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.95
+spread = 180.0
+gravity = Vector2(0, 40)
+initial_velocity_min = 18.0
+initial_velocity_max = 45.0
+scale_amount_min = 0.012
+scale_amount_max = 0.025
+color = Color(1, 0.7, 0.3, 1)
+color_ramp = SubResource("Gradient_faisca")

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TurnZeroTuning" format=3 uid="uid://cr273422i1rww"]
+
+[ext_resource type="Script" uid="uid://btvdeeloy8ro1" path="res://scripts/match/turn_zero/turn_zero_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+prep_seconds = 20.0

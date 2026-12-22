@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TroopSeparationTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/troops/troop_separation_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+body_radius_pixels = 12.0

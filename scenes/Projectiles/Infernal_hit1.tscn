@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://c0hitinf1base"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b8tj1xsuyqx6d" path="res://FX/kenney_particle_pack/PNG (Transparent)/dirt_02.png" id="2_tex_dirt"]
+[ext_resource type="Texture2D" uid="uid://len8np2uw15p" path="res://FX/kenney_particle_pack/PNG (Transparent)/spark_01.png" id="3_tex_spark"]
+
+[sub_resource type="Gradient" id="Gradient_infbone"]
+colors = PackedColorArray(0.82, 0.74, 0.58, 1, 0.7, 0.62, 0.48, 0)
+
+[sub_resource type="Gradient" id="Gradient_infspark"]
+colors = PackedColorArray(1, 0.55, 0.1, 1, 0.9, 0.35, 0.05, 0)
+
+[node name="Hit" type="Node2D"]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Lasca" type="CPUParticles2D" parent="."]
+z_index = 1
+emitting = false
+amount = 3
+texture = ExtResource("2_tex_dirt")
+lifetime = 0.3
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, 1)
+spread = 100.0
+gravity = Vector2(0, 260)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.08
+scale_amount_max = 0.12
+color = Color(0.82, 0.74, 0.58, 1)
+color_ramp = SubResource("Gradient_infbone")
+
+[node name="Faisca" type="CPUParticles2D" parent="."]
+z_index = 1
+emitting = false
+amount = 2
+texture = ExtResource("3_tex_spark")
+lifetime = 0.25
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, -1)
+spread = 130.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 42.0
+scale_amount_min = 0.08
+scale_amount_max = 0.11
+color = Color(1, 0.55, 0.1, 1)
+color_ramp = SubResource("Gradient_infspark")

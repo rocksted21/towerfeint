@@ -1,0 +1,386 @@
+[gd_scene format=4 uid="uid://dcnmaiae8eyal"]
+
+[ext_resource type="TileSet" uid="uid://bej8ng1hdsqa2" path="res://tilesets/FORJA.tres" id="1_l7gdo"]
+[ext_resource type="Texture2D" uid="uid://bq1fh2dnw6ng7" path="res://tilesets/mapas/blacksmith-house-interior-and-exterior-assets/Tiled_files/Smith_forge_taking_tools_full.png" id="2_sb8pe"]
+[ext_resource type="Texture2D" uid="uid://bo74j3wrvrvyy" path="res://tilesets/mapas/blacksmith-house-interior-and-exterior-assets/Tiled_files/Smith_forge_idle_full.png" id="3_ibbxt"]
+[ext_resource type="Texture2D" uid="uid://gnejid341b5b" path="res://tilesets/mapas/blacksmith-house-interior-and-exterior-assets/Tiled_files/Smith_forge_full.png" id="4_uk42n"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h6bkj"]
+atlas = ExtResource("2_sb8pe")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ks4e"]
+atlas = ExtResource("2_sb8pe")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0u7p6"]
+atlas = ExtResource("2_sb8pe")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_82rus"]
+atlas = ExtResource("3_ibbxt")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ikqjt"]
+atlas = ExtResource("3_ibbxt")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cy6bs"]
+atlas = ExtResource("3_ibbxt")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ct2w"]
+atlas = ExtResource("3_ibbxt")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e8562"]
+atlas = ExtResource("3_ibbxt")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kp6o"]
+atlas = ExtResource("3_ibbxt")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpe24"]
+atlas = ExtResource("4_uk42n")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0x423"]
+atlas = ExtResource("4_uk42n")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ht5pq"]
+atlas = ExtResource("4_uk42n")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lef3o"]
+atlas = ExtResource("4_uk42n")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uybrr"]
+atlas = ExtResource("4_uk42n")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fdqsg"]
+atlas = ExtResource("4_uk42n")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1ivv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6bkj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ks4e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0u7p6")
+}],
+"loop": 1,
+"name": &"casting_taking_tool",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_82rus")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ikqjt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cy6bs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ct2w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e8562")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kp6o")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpe24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0x423")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ht5pq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lef3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uybrr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fdqsg")
+}],
+"loop": 1,
+"name": &"martelando",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="Torre_Neutra_Forja" type="Node2D" unique_id=594727148]
+z_index = -2
+
+[node name="nivel1" type="Node2D" parent="." unique_id=730598659]
+position = Vector2(0, -16)
+
+[node name="forja_cenario chao" type="TileMapLayer" parent="nivel1" unique_id=1730268312]
+z_index = -9
+z_as_relative = false
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADx//v/AAAMAAMAAADx//z/AAAMAAMAAADx//3/AAAMAAMAAADx//7/AAAMAAMAAADx////AAARAAMAAADy//v/AAAQAAMAAADy//z/AAALAAMAAADy//3/AAALAAMAAADy//7/AAAMAAMAAADy////AAARAAMAAADz//v/AAAQAAMAAADz//z/AAAQAAMAAADz//3/AAAMAAMAAADz//7/AAANAAMAAADz////AAAMAAMAAAD0//v/AAARAAMAAAD0//z/AAAQAAMAAAD0//3/AAAQAAMAAAD0//7/AAANAAMAAAD0////AAARAAMAAAD1//v/AAAOAAMAAAD1//z/AAARAAMAAAD1//3/AAAMAAMAAAD1//7/AAAOAAMAAAD1////AAARAAMAAAD2//v/AAALAAMAAAD2//z/AAAMAAMAAAD2//3/AAARAAMAAAD2//7/AAAMAAMAAAD2////AAARAAMAAAD3//v/AAANAAMAAAD3//z/AAAQAAMAAAD3//3/AAAPAAMAAAD3//7/AAARAAMAAAD3////AAAMAAMAAAD4//v/AAAQAAMAAAD4//z/AAALAAMAAAD4//3/AAAPAAMAAAD4//7/AAARAAMAAAD4////AAAOAAMAAAD5//v/AAAPAAMAAAD5//z/AAALAAMAAAD5//3/AAAQAAMAAAD5//7/AAARAAMAAAD5////AAAQAAMAAAD6//v/AAANAAMAAAD6//z/AAALAAMAAAD6//3/AAALAAMAAAD6//7/AAARAAMAAAD6////AAAMAAMAAAD7//v/AAALAAMAAAD7//z/AAARAAMAAAD7//3/AAAMAAMAAAD7//7/AAALAAMAAAD7////AAAMAAMAAAD8//v/AAAQAAMAAAD8//z/AAALAAMAAAD8//3/AAAOAAMAAAD8//7/AAAOAAMAAAD8////AAANAAMAAAD9//v/AAAMAAMAAAD9//z/AAAMAAMAAAD9//3/AAAOAAMAAAD9//7/AAANAAMAAAD9////AAAQAAMAAAD+//v/AAAMAAMAAAD+//z/AAANAAMAAAD+//3/AAAMAAMAAAD+//7/AAAMAAMAAAD+////AAAMAAMAAAD///v/AAAPAAMAAAD///z/AAAMAAMAAAD///3/AAANAAMAAAD///7/AAARAAMAAAD/////AAARAAMAAAAAAPv/AAAMAAMAAAAAAPz/AAAMAAMAAAAAAP3/AAANAAMAAAAAAP7/AAARAAMAAAAAAP//AAAMAAMAAAABAPv/AAAMAAMAAAABAPz/AAAOAAMAAAABAP3/AAALAAMAAAABAP7/AAARAAMAAAABAP//AAARAAMAAAACAPv/AAARAAMAAAACAPz/AAARAAMAAAACAP3/AAALAAMAAAACAP7/AAAMAAMAAAACAP//AAANAAMAAAADAPv/AAAQAAMAAAADAPz/AAAPAAMAAAADAP3/AAANAAMAAAADAP7/AAANAAMAAAADAP//AAAOAAMAAAAEAPv/AAAPAAMAAAAEAPz/AAAPAAMAAAAEAP3/AAARAAMAAAAEAP7/AAAOAAMAAAAEAP//AAALAAMAAAAFAPv/AAAOAAMAAAAFAPz/AAAQAAMAAAAFAP3/AAAPAAMAAAAFAP7/AAAMAAMAAAAFAP//AAANAAMAAAAGAPv/AAANAAMAAAAGAPz/AAAPAAMAAAAGAP3/AAAPAAMAAAAGAP7/AAANAAMAAAAGAP//AAALAAMAAAAHAPv/AAANAAMAAAAHAPz/AAANAAMAAAAHAP3/AAAPAAMAAAAHAP7/AAAPAAMAAAAHAP//AAAOAAMAAAAIAPv/AAAOAAMAAAAIAPz/AAARAAMAAAAIAP3/AAAMAAMAAAAIAP7/AAAMAAMAAAAIAP//AAAPAAMAAAAJAPv/AAAMAAMAAAAJAPz/AAAOAAMAAAAJAP3/AAAPAAMAAAAJAP7/AAALAAMAAAAJAP//AAAPAAMAAAAKAPv/AAAMAAMAAAAKAPz/AAARAAMAAAAKAP3/AAANAAMAAAAKAP7/AAAQAAMAAAAKAP//AAAOAAMAAAALAPv/AAAQAAMAAAALAPz/AAAQAAMAAAALAP3/AAAPAAMAAAALAP7/AAAPAAMAAAALAP//AAARAAMAAAAMAPv/AAAMAAMAAAAMAPz/AAAMAAMAAAAMAP3/AAARAAMAAAAMAP7/AAANAAMAAAAMAP//AAALAAMAAAANAPv/AAALAAMAAAANAPz/AAALAAMAAAANAP3/AAAQAAMAAAANAP7/AAANAAMAAAANAP//AAARAAMAAAAOAPv/AAANAAMAAAAOAPz/AAANAAMAAAAOAP3/AAAMAAMAAAAOAP7/AAARAAMAAAAOAP//AAANAAMAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_cenario paredes" type="TileMapLayer" parent="nivel1" unique_id=260774468]
+z_index = -4
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADz//v/AAAQAAAAAAD0//v/AAAMAAAAAAD1//v/AAATAAAAAAD2//v/AAATAAAAAAD3//v/AAANAAAAAAD4//v/AAAQAAAAAAD5//v/AAAOAAAAAAD6//v/AAASAAAAAAD7//v/AAAVAAAAAAD8//v/AAAWAAAAAAD9//v/AAARAAAAAAD+//v/AAALAAAAAAD///v/AAAOAAAAAAAAAPv/AAAPAAAAAAABAPv/AAAMAAAAAAACAPv/AAARAAAAAAADAPv/AAASAAAAAAAEAPv/AAAQAAAAAAAFAPv/AAAQAAAAAAAGAPv/AAARAAAAAAAHAPv/AAAQAAAAAAAIAPv/AAAUAAAAAAAJAPv/AAAQAAAAAAAKAPv/AAARAAAAAAALAPv/AAAVAAAAAAAMAPv/AAAWAAAAAAANAPv/AAANAAAAAAAOAPv/AAASAAAAAADx//v/AAALAAAAAADw//v/AAAKAAAAAADy//v/AAAUAAAAAAAPAPv/AAAYAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja" type="TileMapLayer" parent="nivel1" unique_id=986383044]
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith2" type="AnimatedSprite2D" parent="nivel1/forja" unique_id=823663555]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro2" type="Area2D" parent="nivel1/forja" unique_id=190365846]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel1/forja/Tiro2" unique_id=1217595326]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="FORJA" type="TileMapLayer" parent="nivel1/forja" unique_id=801439743]
+scale = Vector2(0.75, 0.75)
+tile_map_data = PackedByteArray("AAAAAP3/AQABAAMAAAAAAAAAAgAAAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_lados2" type="TileMapLayer" parent="nivel1/forja/FORJA" unique_id=360112388]
+tile_map_data = PackedByteArray("AAACAP7/AQAEAAIAAAD+//7/AQAAAAIAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel1/forja/FORJA/forja_lados2" unique_id=1955439725]
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel1/forja/FORJA" unique_id=1536670861]
+visible = false
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith" type="AnimatedSprite2D" parent="nivel1/forja" unique_id=1564958723]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro1" type="Area2D" parent="nivel1/forja" unique_id=1223001406]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel1/forja/Tiro1" unique_id=194537949]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="nivel2" type="Node2D" parent="." unique_id=706647477]
+position = Vector2(0, -16)
+
+[node name="forja_cenario chao" type="TileMapLayer" parent="nivel2" unique_id=1266479086]
+z_index = -9
+z_as_relative = false
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADx//v/AAAMAAMAAADx//z/AAAMAAMAAADx//3/AAAMAAMAAADx//7/AAAMAAMAAADx////AAARAAMAAADy//v/AAAQAAMAAADy//z/AAALAAMAAADy//3/AAALAAMAAADy//7/AAAMAAMAAADy////AAARAAMAAADz//v/AAAQAAMAAADz//z/AAAQAAMAAADz//3/AAAMAAMAAADz//7/AAANAAMAAADz////AAAMAAMAAAD0//v/AAARAAMAAAD0//z/AAAQAAMAAAD0//3/AAAQAAMAAAD0//7/AAANAAMAAAD0////AAARAAMAAAD1//v/AAAOAAMAAAD1//z/AAARAAMAAAD1//3/AAAMAAMAAAD1//7/AAAOAAMAAAD1////AAARAAMAAAD2//v/AAALAAMAAAD2//z/AAAMAAMAAAD2//3/AAARAAMAAAD2//7/AAAMAAMAAAD2////AAARAAMAAAD3//v/AAANAAMAAAD3//z/AAAQAAMAAAD3//3/AAAPAAMAAAD3//7/AAARAAMAAAD3////AAAMAAMAAAD4//v/AAAQAAMAAAD4//z/AAALAAMAAAD4//3/AAAPAAMAAAD4//7/AAARAAMAAAD4////AAAOAAMAAAD5//v/AAAPAAMAAAD5//z/AAALAAMAAAD5//3/AAAQAAMAAAD5//7/AAARAAMAAAD5////AAAQAAMAAAD6//v/AAANAAMAAAD6//z/AAALAAMAAAD6//3/AAALAAMAAAD6//7/AAARAAMAAAD6////AAAMAAMAAAD7//v/AAALAAMAAAD7//z/AAARAAMAAAD7//3/AAAMAAMAAAD7//7/AAALAAMAAAD7////AAAMAAMAAAD8//v/AAAQAAMAAAD8//z/AAALAAMAAAD8//3/AAAOAAMAAAD8//7/AAAOAAMAAAD8////AAANAAMAAAD9//v/AAAMAAMAAAD9//z/AAAMAAMAAAD9//3/AAAOAAMAAAD9//7/AAANAAMAAAD9////AAAQAAMAAAD+//v/AAAMAAMAAAD+//z/AAANAAMAAAD+//3/AAAMAAMAAAD+//7/AAAMAAMAAAD+////AAAMAAMAAAD///v/AAAPAAMAAAD///z/AAAMAAMAAAD///3/AAANAAMAAAD///7/AAARAAMAAAD/////AAARAAMAAAAAAPv/AAAMAAMAAAAAAPz/AAAMAAMAAAAAAP3/AAANAAMAAAAAAP7/AAARAAMAAAAAAP//AAAMAAMAAAABAPv/AAAMAAMAAAABAPz/AAAOAAMAAAABAP3/AAALAAMAAAABAP7/AAARAAMAAAABAP//AAARAAMAAAACAPv/AAARAAMAAAACAPz/AAARAAMAAAACAP3/AAALAAMAAAACAP7/AAAMAAMAAAACAP//AAANAAMAAAADAPv/AAAQAAMAAAADAPz/AAAPAAMAAAADAP3/AAANAAMAAAADAP7/AAANAAMAAAADAP//AAAOAAMAAAAEAPv/AAAPAAMAAAAEAPz/AAAPAAMAAAAEAP3/AAARAAMAAAAEAP7/AAAOAAMAAAAEAP//AAALAAMAAAAFAPv/AAAOAAMAAAAFAPz/AAAQAAMAAAAFAP3/AAAPAAMAAAAFAP7/AAAMAAMAAAAFAP//AAANAAMAAAAGAPv/AAANAAMAAAAGAPz/AAAPAAMAAAAGAP3/AAAPAAMAAAAGAP7/AAANAAMAAAAGAP//AAALAAMAAAAHAPv/AAANAAMAAAAHAPz/AAANAAMAAAAHAP3/AAAPAAMAAAAHAP7/AAAPAAMAAAAHAP//AAAOAAMAAAAIAPv/AAAOAAMAAAAIAPz/AAARAAMAAAAIAP3/AAAMAAMAAAAIAP7/AAAMAAMAAAAIAP//AAAPAAMAAAAJAPv/AAAMAAMAAAAJAPz/AAAOAAMAAAAJAP3/AAAPAAMAAAAJAP7/AAALAAMAAAAJAP//AAAPAAMAAAAKAPv/AAAMAAMAAAAKAPz/AAARAAMAAAAKAP3/AAANAAMAAAAKAP7/AAAQAAMAAAAKAP//AAAOAAMAAAALAPv/AAAQAAMAAAALAPz/AAAQAAMAAAALAP3/AAAPAAMAAAALAP7/AAAPAAMAAAALAP//AAARAAMAAAAMAPv/AAAMAAMAAAAMAPz/AAAMAAMAAAAMAP3/AAARAAMAAAAMAP7/AAANAAMAAAAMAP//AAALAAMAAAANAPv/AAALAAMAAAANAPz/AAALAAMAAAANAP3/AAAQAAMAAAANAP7/AAANAAMAAAANAP//AAARAAMAAAAOAPv/AAANAAMAAAAOAPz/AAANAAMAAAAOAP3/AAAMAAMAAAAOAP7/AAARAAMAAAAOAP//AAANAAMAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_cenario paredes" type="TileMapLayer" parent="nivel2" unique_id=733462753]
+z_index = -4
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADz//v/AAAQAAAAAAD0//v/AAAMAAAAAAD1//v/AAATAAAAAAD2//v/AAATAAAAAAD3//v/AAANAAAAAAD4//v/AAAQAAAAAAD5//v/AAAOAAAAAAD6//v/AAASAAAAAAD7//v/AAAVAAAAAAD8//v/AAAWAAAAAAD9//v/AAARAAAAAAD+//v/AAALAAAAAAD///v/AAAOAAAAAAAAAPv/AAAPAAAAAAABAPv/AAAMAAAAAAACAPv/AAARAAAAAAADAPv/AAASAAAAAAAEAPv/AAAQAAAAAAAFAPv/AAAQAAAAAAAGAPv/AAARAAAAAAAHAPv/AAAQAAAAAAAIAPv/AAAUAAAAAAAJAPv/AAAQAAAAAAAKAPv/AAARAAAAAAALAPv/AAAVAAAAAAAMAPv/AAAWAAAAAAANAPv/AAANAAAAAAAOAPv/AAASAAAAAADx//v/AAALAAAAAADw//v/AAAKAAAAAADy//v/AAAUAAAAAAAPAPv/AAAYAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja" type="TileMapLayer" parent="nivel2" unique_id=1371344622]
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith2" type="AnimatedSprite2D" parent="nivel2/forja" unique_id=673883428]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro2" type="Area2D" parent="nivel2/forja" unique_id=113872964]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel2/forja/Tiro2" unique_id=1304952352]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="FORJA" type="TileMapLayer" parent="nivel2/forja" unique_id=1864770421]
+scale = Vector2(0.75, 0.75)
+tile_map_data = PackedByteArray("AAAAAP3/AQABAAMAAAAAAAAAAgAAAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_lados2" type="TileMapLayer" parent="nivel2/forja/FORJA" unique_id=1250659694]
+tile_map_data = PackedByteArray("AAACAP7/AQAEAAIAAAD+//7/AQAAAAIAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel2/forja/FORJA/forja_lados2" unique_id=2137536491]
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel2/forja/FORJA" unique_id=1795363938]
+visible = false
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith" type="AnimatedSprite2D" parent="nivel2/forja" unique_id=737744322]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro1" type="Area2D" parent="nivel2/forja" unique_id=173018240]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel2/forja/Tiro1" unique_id=1825846127]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="nivel3" type="Node2D" parent="." unique_id=1410464140]
+position = Vector2(0, -16)
+
+[node name="forja_cenario chao" type="TileMapLayer" parent="nivel3" unique_id=1794063092]
+z_index = -9
+z_as_relative = false
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADx//v/AAAMAAMAAADx//z/AAAMAAMAAADx//3/AAAMAAMAAADx//7/AAAMAAMAAADx////AAARAAMAAADy//v/AAAQAAMAAADy//z/AAALAAMAAADy//3/AAALAAMAAADy//7/AAAMAAMAAADy////AAARAAMAAADz//v/AAAQAAMAAADz//z/AAAQAAMAAADz//3/AAAMAAMAAADz//7/AAANAAMAAADz////AAAMAAMAAAD0//v/AAARAAMAAAD0//z/AAAQAAMAAAD0//3/AAAQAAMAAAD0//7/AAANAAMAAAD0////AAARAAMAAAD1//v/AAAOAAMAAAD1//z/AAARAAMAAAD1//3/AAAMAAMAAAD1//7/AAAOAAMAAAD1////AAARAAMAAAD2//v/AAALAAMAAAD2//z/AAAMAAMAAAD2//3/AAARAAMAAAD2//7/AAAMAAMAAAD2////AAARAAMAAAD3//v/AAANAAMAAAD3//z/AAAQAAMAAAD3//3/AAAPAAMAAAD3//7/AAARAAMAAAD3////AAAMAAMAAAD4//v/AAAQAAMAAAD4//z/AAALAAMAAAD4//3/AAAPAAMAAAD4//7/AAARAAMAAAD4////AAAOAAMAAAD5//v/AAAPAAMAAAD5//z/AAALAAMAAAD5//3/AAAQAAMAAAD5//7/AAARAAMAAAD5////AAAQAAMAAAD6//v/AAANAAMAAAD6//z/AAALAAMAAAD6//3/AAALAAMAAAD6//7/AAARAAMAAAD6////AAAMAAMAAAD7//v/AAALAAMAAAD7//z/AAARAAMAAAD7//3/AAAMAAMAAAD7//7/AAALAAMAAAD7////AAAMAAMAAAD8//v/AAAQAAMAAAD8//z/AAALAAMAAAD8//3/AAAOAAMAAAD8//7/AAAOAAMAAAD8////AAANAAMAAAD9//v/AAAMAAMAAAD9//z/AAAMAAMAAAD9//3/AAAOAAMAAAD9//7/AAANAAMAAAD9////AAAQAAMAAAD+//v/AAAMAAMAAAD+//z/AAANAAMAAAD+//3/AAAMAAMAAAD+//7/AAAMAAMAAAD+////AAAMAAMAAAD///v/AAAPAAMAAAD///z/AAAMAAMAAAD///3/AAANAAMAAAD///7/AAARAAMAAAD/////AAARAAMAAAAAAPv/AAAMAAMAAAAAAPz/AAAMAAMAAAAAAP3/AAANAAMAAAAAAP7/AAARAAMAAAAAAP//AAAMAAMAAAABAPv/AAAMAAMAAAABAPz/AAAOAAMAAAABAP3/AAALAAMAAAABAP7/AAARAAMAAAABAP//AAARAAMAAAACAPv/AAARAAMAAAACAPz/AAARAAMAAAACAP3/AAALAAMAAAACAP7/AAAMAAMAAAACAP//AAANAAMAAAADAPv/AAAQAAMAAAADAPz/AAAPAAMAAAADAP3/AAANAAMAAAADAP7/AAANAAMAAAADAP//AAAOAAMAAAAEAPv/AAAPAAMAAAAEAPz/AAAPAAMAAAAEAP3/AAARAAMAAAAEAP7/AAAOAAMAAAAEAP//AAALAAMAAAAFAPv/AAAOAAMAAAAFAPz/AAAQAAMAAAAFAP3/AAAPAAMAAAAFAP7/AAAMAAMAAAAFAP//AAANAAMAAAAGAPv/AAANAAMAAAAGAPz/AAAPAAMAAAAGAP3/AAAPAAMAAAAGAP7/AAANAAMAAAAGAP//AAALAAMAAAAHAPv/AAANAAMAAAAHAPz/AAANAAMAAAAHAP3/AAAPAAMAAAAHAP7/AAAPAAMAAAAHAP//AAAOAAMAAAAIAPv/AAAOAAMAAAAIAPz/AAARAAMAAAAIAP3/AAAMAAMAAAAIAP7/AAAMAAMAAAAIAP//AAAPAAMAAAAJAPv/AAAMAAMAAAAJAPz/AAAOAAMAAAAJAP3/AAAPAAMAAAAJAP7/AAALAAMAAAAJAP//AAAPAAMAAAAKAPv/AAAMAAMAAAAKAPz/AAARAAMAAAAKAP3/AAANAAMAAAAKAP7/AAAQAAMAAAAKAP//AAAOAAMAAAALAPv/AAAQAAMAAAALAPz/AAAQAAMAAAALAP3/AAAPAAMAAAALAP7/AAAPAAMAAAALAP//AAARAAMAAAAMAPv/AAAMAAMAAAAMAPz/AAAMAAMAAAAMAP3/AAARAAMAAAAMAP7/AAANAAMAAAAMAP//AAALAAMAAAANAPv/AAALAAMAAAANAPz/AAALAAMAAAANAP3/AAAQAAMAAAANAP7/AAANAAMAAAANAP//AAARAAMAAAAOAPv/AAANAAMAAAAOAPz/AAANAAMAAAAOAP3/AAAMAAMAAAAOAP7/AAARAAMAAAAOAP//AAANAAMAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_cenario paredes" type="TileMapLayer" parent="nivel3" unique_id=1148389480]
+z_index = -4
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADz//v/AAAQAAAAAAD0//v/AAAMAAAAAAD1//v/AAATAAAAAAD2//v/AAATAAAAAAD3//v/AAANAAAAAAD4//v/AAAQAAAAAAD5//v/AAAOAAAAAAD6//v/AAASAAAAAAD7//v/AAAVAAAAAAD8//v/AAAWAAAAAAD9//v/AAARAAAAAAD+//v/AAALAAAAAAD///v/AAAOAAAAAAAAAPv/AAAPAAAAAAABAPv/AAAMAAAAAAACAPv/AAARAAAAAAADAPv/AAASAAAAAAAEAPv/AAAQAAAAAAAFAPv/AAAQAAAAAAAGAPv/AAARAAAAAAAHAPv/AAAQAAAAAAAIAPv/AAAUAAAAAAAJAPv/AAAQAAAAAAAKAPv/AAARAAAAAAALAPv/AAAVAAAAAAAMAPv/AAAWAAAAAAANAPv/AAANAAAAAAAOAPv/AAASAAAAAADx//v/AAALAAAAAADw//v/AAAKAAAAAADy//v/AAAUAAAAAAAPAPv/AAAYAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja" type="TileMapLayer" parent="nivel3" unique_id=1179615931]
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith2" type="AnimatedSprite2D" parent="nivel3/forja" unique_id=943728520]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro2" type="Area2D" parent="nivel3/forja" unique_id=2029158778]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel3/forja/Tiro2" unique_id=1386572319]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="FORJA" type="TileMapLayer" parent="nivel3/forja" unique_id=2125049156]
+scale = Vector2(0.75, 0.75)
+tile_map_data = PackedByteArray("AAAAAP3/AQABAAMAAAAAAAAAAgAAAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_lados2" type="TileMapLayer" parent="nivel3/forja/FORJA" unique_id=869174081]
+tile_map_data = PackedByteArray("AAACAP7/AQAEAAIAAAD+//7/AQAAAAIAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel3/forja/FORJA/forja_lados2" unique_id=482729712]
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel3/forja/FORJA" unique_id=1756875141]
+visible = false
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith" type="AnimatedSprite2D" parent="nivel3/forja" unique_id=680573564]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro1" type="Area2D" parent="nivel3/forja" unique_id=1519118824]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel3/forja/Tiro1" unique_id=899143530]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="nivel4" type="Node2D" parent="." unique_id=229048599]
+position = Vector2(0, -16)
+
+[node name="forja_cenario chao" type="TileMapLayer" parent="nivel4" unique_id=1846077520]
+z_index = -9
+z_as_relative = false
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADx//v/AAAMAAMAAADx//z/AAAMAAMAAADx//3/AAAMAAMAAADx//7/AAAMAAMAAADx////AAARAAMAAADy//v/AAAQAAMAAADy//z/AAALAAMAAADy//3/AAALAAMAAADy//7/AAAMAAMAAADy////AAARAAMAAADz//v/AAAQAAMAAADz//z/AAAQAAMAAADz//3/AAAMAAMAAADz//7/AAANAAMAAADz////AAAMAAMAAAD0//v/AAARAAMAAAD0//z/AAAQAAMAAAD0//3/AAAQAAMAAAD0//7/AAANAAMAAAD0////AAARAAMAAAD1//v/AAAOAAMAAAD1//z/AAARAAMAAAD1//3/AAAMAAMAAAD1//7/AAAOAAMAAAD1////AAARAAMAAAD2//v/AAALAAMAAAD2//z/AAAMAAMAAAD2//3/AAARAAMAAAD2//7/AAAMAAMAAAD2////AAARAAMAAAD3//v/AAANAAMAAAD3//z/AAAQAAMAAAD3//3/AAAPAAMAAAD3//7/AAARAAMAAAD3////AAAMAAMAAAD4//v/AAAQAAMAAAD4//z/AAALAAMAAAD4//3/AAAPAAMAAAD4//7/AAARAAMAAAD4////AAAOAAMAAAD5//v/AAAPAAMAAAD5//z/AAALAAMAAAD5//3/AAAQAAMAAAD5//7/AAARAAMAAAD5////AAAQAAMAAAD6//v/AAANAAMAAAD6//z/AAALAAMAAAD6//3/AAALAAMAAAD6//7/AAARAAMAAAD6////AAAMAAMAAAD7//v/AAALAAMAAAD7//z/AAARAAMAAAD7//3/AAAMAAMAAAD7//7/AAALAAMAAAD7////AAAMAAMAAAD8//v/AAAQAAMAAAD8//z/AAALAAMAAAD8//3/AAAOAAMAAAD8//7/AAAOAAMAAAD8////AAANAAMAAAD9//v/AAAMAAMAAAD9//z/AAAMAAMAAAD9//3/AAAOAAMAAAD9//7/AAANAAMAAAD9////AAAQAAMAAAD+//v/AAAMAAMAAAD+//z/AAANAAMAAAD+//3/AAAMAAMAAAD+//7/AAAMAAMAAAD+////AAAMAAMAAAD///v/AAAPAAMAAAD///z/AAAMAAMAAAD///3/AAANAAMAAAD///7/AAARAAMAAAD/////AAARAAMAAAAAAPv/AAAMAAMAAAAAAPz/AAAMAAMAAAAAAP3/AAANAAMAAAAAAP7/AAARAAMAAAAAAP//AAAMAAMAAAABAPv/AAAMAAMAAAABAPz/AAAOAAMAAAABAP3/AAALAAMAAAABAP7/AAARAAMAAAABAP//AAARAAMAAAACAPv/AAARAAMAAAACAPz/AAARAAMAAAACAP3/AAALAAMAAAACAP7/AAAMAAMAAAACAP//AAANAAMAAAADAPv/AAAQAAMAAAADAPz/AAAPAAMAAAADAP3/AAANAAMAAAADAP7/AAANAAMAAAADAP//AAAOAAMAAAAEAPv/AAAPAAMAAAAEAPz/AAAPAAMAAAAEAP3/AAARAAMAAAAEAP7/AAAOAAMAAAAEAP//AAALAAMAAAAFAPv/AAAOAAMAAAAFAPz/AAAQAAMAAAAFAP3/AAAPAAMAAAAFAP7/AAAMAAMAAAAFAP//AAANAAMAAAAGAPv/AAANAAMAAAAGAPz/AAAPAAMAAAAGAP3/AAAPAAMAAAAGAP7/AAANAAMAAAAGAP//AAALAAMAAAAHAPv/AAANAAMAAAAHAPz/AAANAAMAAAAHAP3/AAAPAAMAAAAHAP7/AAAPAAMAAAAHAP//AAAOAAMAAAAIAPv/AAAOAAMAAAAIAPz/AAARAAMAAAAIAP3/AAAMAAMAAAAIAP7/AAAMAAMAAAAIAP//AAAPAAMAAAAJAPv/AAAMAAMAAAAJAPz/AAAOAAMAAAAJAP3/AAAPAAMAAAAJAP7/AAALAAMAAAAJAP//AAAPAAMAAAAKAPv/AAAMAAMAAAAKAPz/AAARAAMAAAAKAP3/AAANAAMAAAAKAP7/AAAQAAMAAAAKAP//AAAOAAMAAAALAPv/AAAQAAMAAAALAPz/AAAQAAMAAAALAP3/AAAPAAMAAAALAP7/AAAPAAMAAAALAP//AAARAAMAAAAMAPv/AAAMAAMAAAAMAPz/AAAMAAMAAAAMAP3/AAARAAMAAAAMAP7/AAANAAMAAAAMAP//AAALAAMAAAANAPv/AAALAAMAAAANAPz/AAALAAMAAAANAP3/AAAQAAMAAAANAP7/AAANAAMAAAANAP//AAARAAMAAAAOAPv/AAANAAMAAAAOAPz/AAANAAMAAAAOAP3/AAAMAAMAAAAOAP7/AAARAAMAAAAOAP//AAANAAMAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_cenario paredes" type="TileMapLayer" parent="nivel4" unique_id=856491483]
+z_index = -4
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AADz//v/AAAQAAAAAAD0//v/AAAMAAAAAAD1//v/AAATAAAAAAD2//v/AAATAAAAAAD3//v/AAANAAAAAAD4//v/AAAQAAAAAAD5//v/AAAOAAAAAAD6//v/AAASAAAAAAD7//v/AAAVAAAAAAD8//v/AAAWAAAAAAD9//v/AAARAAAAAAD+//v/AAALAAAAAAD///v/AAAOAAAAAAAAAPv/AAAPAAAAAAABAPv/AAAMAAAAAAACAPv/AAARAAAAAAADAPv/AAASAAAAAAAEAPv/AAAQAAAAAAAFAPv/AAAQAAAAAAAGAPv/AAARAAAAAAAHAPv/AAAQAAAAAAAIAPv/AAAUAAAAAAAJAPv/AAAQAAAAAAAKAPv/AAARAAAAAAALAPv/AAAVAAAAAAAMAPv/AAAWAAAAAAANAPv/AAANAAAAAAAOAPv/AAASAAAAAADx//v/AAALAAAAAADw//v/AAAKAAAAAADy//v/AAAUAAAAAAAPAPv/AAAYAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja" type="TileMapLayer" parent="nivel4" unique_id=1451888409]
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith2" type="AnimatedSprite2D" parent="nivel4/forja" unique_id=1811111341]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro2" type="Area2D" parent="nivel4/forja" unique_id=858735942]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel4/forja/Tiro2" unique_id=1660327252]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="FORJA" type="TileMapLayer" parent="nivel4/forja" unique_id=351997581]
+scale = Vector2(0.75, 0.75)
+tile_map_data = PackedByteArray("AAAAAP3/AQABAAMAAAAAAAAAAgAAAAAAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_lados2" type="TileMapLayer" parent="nivel4/forja/FORJA" unique_id=1452271622]
+tile_map_data = PackedByteArray("AAACAP7/AQAEAAIAAAD+//7/AQAAAAIAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel4/forja/FORJA/forja_lados2" unique_id=1296675716]
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="forja_topo" type="TileMapLayer" parent="nivel4/forja/FORJA" unique_id=399934950]
+visible = false
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAPz/AQABAAIAAAAAAPr/AQAAAAAAAAAAAPv/AQAAAAEAAAA=")
+tile_set = ExtResource("1_l7gdo")
+
+[node name="Smith" type="AnimatedSprite2D" parent="nivel4/forja" unique_id=1776871149]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro1" type="Area2D" parent="nivel4/forja" unique_id=573608673]
+position = Vector2(2, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nivel4/forja/Tiro1" unique_id=365431520]
+shape = SubResource("CircleShape2D_q1ivv")

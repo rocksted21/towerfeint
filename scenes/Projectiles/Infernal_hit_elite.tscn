@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c0hitinf1elit"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cojam6kkrgrs3" path="res://FX/kenney_particle_pack/PNG (Transparent)/scorch_02.png" id="2_tex"]
+
+[sub_resource type="Curve" id="Curve_infscorch"]
+_data = [Vector2(0, 0.25), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_infscorch"]
+offsets = PackedFloat32Array(0, 0.85, 1)
+colors = PackedColorArray(1, 0.45, 0.05, 1, 0.08, 0.03, 0.02, 1, 0.08, 0.03, 0.02, 0)
+
+[node name="Hit" type="Node2D"]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Queimadura" type="CPUParticles2D" parent="."]
+z_index = 1
+emitting = false
+amount = 1
+texture = ExtResource("2_tex")
+lifetime = 0.35
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 0.0
+scale_amount_min = 0.2
+scale_amount_max = 0.2
+scale_amount_curve = SubResource("Curve_infscorch")
+color = Color(1, 0.45, 0.05, 1)
+color_ramp = SubResource("Gradient_infscorch")

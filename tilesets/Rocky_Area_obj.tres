@@ -1,0 +1,72 @@
+[gd_resource type="TileSet" format=3 uid="uid://bl0ydqdlbotip"]
+
+[ext_resource type="Texture2D" uid="uid://d3ga0kn2qnbut" path="res://tilesets/objetos/rocky-area-objects-pixel-art/PNG/Objects.png" id="1_ly3j6"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jojn3"]
+texture = ExtResource("1_ly3j6")
+0:32/size_in_atlas = Vector2i(5, 5)
+0:32/0 = 0
+0:32/0/texture_origin = Vector2i(-8, -8)
+34:11/size_in_atlas = Vector2i(4, 4)
+34:11/0 = 0
+34:11/0/texture_origin = Vector2i(8, 0)
+35:9/size_in_atlas = Vector2i(3, 2)
+35:9/0 = 0
+12:37/size_in_atlas = Vector2i(5, 4)
+12:37/0 = 0
+6:42/size_in_atlas = Vector2i(3, 3)
+6:42/0 = 0
+0:42/size_in_atlas = Vector2i(5, 3)
+0:42/0 = 0
+32:19/size_in_atlas = Vector2i(3, 3)
+32:19/0 = 0
+0:8/size_in_atlas = Vector2i(3, 3)
+0:8/0 = 0
+13:0/size_in_atlas = Vector2i(2, 2)
+13:0/0 = 0
+2:0/size_in_atlas = Vector2i(2, 2)
+2:0/0 = 0
+0:6/size_in_atlas = Vector2i(2, 2)
+0:6/0 = 0
+8:37/size_in_atlas = Vector2i(4, 5)
+8:37/0 = 0
+4:37/size_in_atlas = Vector2i(4, 5)
+4:37/0 = 0
+4:37/0/texture_origin = Vector2i(8, -8)
+22:19/size_in_atlas = Vector2i(6, 5)
+22:19/0 = 0
+22:19/0/texture_origin = Vector2i(8, -8)
+22:24/size_in_atlas = Vector2i(5, 2)
+22:24/0 = 0
+32:0/size_in_atlas = Vector2i(2, 2)
+32:0/0 = 0
+28:19/size_in_atlas = Vector2i(4, 3)
+28:19/0 = 0
+14:8/size_in_atlas = Vector2i(2, 3)
+14:8/0 = 0
+10:8/size_in_atlas = Vector2i(3, 3)
+10:8/0 = 0
+0:25/size_in_atlas = Vector2i(2, 2)
+0:25/0 = 0
+26:9/size_in_atlas = Vector2i(2, 2)
+26:9/0 = 0
+24:9/size_in_atlas = Vector2i(2, 2)
+24:9/0 = 0
+4:26/size_in_atlas = Vector2i(2, 3)
+4:26/0 = 0
+20:40/size_in_atlas = Vector2i(3, 3)
+20:40/0 = 0
+6:17/size_in_atlas = Vector2i(2, 2)
+6:17/0 = 0
+34:29/size_in_atlas = Vector2i(4, 2)
+34:29/0 = 0
+26:36/size_in_atlas = Vector2i(5, 4)
+26:36/0 = 0
+35:15/size_in_atlas = Vector2i(3, 4)
+35:15/0 = 0
+30:11/size_in_atlas = Vector2i(4, 4)
+30:11/0 = 0
+30:11/0/texture_origin = Vector2i(8, 0)
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_jojn3")

@@ -1,0 +1,1046 @@
+{
+ "orc/melee_base/1": {
+  "w": 40,
+  "h": 50,
+  "left": -22.0,
+  "right": 18.0,
+  "top": -45.0,
+  "foot": 5.0,
+  "cores": 16,
+  "scales": [
+   1.0,
+   1.143
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/Orc"
+  ],
+  "scene": "Torre_Orc_MeleeBase.tscn"
+ },
+ "orc/melee_base/2": {
+  "w": 47,
+  "h": 55,
+  "left": -26.0,
+  "right": 21.0,
+  "top": -50.0,
+  "foot": 5.0,
+  "cores": 16,
+  "scales": [
+   1.0,
+   1.343
+  ],
+  "sprites": [
+   "Sombra",
+   "Orc"
+  ],
+  "scene": "Torre_Orc_MeleeBase_Nivel2.tscn"
+ },
+ "orc/melee_base/3": {
+  "w": 52,
+  "h": 67,
+  "left": -26.0,
+  "right": 26.0,
+  "top": -61.0,
+  "foot": 6.0,
+  "cores": 16,
+  "scales": [
+   1.0,
+   1.486
+  ],
+  "sprites": [
+   "Sombra",
+   "Orc"
+  ],
+  "scene": "Torre_Orc_MeleeBase_Nivel3.tscn"
+ },
+ "orc/melee_especial/1": {
+  "w": 34,
+  "h": 40,
+  "left": -17.0,
+  "right": 17.0,
+  "top": -36.0,
+  "foot": 4.0,
+  "cores": 17,
+  "scales": [
+   0.971,
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/Orc"
+  ],
+  "scene": "Torre_Orc_MeleeEspecial.tscn"
+ },
+ "orc/melee_especial/2": {
+  "w": 36,
+  "h": 45,
+  "left": -18.0,
+  "right": 18.0,
+  "top": -41.0,
+  "foot": 4.0,
+  "cores": 17,
+  "scales": [
+   1.0,
+   1.029
+  ],
+  "sprites": [
+   "Sombra",
+   "Orc"
+  ],
+  "scene": "Torre_Orc_MeleeEspecial_Nivel2.tscn"
+ },
+ "orc/melee_especial/3": {
+  "w": 42,
+  "h": 57,
+  "left": -23.0,
+  "right": 19.0,
+  "top": -52.0,
+  "foot": 5.0,
+  "cores": 17,
+  "scales": [
+   1.0,
+   1.2
+  ],
+  "sprites": [
+   "Sombra",
+   "Orc"
+  ],
+  "scene": "Torre_Orc_MeleeEspecial_Nivel3.tscn"
+ },
+ "orc/alcance/1": {
+  "w": 46,
+  "h": 42,
+  "left": -22.0,
+  "right": 24.0,
+  "top": -35.0,
+  "foot": 7.0,
+  "cores": 8,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "AnimatedSprite2D"
+  ],
+  "scene": "Torre_Orc_Alcance.tscn"
+ },
+ "orc/alcance/2": {
+  "w": 46,
+  "h": 42,
+  "left": -30.0,
+  "right": 16.0,
+  "top": -59.0,
+  "foot": -17.0,
+  "cores": 8,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "AnimatedSprite2D"
+  ],
+  "scene": "Torre_Orc_Alcance_Nivel2.tscn"
+ },
+ "orc/alcance/3": {
+  "w": 46,
+  "h": 42,
+  "left": -30.0,
+  "right": 16.0,
+  "top": -59.0,
+  "foot": -17.0,
+  "cores": 8,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "AnimatedSprite2D"
+  ],
+  "scene": "Torre_Orc_Alcance_Nivel3.tscn"
+ },
+ "orc/especial/1": {
+  "w": 41,
+  "h": 49,
+  "left": -22.0,
+  "right": 19.0,
+  "top": -39.0,
+  "foot": 10.0,
+  "cores": 16,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/cave/t3"
+  ],
+  "scene": "Torre_Orc_Especial.tscn"
+ },
+ "orc/especial/2": {
+  "w": 50,
+  "h": 57,
+  "left": -18.0,
+  "right": 32.0,
+  "top": -46.0,
+  "foot": 11.0,
+  "cores": 38,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "obj_atras/t1",
+   "Nivel3/t4"
+  ],
+  "scene": "Torre_Orc_Especial_Nivel2.tscn"
+ },
+ "orc/especial/3": {
+  "w": 89,
+  "h": 96,
+  "left": -41.0,
+  "right": 48.0,
+  "top": -79.0,
+  "foot": 17.0,
+  "cores": 34,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Nivel3/t6",
+   "Nivel3/t5"
+  ],
+  "scene": "Torre_Orc_Especial_Nivel3.tscn"
+ },
+ "vampire/melee_base/1": {
+  "w": 26,
+  "h": 36,
+  "left": -13.0,
+  "right": 13.0,
+  "top": -33.0,
+  "foot": 3.0,
+  "cores": 14,
+  "scales": [
+   0.743,
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/Caixao"
+  ],
+  "scene": "Torre_Vampire_MeleeBase.tscn"
+ },
+ "vampire/melee_base/2": {
+  "w": 34,
+  "h": 46,
+  "left": -17.0,
+  "right": 17.0,
+  "top": -41.0,
+  "foot": 5.0,
+  "cores": 16,
+  "scales": [
+   0.971,
+   1.0
+  ],
+  "sprites": [
+   "Sombra",
+   "Caixao"
+  ],
+  "scene": "Torre_Vampire_MeleeBase_Nivel2.tscn"
+ },
+ "vampire/melee_base/3": {
+  "w": 41,
+  "h": 55,
+  "left": -19.0,
+  "right": 22.0,
+  "top": -50.0,
+  "foot": 5.0,
+  "cores": 14,
+  "scales": [
+   1.0,
+   1.171
+  ],
+  "sprites": [
+   "Sombra",
+   "Caixao"
+  ],
+  "scene": "Torre_Vampire_MeleeBase_Nivel3.tscn"
+ },
+ "vampire/melee_especial/1": {
+  "w": 19,
+  "h": 56,
+  "left": -10.0,
+  "right": 9.0,
+  "top": -47.0,
+  "foot": 9.0,
+  "cores": 32,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Cultista",
+   "torre1/Nivel1/Caixao_Fechado/t1",
+   "torre1/Nivel1/Caixao_Vazio/t3"
+  ],
+  "scene": "Torre_Vampire_MeleeEspecial.tscn"
+ },
+ "vampire/melee_especial/2": {
+  "w": 31,
+  "h": 60,
+  "left": -16.0,
+  "right": 15.0,
+  "top": -47.0,
+  "foot": 13.0,
+  "cores": 33,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Cultista",
+   "Cultista2",
+   "Caixao_Fechado/t1"
+  ],
+  "scene": "Torre_Vampire_MeleeEspecial_Nivel2.tscn"
+ },
+ "vampire/melee_especial/3": {
+  "w": 31,
+  "h": 88,
+  "left": -16.0,
+  "right": 15.0,
+  "top": -63.0,
+  "foot": 25.0,
+  "cores": 33,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Cultista3",
+   "Cultista",
+   "Cultista2",
+   "Caixao_Fechado/t1"
+  ],
+  "scene": "Torre_Vampire_MeleeEspecial_Nivel3.tscn"
+ },
+ "vampire/alcance/1": {
+  "w": 38,
+  "h": 36,
+  "left": -19.0,
+  "right": 19.0,
+  "top": -36.0,
+  "foot": 0.0,
+  "cores": 43,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Coveiro"
+  ],
+  "scene": "Torre_Vampire_Alcance.tscn"
+ },
+ "vampire/alcance/2": {
+  "w": 52,
+  "h": 54,
+  "left": -26.5,
+  "right": 25.5,
+  "top": -54.0,
+  "foot": 0.0,
+  "cores": 50,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Coveiro"
+  ],
+  "scene": "Torre_Vampire_Alcance_Nivel2.tscn"
+ },
+ "vampire/alcance/3": {
+  "w": 64,
+  "h": 64,
+  "left": -32.0,
+  "right": 32.0,
+  "top": -64.0,
+  "foot": 0.0,
+  "cores": 64,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Coveiro"
+  ],
+  "scene": "Torre_Vampire_Alcance_Nivel3.tscn"
+ },
+ "vampire/especial/1": {
+  "w": 57,
+  "h": 56,
+  "left": -29.5,
+  "right": 27.5,
+  "top": -52.0,
+  "foot": 4.0,
+  "cores": 33,
+  "scales": [
+   1.0,
+   3.0
+  ],
+  "sprites": [
+   "SombraTorre",
+   "torre1/Nivel1/tile_001"
+  ],
+  "scene": "Torre_Vampire_Banheira.tscn"
+ },
+ "vampire/especial/2": {
+  "w": 76,
+  "h": 64,
+  "left": -40.0,
+  "right": 36.0,
+  "top": -56.0,
+  "foot": 8.0,
+  "cores": 49,
+  "scales": [
+   1.0,
+   4.0
+  ],
+  "sprites": [
+   "SombraTorre",
+   "tile_001"
+  ],
+  "scene": "Torre_Vampire_Banheira_Nivel2.tscn"
+ },
+ "vampire/especial/3": {
+  "w": 95,
+  "h": 86,
+  "left": -47.5,
+  "right": 47.5,
+  "top": -79.0,
+  "foot": 7.0,
+  "cores": 62,
+  "scales": [
+   1.0,
+   5.0
+  ],
+  "sprites": [
+   "SombraTorre",
+   "tile_001"
+  ],
+  "scene": "Torre_Vampire_Banheira_Nivel3.tscn"
+ },
+ "infernal/melee_base/1": {
+  "w": 31,
+  "h": 43,
+  "left": -15.5,
+  "right": 15.5,
+  "top": -43.5,
+  "foot": -0.5,
+  "cores": 23,
+  "scales": [
+   0.75,
+   0.9
+  ],
+  "sprites": [
+   "torre1/Nivel1/torre/Sombra",
+   "torre1/Nivel1/torre/PilarSprite"
+  ],
+  "scene": "Torre_Infernal_MeleeBase.tscn"
+ },
+ "infernal/melee_base/2": {
+  "w": 36,
+  "h": 56,
+  "left": -19.0,
+  "right": 17.0,
+  "top": -26.0,
+  "foot": 30.0,
+  "cores": 23,
+  "scales": [
+   0.75,
+   1.028
+  ],
+  "sprites": [
+   "torre/Sombra",
+   "torre/SinoSprite"
+  ],
+  "scene": "Torre_Infernal_MeleeBase_Nivel2.tscn"
+ },
+ "infernal/melee_base/3": {
+  "w": 40,
+  "h": 63,
+  "left": -20.5,
+  "right": 19.5,
+  "top": -32.5,
+  "foot": 30.5,
+  "cores": 24,
+  "scales": [
+   0.75,
+   1.157
+  ],
+  "sprites": [
+   "torre/Sombra",
+   "torre/SinoSprite"
+  ],
+  "scene": "Torre_Infernal_MeleeBase_Nivel3.tscn"
+ },
+ "infernal/melee_especial/1": {
+  "w": 47,
+  "h": 53,
+  "left": -23.0,
+  "right": 24.0,
+  "top": -47.0,
+  "foot": 6.0,
+  "cores": 59,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/marca/t1",
+   "torre1/Nivel1/Caldeirola/t2",
+   "torre1/Nivel1/Cultista"
+  ],
+  "scene": "Torre_Infernal_MeleeEspecial.tscn"
+ },
+ "infernal/melee_especial/2": {
+  "w": 47,
+  "h": 53,
+  "left": -23.0,
+  "right": 24.0,
+  "top": -47.0,
+  "foot": 6.0,
+  "cores": 62,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "marca/t1",
+   "Cultista",
+   "Cultista2",
+   "Caldeirola/t2",
+   "Caldeirola3/t2"
+  ],
+  "scene": "Torre_Infernal_MeleeEspecial_Nivel2.tscn"
+ },
+ "infernal/melee_especial/3": {
+  "w": 49,
+  "h": 57,
+  "left": -24.0,
+  "right": 25.0,
+  "top": -51.0,
+  "foot": 6.0,
+  "cores": 81,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "marca/t1",
+   "marca/Cultista",
+   "marca/Cultista2",
+   "marca/Cultista3",
+   "Caldeirola/t2",
+   "Caldeirola3/t2",
+   "Caldeirola2/t2"
+  ],
+  "scene": "Torre_Infernal_MeleeEspecial_Nivel3.tscn"
+ },
+ "infernal/alcance/1": {
+  "w": 68,
+  "h": 49,
+  "left": -34.0,
+  "right": 34.0,
+  "top": -48.0,
+  "foot": 1.0,
+  "cores": 23,
+  "scales": [
+   0.89,
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/esquerda/SombraEsquerda",
+   "torre1/Nivel1/esquerda/SombraDireita",
+   "torre1/Nivel1/esquerda/t1"
+  ],
+  "scene": "Torre_Infernal_Alcance.tscn"
+ },
+ "infernal/alcance/2": {
+  "w": 68,
+  "h": 54,
+  "left": -33.0,
+  "right": 35.0,
+  "top": -53.0,
+  "foot": 1.0,
+  "cores": 32,
+  "scales": [
+   0.89,
+   1.0
+  ],
+  "sprites": [
+   "esquerda/SombraEsquerda",
+   "esquerda/SombraDireita",
+   "esquerda/t1"
+  ],
+  "scene": "Torre_Infernal_Alcance_Nivel2.tscn"
+ },
+ "infernal/alcance/3": {
+  "w": 68,
+  "h": 73,
+  "left": -32.0,
+  "right": 36.0,
+  "top": -75.0,
+  "foot": -2.0,
+  "cores": 32,
+  "scales": [
+   0.89,
+   1.0
+  ],
+  "sprites": [
+   "esquerda/SombraEsquerda",
+   "esquerda/SombraDireita",
+   "esquerda/t1"
+  ],
+  "scene": "Torre_Infernal_Alcance_Nivel3.tscn"
+ },
+ "infernal/especial/1": {
+  "w": 65,
+  "h": 68,
+  "left": -33.0,
+  "right": 32.0,
+  "top": -56.0,
+  "foot": 12.0,
+  "cores": 12,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/t1"
+  ],
+  "scene": "Torre_Infernal_Especial.tscn"
+ },
+ "infernal/especial/2": {
+  "w": 65,
+  "h": 68,
+  "left": -34.0,
+  "right": 31.0,
+  "top": -57.0,
+  "foot": 11.0,
+  "cores": 12,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "t1"
+  ],
+  "scene": "Torre_Infernal_Especial_Nivel2.tscn"
+ },
+ "infernal/especial/3": {
+  "w": 88,
+  "h": 81,
+  "left": -45.0,
+  "right": 43.0,
+  "top": -70.0,
+  "foot": 11.0,
+  "cores": 12,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "t1"
+  ],
+  "scene": "Torre_Infernal_Especial_Nivel3.tscn"
+ },
+ "slime/melee_base/1": {
+  "w": 32,
+  "h": 38,
+  "left": -16.0,
+  "right": 16.0,
+  "top": -36.0,
+  "foot": 2.0,
+  "cores": 17,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/Slime"
+  ],
+  "scene": "Torre_Slime_MeleeBase.tscn"
+ },
+ "slime/melee_base/2": {
+  "w": 34,
+  "h": 43,
+  "left": -17.0,
+  "right": 17.0,
+  "top": -41.0,
+  "foot": 2.0,
+  "cores": 17,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Sombra",
+   "Slime"
+  ],
+  "scene": "Torre_Slime_MeleeBase_Nivel2.tscn"
+ },
+ "slime/melee_base/3": {
+  "w": 48,
+  "h": 55,
+  "left": -24.0,
+  "right": 24.0,
+  "top": -49.0,
+  "foot": 6.0,
+  "cores": 17,
+  "scales": [
+   1.0,
+   1.371
+  ],
+  "sprites": [
+   "Sombra",
+   "Slime"
+  ],
+  "scene": "Torre_Slime_MeleeBase_Nivel3.tscn"
+ },
+ "slime/melee_especial/1": {
+  "w": 23,
+  "h": 50,
+  "left": -11.5,
+  "right": 11.5,
+  "top": -46.5,
+  "foot": 3.5,
+  "cores": 11,
+  "scales": [
+   0.657,
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/tile_001"
+  ],
+  "scene": "Torre_Slime_MeleeEspecial.tscn"
+ },
+ "slime/melee_especial/2": {
+  "w": 23,
+  "h": 52,
+  "left": -11.5,
+  "right": 11.5,
+  "top": -48.5,
+  "foot": 3.5,
+  "cores": 11,
+  "scales": [
+   0.657,
+   1.0
+  ],
+  "sprites": [
+   "Sombra",
+   "tile_001"
+  ],
+  "scene": "Torre_Slime_MeleeEspecial_Nivel2.tscn"
+ },
+ "slime/melee_especial/3": {
+  "w": 23,
+  "h": 53,
+  "left": -11.5,
+  "right": 11.5,
+  "top": -49.5,
+  "foot": 3.5,
+  "cores": 12,
+  "scales": [
+   0.657,
+   1.0
+  ],
+  "sprites": [
+   "Sombra",
+   "tile_001"
+  ],
+  "scene": "Torre_Slime_MeleeEspecial_Nivel3.tscn"
+ },
+ "slime/alcance/1": {
+  "w": 46,
+  "h": 44,
+  "left": -23.0,
+  "right": 23.0,
+  "top": -37.0,
+  "foot": 7.0,
+  "cores": 13,
+  "scales": [
+   1.0,
+   1.314
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/tile_001"
+  ],
+  "scene": "Torre_Slime_Alcance.tscn"
+ },
+ "slime/alcance/2": {
+  "w": 46,
+  "h": 58,
+  "left": -23.0,
+  "right": 23.0,
+  "top": -51.0,
+  "foot": 7.0,
+  "cores": 18,
+  "scales": [
+   1.0,
+   1.314
+  ],
+  "sprites": [
+   "Sombra",
+   "tile_001",
+   "tapete"
+  ],
+  "scene": "Torre_Slime_Alcance_Nivel2.tscn"
+ },
+ "slime/alcance/3": {
+  "w": 47,
+  "h": 63,
+  "left": -24.0,
+  "right": 23.0,
+  "top": -56.0,
+  "foot": 7.0,
+  "cores": 18,
+  "scales": [
+   1.0,
+   1.343
+  ],
+  "sprites": [
+   "Sombra",
+   "tile_001",
+   "tapete"
+  ],
+  "scene": "Torre_Slime_Alcance_Nivel3.tscn"
+ },
+ "slime/especial/1": {
+  "w": 52,
+  "h": 56,
+  "left": -26.0,
+  "right": 26.0,
+  "top": -48.0,
+  "foot": 8.0,
+  "cores": 26,
+  "scales": [
+   1.0,
+   1.486
+  ],
+  "sprites": [
+   "torre1/Nivel1/Sombra",
+   "torre1/Nivel1/tile_001"
+  ],
+  "scene": "Torre_Slime_Especial.tscn"
+ },
+ "slime/especial/2": {
+  "w": 57,
+  "h": 58,
+  "left": -27.5,
+  "right": 29.5,
+  "top": -49.0,
+  "foot": 9.0,
+  "cores": 9,
+  "scales": [
+   1.0,
+   3.0
+  ],
+  "sprites": [
+   "Sombra",
+   "tile_001"
+  ],
+  "scene": "Torre_Slime_Especial_Nivel2.tscn"
+ },
+ "slime/especial/3": {
+  "w": 84,
+  "h": 60,
+  "left": -42.0,
+  "right": 42.0,
+  "top": -52.0,
+  "foot": 8.0,
+  "cores": 12,
+  "scales": [
+   1.0,
+   4.0
+  ],
+  "sprites": [
+   "Sombra",
+   "tile_001"
+  ],
+  "scene": "Torre_Slime_Especial_Nivel3.tscn"
+ },
+ "religiosos/melee_base/1": {
+  "w": 28,
+  "h": 46,
+  "left": -14.0,
+  "right": 14.0,
+  "top": -46.0,
+  "foot": 0.0,
+  "cores": 30,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Torre"
+  ],
+  "scene": "Torre_Religiosos_MeleeBase.tscn"
+ },
+ "religiosos/melee_base/2": {
+  "w": 28,
+  "h": 57,
+  "left": -14.0,
+  "right": 14.0,
+  "top": -57.0,
+  "foot": 0.0,
+  "cores": 34,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_MeleeBase_Nivel2.tscn"
+ },
+ "religiosos/melee_base/3": {
+  "w": 28,
+  "h": 67,
+  "left": -14.0,
+  "right": 14.0,
+  "top": -67.0,
+  "foot": 0.0,
+  "cores": 30,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_MeleeBase_Nivel3.tscn"
+ },
+ "religiosos/melee_especial/1": {
+  "w": 26,
+  "h": 48,
+  "left": -13.0,
+  "right": 13.0,
+  "top": -48.0,
+  "foot": 0.0,
+  "cores": 37,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Torre"
+  ],
+  "scene": "Torre_Religiosos_MeleeEspecial.tscn"
+ },
+ "religiosos/melee_especial/2": {
+  "w": 42,
+  "h": 53,
+  "left": -21.0,
+  "right": 21.0,
+  "top": -53.0,
+  "foot": 0.0,
+  "cores": 53,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_MeleeEspecial_Nivel2.tscn"
+ },
+ "religiosos/melee_especial/3": {
+  "w": 46,
+  "h": 64,
+  "left": -23.0,
+  "right": 23.0,
+  "top": -64.0,
+  "foot": 0.0,
+  "cores": 53,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_MeleeEspecial_Nivel3.tscn"
+ },
+ "religiosos/alcance/1": {
+  "w": 37,
+  "h": 48,
+  "left": -19.6,
+  "right": 17.4,
+  "top": -48.0,
+  "foot": -0.0,
+  "cores": 19,
+  "scales": [
+   0.072
+  ],
+  "sprites": [
+   "torre1/Nivel1/Torre"
+  ],
+  "scene": "Torre_Religiosos_Alcance.tscn"
+ },
+ "religiosos/alcance/2": {
+  "w": 44,
+  "h": 58,
+  "left": -21.8,
+  "right": 22.2,
+  "top": -58.0,
+  "foot": -0.0,
+  "cores": 19,
+  "scales": [
+   0.042
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_Alcance_Nivel2.tscn"
+ },
+ "religiosos/alcance/3": {
+  "w": 50,
+  "h": 66,
+  "left": -24.9,
+  "right": 25.1,
+  "top": -66.0,
+  "foot": 0.0,
+  "cores": 20,
+  "scales": [
+   0.048
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_Alcance_Nivel3.tscn"
+ },
+ "religiosos/especial/1": {
+  "w": 58,
+  "h": 43,
+  "left": -29.0,
+  "right": 29.0,
+  "top": -43.0,
+  "foot": 0.0,
+  "cores": 37,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "torre1/Nivel1/Torre"
+  ],
+  "scene": "Torre_Religiosos_Especial.tscn"
+ },
+ "religiosos/especial/2": {
+  "w": 58,
+  "h": 44,
+  "left": -29.0,
+  "right": 29.0,
+  "top": -44.0,
+  "foot": 0.0,
+  "cores": 49,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_Especial_Nivel2.tscn"
+ },
+ "religiosos/especial/3": {
+  "w": 90,
+  "h": 62,
+  "left": -45.0,
+  "right": 45.0,
+  "top": -62.0,
+  "foot": 0.0,
+  "cores": 60,
+  "scales": [
+   1.0
+  ],
+  "sprites": [
+   "Torre"
+  ],
+  "scene": "Torre_Religiosos_Especial_Nivel3.tscn"
+ }
+}

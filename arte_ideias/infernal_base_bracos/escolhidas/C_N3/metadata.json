@@ -1,0 +1,96 @@
+{
+  "group_id": "bae0b4a6-f529-497a-ba09-cd0a2f196036",
+  "states": [
+    {
+      "character": {
+        "id": "2a67141d-b7a2-4712-b1e3-718d03ef01ba",
+        "name": "Idle",
+        "prompt": "CHIBI proportions: oversized head about 1/3 of the total height, short stubby body and arms, big expressive face. A living iron hell lantern: a tall narrow blackened iron lantern cage with a mischievous face made of fire inside the glass, a pointed iron cap on top, short stubby iron arms, both hands gripping a fiery chain whip hanging down in front. Level 3 upgrade: three stacked glowing lantern cages forming a tall tower, crimson spiked iron shoulder plates, flames pouring out of the top, a big angry fire face. TALL and NARROW: stands upright using the FULL height of the frame, nothing sticking out to the sides. COLORS: charcoal-black iron, ember-orange fire face, dark crimson-red rust and trims. simple flat pixel art, no gradients",
+        "size": {
+          "width": 52,
+          "height": 52
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-09-17T00:54:13.276007+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {
+          "attack_whip": {
+            "north": [
+              "Idle/animations/attack_whip/north/frame_000.png",
+              "Idle/animations/attack_whip/north/frame_001.png",
+              "Idle/animations/attack_whip/north/frame_002.png",
+              "Idle/animations/attack_whip/north/frame_003.png",
+              "Idle/animations/attack_whip/north/frame_004.png",
+              "Idle/animations/attack_whip/north/frame_005.png",
+              "Idle/animations/attack_whip/north/frame_006.png",
+              "Idle/animations/attack_whip/north/frame_007.png",
+              "Idle/animations/attack_whip/north/frame_008.png"
+            ],
+            "south-west": [
+              "Idle/animations/attack_whip/south-west/frame_000.png",
+              "Idle/animations/attack_whip/south-west/frame_001.png",
+              "Idle/animations/attack_whip/south-west/frame_002.png",
+              "Idle/animations/attack_whip/south-west/frame_003.png",
+              "Idle/animations/attack_whip/south-west/frame_004.png",
+              "Idle/animations/attack_whip/south-west/frame_005.png",
+              "Idle/animations/attack_whip/south-west/frame_006.png",
+              "Idle/animations/attack_whip/south-west/frame_007.png",
+              "Idle/animations/attack_whip/south-west/frame_008.png"
+            ],
+            "south": [
+              "Idle/animations/attack_whip/south/frame_000.png",
+              "Idle/animations/attack_whip/south/frame_001.png",
+              "Idle/animations/attack_whip/south/frame_002.png",
+              "Idle/animations/attack_whip/south/frame_003.png",
+              "Idle/animations/attack_whip/south/frame_004.png",
+              "Idle/animations/attack_whip/south/frame_005.png",
+              "Idle/animations/attack_whip/south/frame_006.png",
+              "Idle/animations/attack_whip/south/frame_007.png",
+              "Idle/animations/attack_whip/south/frame_008.png"
+            ],
+            "west": [
+              "Idle/animations/attack_whip/west/frame_000.png",
+              "Idle/animations/attack_whip/west/frame_001.png",
+              "Idle/animations/attack_whip/west/frame_002.png",
+              "Idle/animations/attack_whip/west/frame_003.png",
+              "Idle/animations/attack_whip/west/frame_004.png",
+              "Idle/animations/attack_whip/west/frame_005.png",
+              "Idle/animations/attack_whip/west/frame_006.png",
+              "Idle/animations/attack_whip/west/frame_007.png",
+              "Idle/animations/attack_whip/west/frame_008.png"
+            ]
+          },
+          "idle": {
+            "south": [
+              "Idle/animations/idle/south/frame_000.png",
+              "Idle/animations/idle/south/frame_001.png",
+              "Idle/animations/idle/south/frame_002.png",
+              "Idle/animations/idle/south/frame_003.png",
+              "Idle/animations/idle/south/frame_004.png",
+              "Idle/animations/idle/south/frame_005.png",
+              "Idle/animations/idle/south/frame_006.png",
+              "Idle/animations/idle/south/frame_007.png",
+              "Idle/animations/idle/south/frame_008.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-09-17T01:26:44.119123"
+}

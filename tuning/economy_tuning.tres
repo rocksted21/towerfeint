@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EconomyTuning" format=3 uid="uid://dkd6ucg7k2ys2"]
+
+[ext_resource type="Script" uid="uid://s2q4gk28bplt" path="res://scripts/match/economy_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+starting_gold = 30
+income_early = 15
+income_step_beat = 10
+tower_melee_especial = 25
+tower_alcance = 30
+tower_especial = 35
+upgrade_melee_especial_lv2 = 30
+upgrade_melee_especial_lv3 = 40
+upgrade_alcance_lv2 = 40
+upgrade_alcance_lv3 = 50
+upgrade_especial_lv2 = 45
+upgrade_especial_lv3 = 60
+sell_refund_pct = 50
+profane_cost = 30

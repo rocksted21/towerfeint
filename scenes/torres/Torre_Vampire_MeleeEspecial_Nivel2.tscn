@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://djmw485g8j2a6"]
+
+[ext_resource type="Texture2D" uid="uid://dcj16wn2xojgd" path="res://tilesets/torres_recorte/Torre_Vampire_MeleeEspecial_Nivel2/tile_001.png" id="3_fechado"]
+[ext_resource type="Texture2D" uid="uid://whmj0rvuxamc" path="res://tilesets/torres_recorte/Torre_Vampire_MeleeEspecial_Nivel2/tile_002.png" id="4_aberto"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="Gradient" id="Gradient_3ilns"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gc20h"]
+gradient = SubResource("Gradient_3ilns")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_dd8vt"]
+offsets = PackedFloat32Array(0, 0.6226415, 1)
+colors = PackedColorArray(0.54901963, 0.4, 0.6509804, 1, 0.5719941, 0.43056604, 0.66876066, 0.9490566, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_nevoa"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nevoa"]
+gradient = SubResource("Gradient_nevoa")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="Nivel2" type="Node2D" unique_id=1341083428]
+
+[node name="NevoaRoxa" type="CPUParticles2D" parent="." unique_id=24300733]
+position = Vector2(0, -20)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("GradientTexture2D_gc20h")
+lifetime = 1.6700000000000002
+preprocess = 1.2
+speed_scale = 0.5
+explosiveness = 0.18
+randomness = 0.6
+emission_shape = 1
+emission_sphere_radius = 36.02
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.7
+scale_amount_max = 1.6
+color = Color(0.4105646, 0.28373584, 0.49595404, 1)
+color_ramp = SubResource("Gradient_dd8vt")
+
+[node name="NevoaVerde" type="CPUParticles2D" parent="." unique_id=1877194794]
+z_index = -1
+position = Vector2(-3, -10)
+scale = Vector2(1, 1.5)
+emitting = false
+amount = 30
+texture = SubResource("GradientTexture2D_nevoa")
+lifetime = 2.38
+one_shot = true
+preprocess = 1.2
+speed_scale = 3.8
+randomness = 0.6
+emission_shape = 1
+emission_sphere_radius = 26.0
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 20.0
+scale_amount_max = 2.0
+color = Color(0, 0.75686276, 0.34117648, 0.28)
+
+[node name="Caixao_Fechado" type="Node2D" parent="." unique_id=772893660]
+position = Vector2(-15, -56)
+
+[node name="t1" type="Sprite2D" parent="Caixao_Fechado" unique_id=922109796]
+position = Vector2(-8, 8)
+texture = ExtResource("3_fechado")
+centered = false
+
+[node name="Caixao_Aberto" type="Node2D" parent="." unique_id=712615742]
+visible = false
+position = Vector2(-16, -56)
+
+[node name="t2" type="Sprite2D" parent="Caixao_Aberto" unique_id=979014756]
+position = Vector2(-8, 8)
+texture = ExtResource("4_aberto")
+centered = false
+
+[node name="Tiro1" type="Area2D" parent="." unique_id=953449763]
+position = Vector2(0, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1" unique_id=511204126]
+position = Vector2(-1, -11)
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1462998248]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

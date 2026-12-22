@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://db6vtck4kyxfg"]
+
+[ext_resource type="Script" uid="uid://c7i38xx6b3lks" path="res://scenes/Projectiles/projectile_altar_demonio.gd" id="0_impact"]
+
+[sub_resource type="Gradient" id="Gradient_smoke"]
+colors = PackedColorArray(0.16, 0.1, 0.12, 0.6, 0.05, 0.03, 0.04, 0)
+
+[sub_resource type="Gradient" id="Gradient_jwr8k"]
+offsets = PackedFloat32Array(0, 0.982659)
+colors = PackedColorArray(1, 0.38039216, 0.078431375, 0.8509804, 1, 0.38039216, 0.078431375, 0)
+
+[node name="ProjectileAltarDemonio" type="Node2D" unique_id=1581907319]
+script = ExtResource("0_impact")
+
+[node name="Visual" type="Node2D" parent="." unique_id=349128476]
+z_index = -3
+
+[node name="Smoke" type="CPUParticles2D" parent="Visual" unique_id=1246408302]
+amount = 7
+lifetime = 0.2
+direction = Vector2(-1, 0)
+spread = 26.0
+gravity = Vector2(0, -18)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 3.0
+scale_amount_max = 6.0
+color = Color(0.16, 0.1, 0.12, 0.55)
+color_ramp = SubResource("Gradient_smoke")
+
+[node name="Trail" type="CPUParticles2D" parent="Visual" unique_id=1867234990]
+amount = 15
+lifetime = 0.15000000000000002
+direction = Vector2(-1, 0)
+spread = 18.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 38.0
+initial_velocity_max = 74.0
+scale_amount_max = 3.0
+color = Color(1, 0.38, 0.08, 0.85)
+color_ramp = SubResource("Gradient_jwr8k")
+
+[node name="Core" type="CPUParticles2D" parent="Visual" unique_id=728159915]
+amount = 8
+lifetime = 0.14
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 18.0
+scale_amount_max = 3.0
+color = Color(1, 0.82, 0.3, 1)

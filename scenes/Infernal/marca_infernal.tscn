@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dih6bvr7shuiw"]
+
+[ext_resource type="Script" uid="uid://bcc45vu00oie8" path="res://scenes/Infernal/marca_infernal.gd" id="1_script"]
+[ext_resource type="TileSet" uid="uid://dan5vkgws6i3v" path="res://mage_tower.tres" id="2_k7fq5"]
+
+[node name="MarcaInfernal" type="Node2D" unique_id=1720532880]
+script = ExtResource("1_script")
+
+[node name="Marca" type="Sprite2D" parent="." unique_id=56036648]
+position = Vector2(0, -22)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1017163729]
+z_index = -3
+position = Vector2(-8, -4)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 7, 0, 0, 0)
+tile_set = ExtResource("2_k7fq5")

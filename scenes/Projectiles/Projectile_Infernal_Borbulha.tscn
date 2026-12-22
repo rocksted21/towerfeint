@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://c8tkjivjqlh6l"]
+
+[ext_resource type="Script" uid="uid://cd3w2xsbccsbl" path="res://scenes/Projectiles/projectile_infernal_borbulha.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="2_circle"]
+[ext_resource type="Texture2D" uid="uid://cmap6xnqtxxa2" path="res://FX/kenney_particle_pack/fire_01.png" id="3_fire"]
+[ext_resource type="Texture2D" uid="uid://cl834lsjqjbik" path="res://FX/kenney_particle_pack/spark_03.png" id="4_spark"]
+[ext_resource type="Texture2D" uid="uid://b6dlj4t87kcyp" path="res://FX/New_All_Fire_Bullet_Pixel_16x16/All_Fire_Bullet_Pixel_16x16_01.png" id="5_7jefn"]
+
+[sub_resource type="Gradient" id="Gradient_rastro"]
+colors = PackedColorArray(1, 0.75, 0.3, 0.9, 0.85, 0.25, 0.06, 0)
+
+[sub_resource type="Gradient" id="Gradient_estouro_fogo"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.9, 0.5, 1, 1, 0.5, 0.12, 0.9, 0.6, 0.1, 0.03, 0)
+
+[sub_resource type="Gradient" id="Gradient_estouro_faisca"]
+colors = PackedColorArray(1, 0.75, 0.3, 1, 0.9, 0.25, 0.05, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8pf7"]
+atlas = ExtResource("5_7jefn")
+region = Rect2(176, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nt8pf"]
+atlas = ExtResource("5_7jefn")
+region = Rect2(192, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76crq"]
+atlas = ExtResource("5_7jefn")
+region = Rect2(208, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bem0d"]
+atlas = ExtResource("5_7jefn")
+region = Rect2(224, 224, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ljalw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8pf7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nt8pf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76crq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bem0d")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="Borbulha" type="Node2D" unique_id=92591175]
+script = ExtResource("1_script")
+metadata/flight_style = "chafariz"
+metadata/travel_time = 0.95
+
+[node name="Nucleo" type="Sprite2D" parent="." unique_id=1061381662]
+visible = false
+modulate = Color(1, 0.55, 0.15, 1)
+scale = Vector2(0.09, 0.09)
+texture = ExtResource("2_circle")
+
+[node name="Rastro" type="CPUParticles2D" parent="." unique_id=740726518]
+amount = 5
+texture = ExtResource("3_fire")
+lifetime = 0.35
+local_coords = true
+direction = Vector2(-1, 0)
+spread = 18.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 6.0
+initial_velocity_max = 16.0
+scale_amount_min = 0.02
+scale_amount_max = 0.04
+color = Color(1, 0.6, 0.2, 1)
+color_ramp = SubResource("Gradient_rastro")
+
+[node name="Estouro" type="CPUParticles2D" parent="." unique_id=57002695]
+emitting = false
+amount = 7
+texture = ExtResource("3_fire")
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.85
+spread = 180.0
+gravity = Vector2(0, -20)
+initial_velocity_min = 18.0
+initial_velocity_max = 46.0
+scale_amount_min = 0.025
+scale_amount_max = 0.05
+color = Color(1, 0.55, 0.15, 1)
+color_ramp = SubResource("Gradient_estouro_fogo")
+
+[node name="Faiscas" type="CPUParticles2D" parent="." unique_id=903991972]
+emitting = false
+amount = 4
+texture = ExtResource("4_spark")
+lifetime = 0.4
+one_shot = true
+explosiveness = 0.9
+spread = 180.0
+gravity = Vector2(0, 50)
+initial_velocity_min = 24.0
+initial_velocity_max = 58.0
+scale_amount_min = 0.014
+scale_amount_max = 0.028
+color = Color(1, 0.7, 0.3, 1)
+color_ramp = SubResource("Gradient_estouro_faisca")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=563472004]
+sprite_frames = SubResource("SpriteFrames_ljalw")
+autoplay = "default"

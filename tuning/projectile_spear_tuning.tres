@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="ProjectileSpearTuning" format=3 uid="uid://ci008so2ct273"]
+
+[ext_resource type="Script" uid="uid://c35uq3yajulro" path="res://scripts/troops/projectile_spear_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="RitualColumnTuning" format=3]
+
+[ext_resource type="Script" uid="uid://byl8nqd3mdb6i" path="res://scripts/rituals/ritual_column_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

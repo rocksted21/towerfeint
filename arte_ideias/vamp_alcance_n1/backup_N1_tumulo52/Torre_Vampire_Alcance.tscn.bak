@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://k04whdrnh6qa"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b1vollbgsyqxh" path="res://scenes/Projectiles/Projectile_Torre_Vamp1.tscn" id="2_lbh7i"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Vampire_Alcance_Nivel1/v3_idle.png" id="tex_idle"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Vampire_Alcance_Nivel1/v3_attack.png" id="tex_attack"]
+[ext_resource type="TileSet" uid="uid://b4pdxxupuylyg" path="res://tilesets/DG_Objetos.tres" id="5_lbh7i"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[sub_resource type="AtlasTexture" id="AT_idle_0"]
+atlas = ExtResource("tex_idle")
+region = Rect2(0, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_1"]
+atlas = ExtResource("tex_idle")
+region = Rect2(57, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_2"]
+atlas = ExtResource("tex_idle")
+region = Rect2(114, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_3"]
+atlas = ExtResource("tex_idle")
+region = Rect2(171, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_4"]
+atlas = ExtResource("tex_idle")
+region = Rect2(228, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_5"]
+atlas = ExtResource("tex_idle")
+region = Rect2(285, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_6"]
+atlas = ExtResource("tex_idle")
+region = Rect2(342, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_7"]
+atlas = ExtResource("tex_idle")
+region = Rect2(399, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_idle_8"]
+atlas = ExtResource("tex_idle")
+region = Rect2(456, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("tex_attack")
+region = Rect2(0, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("tex_attack")
+region = Rect2(57, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("tex_attack")
+region = Rect2(114, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("tex_attack")
+region = Rect2(171, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("tex_attack")
+region = Rect2(228, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("tex_attack")
+region = Rect2(285, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("tex_attack")
+region = Rect2(342, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("tex_attack")
+region = Rect2(399, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("tex_attack")
+region = Rect2(456, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_9"]
+atlas = ExtResource("tex_attack")
+region = Rect2(513, 0, 57, 57)
+
+[sub_resource type="AtlasTexture" id="AT_attack_10"]
+atlas = ExtResource("tex_attack")
+region = Rect2(570, 0, 57, 57)
+
+[sub_resource type="SpriteFrames" id="SF_Coveiro"]
+animations = [{
+"frames": [{
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_0")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_1")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_2")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_3")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_4")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_5")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_6")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_7")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_8")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_9")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_attack_10")
+		}],
+"loop": 0,
+"name": &"attack",
+"speed": 16.0
+}, {
+"frames": [{
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_0")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_1")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_2")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_3")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_4")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_5")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_6")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_7")
+		}, {
+			"duration": 1.0,
+			"texture": SubResource("AT_idle_8")
+		}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[node name="TorreVampireAlcance" type="Node2D"]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "VampireAlcance"
+level_1_projectile_scene = ExtResource("2_lbh7i")
+level_2_projectile_scene_path = "res://scenes/Projectiles/Projectile_Torre_Vamp2.tscn"
+level_3_projectile_scene_path = "res://scenes/Projectiles/Projectile_Torre_Vamp3A.tscn"
+level_3_projectile_scene_2_path = "res://scenes/Projectiles/Projectile_Torre_Vamp3B.tscn"
+
+[node name="torre1" type="Node2D" parent="."]
+position = Vector2(16, -8)
+
+[node name="Nivel1" type="Node2D" parent="torre1"]
+
+[node name="Coveiro" type="AnimatedSprite2D" parent="torre1/Nivel1"]
+position = Vector2(0, -1.5)
+sprite_frames = SubResource("SF_Coveiro")
+autoplay = "idle"
+
+[node name="tiro1" type="Area2D" parent="torre1/Nivel1"]
+visible = false
+position = Vector2(0, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/tiro1"]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+tile_set = ExtResource("5_lbh7i")

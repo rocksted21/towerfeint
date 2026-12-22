@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="TowerArchetypeIcons" format=3 uid="uid://pxv0cgdq8705"]
+
+[ext_resource type="Texture2D" uid="uid://cuo2ndg0b8piw" path="res://ui/icones/botoes_ui/distancia.png" id="1_7qdo0"]
+[ext_resource type="Script" uid="uid://013u4vsx81y6" path="res://scripts/data/tower_archetype_icons.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c5te7i0gsjofh" path="res://ui/icones/classes/barbarian-skills-pixel-art-icon-pack/PNG/Icon1.png" id="2_base"]
+[ext_resource type="Texture2D" uid="uid://b2veioi7tpc8v" path="res://ui/icones/botoes_ui/slime/especial.png" id="2_jfl2r"]
+[ext_resource type="Texture2D" uid="uid://bio12rjxqm70d" path="res://ui/icones/classes/barbarian-skills-pixel-art-icon-pack/PNG/Icon26.png" id="3_elite"]
+
+[resource]
+script = ExtResource("1_script")
+melee_base = ExtResource("2_base")
+melee_especial = ExtResource("3_elite")
+alcance = ExtResource("1_7qdo0")
+especial = ExtResource("2_jfl2r")

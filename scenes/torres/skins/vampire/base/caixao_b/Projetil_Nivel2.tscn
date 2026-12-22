@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+; Morcego do Caixão do Vampiro (Torre_Vampire_MeleeBase, 2026-09-16). Nasce no
+; marcador "Tiro1" (a boca do caixão) no quadro de contato do "attack" e voa
+; RETO e teleguiado até a tropa (flight_style "straight"). Arte PixelLab
+; pixflux 32x32 + animate_image (5 quadros batendo asa), cabeça pra DIREITA
+; porque core._fire_tower_projectile gira a cena pelo rumo do tiro.
+
+[ext_resource type="Texture2D" path="res://scenes/torres/skins/vampire/base/caixao_b/arte/Nivel2/morcego.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="AT_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AT_4"]
+atlas = ExtResource("1_tex")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("AT_0")},
+{"duration": 1.0, "texture": SubResource("AT_1")},
+{"duration": 1.0, "texture": SubResource("AT_2")},
+{"duration": 1.0, "texture": SubResource("AT_3")},
+{"duration": 1.0, "texture": SubResource("AT_4")}],
+"loop": true,
+"name": &"default",
+"speed": 14.0
+}]
+
+[node name="ProjectileMorcego" type="Node2D"]
+metadata/flight_style = "straight"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SF")
+autoplay = "default"

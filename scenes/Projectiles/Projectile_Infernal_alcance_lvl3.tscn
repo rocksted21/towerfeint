@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dinvt1gmj1q6s"]
+
+[ext_resource type="Script" uid="uid://cnqn028t0u7jv" path="res://scenes/Projectiles/projectile_infernal_especial.gd" id="1_xa53s"]
+[ext_resource type="Texture2D" uid="uid://drjfodmioi8ch" path="res://FX/Effect and Bullet 16x16/Fire Effect and Bullet 16x16.png" id="2_eayjf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7yhm1"]
+atlas = ExtResource("2_eayjf")
+region = Rect2(272, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogy2n"]
+atlas = ExtResource("2_eayjf")
+region = Rect2(256, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_spke5"]
+atlas = ExtResource("2_eayjf")
+region = Rect2(240, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6loxu"]
+atlas = ExtResource("2_eayjf")
+region = Rect2(224, 144, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xqio3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7yhm1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogy2n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_spke5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6loxu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mv67g"]
+radius = 8.0
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=1912076286]
+script = ExtResource("1_xa53s")
+
+[node name="Tiro1" type="AnimatedSprite2D" parent="." unique_id=1887956594]
+rotation = -1.5707964
+sprite_frames = SubResource("SpriteFrames_xqio3")
+autoplay = "default"
+frame_progress = 0.18106116
+
+[node name="Area2D" type="Area2D" parent="Tiro1" unique_id=2039325190]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1/Area2D" unique_id=424221283]
+shape = SubResource("CircleShape2D_mv67g")

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ComebackLaneTuning" format=3 uid="uid://cy7hrhdpb7y02"]
+
+[ext_resource type="Script" uid="uid://b2mmymbeyd6vh" path="res://scripts/match/comeback_lane_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = false
+opened_camera_zoom = 1.7

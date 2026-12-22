@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cp6f4hox7qojj"]
+
+[ext_resource type="Script" uid="uid://brhgpp15par4c" path="res://scripts/troops/projectile_spear.gd" id="2_spear"]
+[ext_resource type="TileSet" uid="uid://jiy81ofylx4p" path="res://tilesets/Armor_Weapons.tres" id="4_6kqb7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=457184920]
+script = ExtResource("2_spear")
+metadata/travel_arc_height = 13.0
+
+[node name="ponta" type="Area2D" parent="." unique_id=2007594101]
+position = Vector2(6, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ponta" unique_id=540734457]
+scale = Vector2(0.3199988, 0.3199988)
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="spear1" type="TileMapLayer" parent="." unique_id=410460834]
+position = Vector2(-5, -4)
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 1, 0, 22, 0, 2, 0, 0, 0)
+tile_set = ExtResource("4_6kqb7")

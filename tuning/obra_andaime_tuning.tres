@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="ObraAndaimeTuning" format=3 uid="uid://0htojue2p5qd"]
+
+[ext_resource type="Script" uid="uid://dxvtd1suc3quo" path="res://scripts/effects/obra_andaime_tuning.gd" id="1_script"]
+[ext_resource type="SpriteFrames" uid="uid://cf25wktkcvq2c" path="res://scenes/effects/obra/andaime_frames.tres" id="2_frames"]
+
+[resource]
+script = ExtResource("1_script")

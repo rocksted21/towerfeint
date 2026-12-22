@@ -1,0 +1,174 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/effects/aura_demon.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/smoke_04.png" id="2_vapor"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/spark_04.png" id="3_faisca"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/muzzle_04.png" id="4_brasa"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/circle_05.png" id="5_anel"]
+
+; Vapor: sangue quente subindo. Escuro no nascimento, some antes de virar
+; nuvem — o orc respira raiva, não pega fogo.
+[sub_resource type="Gradient" id="Gradient_vapor1"]
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(0.55, 0.12, 0.1, 0.5, 0.4, 0.08, 0.08, 0.3, 0.25, 0.05, 0.05, 0)
+
+[sub_resource type="Gradient" id="Gradient_vapor2"]
+offsets = PackedFloat32Array(0, 0.35, 1)
+colors = PackedColorArray(0.75, 0.15, 0.12, 0.7, 0.5, 0.09, 0.08, 0.42, 0.3, 0.05, 0.05, 0)
+
+[sub_resource type="Gradient" id="Gradient_vapor3"]
+offsets = PackedFloat32Array(0, 0.3, 1)
+colors = PackedColorArray(0.95, 0.2, 0.14, 0.85, 0.6, 0.1, 0.09, 0.5, 0.35, 0.05, 0.05, 0)
+
+; Faíscas: vermelho quase branco no miolo, apagando em carmim.
+[sub_resource type="Gradient" id="Gradient_faisca2"]
+colors = PackedColorArray(1, 0.6, 0.45, 1, 0.85, 0.1, 0.08, 0)
+
+[sub_resource type="Gradient" id="Gradient_faisca3"]
+colors = PackedColorArray(1, 0.75, 0.6, 1, 0.95, 0.12, 0.08, 0)
+
+[sub_resource type="Gradient" id="Gradient_brasa3"]
+colors = PackedColorArray(1, 0.45, 0.25, 0.9, 0.7, 0.08, 0.05, 0)
+
+[sub_resource type="Gradient" id="Gradient_anel3"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(0.9, 0.15, 0.1, 0.45, 0.6, 0.08, 0.06, 0.2, 0.3, 0.04, 0.03, 0)
+
+[node name="AuraDemon" type="Node2D"]
+script = ExtResource("1_script")
+
+; --- Stack 1 (1-2 de fúria): respiração pesada. Só o vapor, e pouco: tem
+; que dar pra ver que ele começou a esquentar sem poluir a tela num
+; combate com seis corpos.
+[node name="Stack1" type="Node2D" parent="."]
+
+[node name="Vapor" type="CPUParticles2D" parent="Stack1"]
+position = Vector2(0, -6)
+amount = 4
+texture = ExtResource("2_vapor")
+lifetime = 0.8
+randomness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(6, 4)
+direction = Vector2(0, -1)
+spread = 22.0
+gravity = Vector2(0, -26)
+initial_velocity_min = 6.0
+initial_velocity_max = 16.0
+scale_amount_min = 0.02
+scale_amount_max = 0.045
+color_ramp = SubResource("Gradient_vapor1")
+
+; --- Stack 2 (3-4): o vapor engrossa e começam a saltar faíscas dos punhos.
+[node name="Stack2" type="Node2D" parent="."]
+
+[node name="Vapor" type="CPUParticles2D" parent="Stack2"]
+emitting = false
+position = Vector2(0, -7)
+amount = 6
+texture = ExtResource("2_vapor")
+lifetime = 0.85
+randomness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(7, 5)
+direction = Vector2(0, -1)
+spread = 26.0
+gravity = Vector2(0, -34)
+initial_velocity_min = 8.0
+initial_velocity_max = 22.0
+scale_amount_min = 0.025
+scale_amount_max = 0.055
+color_ramp = SubResource("Gradient_vapor2")
+
+[node name="Faiscas" type="CPUParticles2D" parent="Stack2"]
+emitting = false
+position = Vector2(0, 0)
+amount = 4
+texture = ExtResource("3_faisca")
+lifetime = 0.5
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(8, 7)
+spread = 180.0
+gravity = Vector2(0, 55)
+initial_velocity_min = 22.0
+initial_velocity_max = 58.0
+scale_amount_min = 0.015
+scale_amount_max = 0.03
+color_ramp = SubResource("Gradient_faisca2")
+
+; --- Stack 3 (5-6): ele está fervendo. Vapor forte + chuva de faíscas +
+; brasas subindo + o anel pulsando no chão, que é o que faz a leitura
+; funcionar de longe, sem precisar olhar o corpo.
+[node name="Stack3" type="Node2D" parent="."]
+
+[node name="Vapor" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, -8)
+amount = 10
+texture = ExtResource("2_vapor")
+lifetime = 0.9
+randomness = 0.65
+emission_shape = 3
+emission_rect_extents = Vector2(8, 6)
+direction = Vector2(0, -1)
+spread = 32.0
+gravity = Vector2(0, -46)
+initial_velocity_min = 10.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.03
+scale_amount_max = 0.07
+color_ramp = SubResource("Gradient_vapor3")
+
+[node name="Faiscas" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, 0)
+amount = 10
+texture = ExtResource("3_faisca")
+lifetime = 0.55
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(10, 9)
+spread = 180.0
+gravity = Vector2(0, 70)
+initial_velocity_min = 34.0
+initial_velocity_max = 88.0
+scale_amount_min = 0.018
+scale_amount_max = 0.038
+color_ramp = SubResource("Gradient_faisca3")
+
+[node name="Brasas" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, 2)
+amount = 5
+texture = ExtResource("4_brasa")
+lifetime = 0.7
+randomness = 0.85
+emission_shape = 3
+emission_rect_extents = Vector2(7, 5)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 20.0
+initial_velocity_max = 50.0
+scale_amount_min = 0.02
+scale_amount_max = 0.04
+color_ramp = SubResource("Gradient_brasa3")
+
+[node name="Anel" type="CPUParticles2D" parent="Stack3"]
+emitting = false
+position = Vector2(0, 9)
+amount = 2
+texture = ExtResource("5_anel")
+lifetime = 0.6
+randomness = 0.2
+emission_shape = 3
+emission_rect_extents = Vector2(2, 1)
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 0.0
+scale_amount_min = 0.09
+scale_amount_max = 0.14
+color_ramp = SubResource("Gradient_anel3")

@@ -1,0 +1,75 @@
+Godot Engine v4.7.2.stable.steam.ed1daf0bf - https://godotengine.org
+Metal 3.2 - Forward Mobile - Using Device #0: Apple - Apple M4 (Apple9)
+
+WARNING: res://scenes/ui/MatchHUD.tscn:4 - ext_resource, invalid UID: uid://cevb6v50q4n7i - using text path instead: res://ui/icones/moeda.png
+     at: load (scene/resources/resource_format_text.cpp:501)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tools/PombaShot.gd:33)
+WARNING: res://tuning/auction_payout_tuning.tres:3 - ext_resource, invalid UID: uid://dpvanrv42hjp5 - using text path instead: res://scripts/match/auction_payout_tuning.gd
+     at: load (scene/resources/resource_format_text.cpp:501)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tools/PombaShot.gd:33)
+POMBA: pontos no alcance = 99
+POMBA: faixa escolhida 0.90 -> linha 4.86
+POMBA: nivel 1, aliado lane 2 x 0.00 hp 23/70, inimigo lane 2 x 1.00 hp 120
+POMBA: cooldown especial = 1.71
+POMBA: tower_rows=[0, 1, 6, 7] FIELD_LANE=2 FIELD_SPAN=3.0 footprint=[(0, 6), (1, 6), (2, 6), (0, 7), (1, 7), (2, 7)]
+POMBA: rect melee_base = linhas 3.50..9.50 colunas -3.50..5.50
+POMBA: rect especial = linhas 2.50..10.50 colunas -4.50..6.50
+POMBA: rect alcance = linhas 3.50..9.50 colunas -6.50..8.50
+POMBA: aliado linha visual 4.86, inimigo 4.70
+t=0.51 sonda: clock=1.21991871428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=0.61 INIMIGO hp 120 -> 110 (-10)
+t=1.02 sonda: clock=0.70683571428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=1.52 sonda: clock=0.20693571428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=2.02 sonda: clock=1.43095238095238 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=2.24 INIMIGO hp 110 -> 100 (-10)
+t=2.44 INIMIGO hp 100 -> 86 (-14)
+t=2.50 sonda: clock=0.94488260317461 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=3.02 sonda: clock=0.43093004761905 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=3.33 ALIADO hp 23 -> 43 (+20)  <<< CURA
+t=3.58 sonda: clock=0.01428004761905 pend=1 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=3.94 INIMIGO hp 86 -> 76 (-10)
+t=4.01 sonda: clock=1.30038638095238 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=4.22 INIMIGO hp 76 -> 62 (-14)
+t=4.51 sonda: clock=0.80094371428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=5.01 sonda: clock=0.30134004761905 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=5.09 ALIADO hp 43 -> 63 (+20)  <<< CURA
+t=5.09 (bancada) aliado volta a 23/70
+t=5.56 INIMIGO hp 62 -> 52 (-10)
+t=5.56 sonda: clock=1.60130071428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=5.88 INIMIGO hp 52 -> 38 (-14)
+t=6.01 sonda: clock=1.05146138095238 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=6.51 sonda: clock=0.55146138095238 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=6.83 ALIADO hp 23 -> 43 (+20)  <<< CURA
+t=7.08 sonda: clock=0.08479471428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=7.10 INIMIGO hp 38 -> 28 (-10)
+t=7.51 sonda: clock=1.30053938095238 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=7.72 INIMIGO hp 120 -> 106 (-14)
+t=8.01 sonda: clock=0.80070738095238 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=8.51 sonda: clock=0.30084471428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=8.59 ALIADO hp 43 -> 63 (+20)  <<< CURA
+t=8.59 (bancada) aliado volta a 23/70
+t=8.69 INIMIGO hp 106 -> 96 (-10)
+t=9.06 sonda: clock=1.60910171428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=9.38 INIMIGO hp 96 -> 82 (-14)
+t=9.52 sonda: clock=1.05936771428572 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=10.02 sonda: clock=0.55936771428571 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=10.30 INIMIGO hp 82 -> 72 (-10)
+t=10.33 ALIADO hp 23 -> 43 (+20)  <<< CURA
+t=10.61 sonda: clock=0.09270104761905 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=11.02 sonda: clock=1.53804304761905 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=11.47 INIMIGO hp 72 -> 58 (-14)
+t=11.52 sonda: clock=1.03804304761905 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+t=11.93 INIMIGO hp 58 -> 48 (-10)
+t=12.02 sonda: clock=0.53804304761905 pend=0 disabled=false slot=especial hero=religiosos blackout=false alcance_aliado=true alcance_inimigo=true
+POMBA FIM nivel=1 curas=5 golpes=14
+WARNING: 2 RIDs of type "Texture" were leaked.
+   at: finalize (servers/rendering/rendering_device.cpp:8900)
+ERROR: Parameter "RenderingServer::get_singleton()" is null.
+   at: ~ImageTexture (scene/resources/image_texture.cpp:245)
+WARNING: 210 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 105 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+ERROR: 1 RID allocations of type 'N10RendererRD14TextureStorage7TextureE' were leaked at exit.

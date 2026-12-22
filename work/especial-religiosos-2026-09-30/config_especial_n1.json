@@ -1,0 +1,10 @@
+{
+  "saida": "tilesets/torres_recorte/Torre_Religiosos_Especial_Nivel1/personagem",
+  "cache": "work/especial-religiosos-2026-09-30/n1_quadros",
+  "anims": {
+    "default": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/b50f5fa9-576c-41b2-9041-3f19d9794ff9/animations/4b14432e-9708-44a7-ae5f-dbea6d7f9cbb/south/%d.png?t=1790800133347", "n": 9},
+    "attack": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/b50f5fa9-576c-41b2-9041-3f19d9794ff9/animations/dc2247ec-508e-46f5-9712-d909b60abbd4/south/%d.png?t=1790802423147", "n": 9}
+  },
+  "cena": "scenes/torres/Torre_Religiosos_Especial.tscn",
+  "no_sprite": "torre1/Nivel1/Torre"
+}

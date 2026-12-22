@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://themes/arcane_feint_theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://scripts/ui/settings_button.gd" id="2_script"]
+
+[sub_resource type="StyleBoxFlat" id="Style_Normal"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 0
+border_width_top = 0
+border_width_right = 0
+border_width_bottom = 0
+
+[sub_resource type="StyleBoxFlat" id="Style_Hover"]
+bg_color = Color(1, 1, 1, 0.12)
+border_width_left = 0
+border_width_top = 0
+border_width_right = 0
+border_width_bottom = 0
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="Style_Pressed"]
+bg_color = Color(1, 1, 1, 0.22)
+border_width_left = 0
+border_width_top = 0
+border_width_right = 0
+border_width_bottom = 0
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="SettingsButton" type="Button"]
+custom_minimum_size = Vector2(60, 60)
+offset_right = 60.0
+offset_bottom = 60.0
+theme = ExtResource("1_theme")
+theme_override_styles/normal = SubResource("Style_Normal")
+theme_override_styles/hover = SubResource("Style_Hover")
+theme_override_styles/pressed = SubResource("Style_Pressed")
+tooltip_text = "Opções"
+script = ExtResource("2_script")

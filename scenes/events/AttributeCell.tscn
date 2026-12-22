@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bas0wpi4xyqca"]
+
+[ext_resource type="TileSet" uid="uid://dvpkq61qx7f7u" path="res://Full_Dungeon.tres" id="1_l0oeu"]
+[ext_resource type="Script" uid="uid://bc58l32d58w04" path="res://scripts/events/attribute_cell.gd" id="3_attrcell"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="AttributeCell" type="Node2D" unique_id=564639991]
+z_as_relative = false
+script = ExtResource("3_attrcell")
+
+[node name="IconForca" type="TileMapLayer" parent="." unique_id=1056132092]
+visible = false
+position = Vector2(-7, 13)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 30, 0, 15, 0, 0, 0)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="armassss" type="TileMapLayer" parent="IconForca" unique_id=1961517825]
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 254, 255, 0, 0, 60, 0, 25, 0, 0, 0, 1, 0, 254, 255, 0, 0, 60, 0, 25, 0, 0, 80, 1, 0, 0, 0, 0, 0, 60, 0, 25, 0, 0, 48, 255, 255, 0, 0, 0, 0, 60, 0, 25, 0, 0, 96)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="arma" type="TileMapLayer" parent="IconForca" unique_id=158239877]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 40, 0, 12, 0, 0, 0)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="IconDefesa" type="TileMapLayer" parent="." unique_id=1400907172]
+visible = false
+position = Vector2(-7, 13)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 30, 0, 15, 0, 0, 0)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="escudo" type="TileMapLayer" parent="IconDefesa" unique_id=1748463720]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 67, 0, 22, 0, 0, 0, 1, 0, 254, 255, 0, 0, 68, 0, 24, 0, 0, 0, 255, 255, 254, 255, 0, 0, 68, 0, 24, 0, 0, 0, 255, 255, 0, 0, 0, 0, 68, 0, 24, 0, 0, 0, 1, 0, 0, 0, 0, 0, 68, 0, 24, 0, 0, 0)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="IconVelocidade" type="TileMapLayer" parent="." unique_id=720296193]
+visible = false
+position = Vector2(-40, 15)
+tile_map_data = PackedByteArray(0, 0, 2, 0, 255, 255, 0, 0, 30, 0, 15, 0, 0, 0)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="Forca2" type="TileMapLayer" parent="IconVelocidade" unique_id=382854519]
+tile_set = ExtResource("1_l0oeu")
+
+[node name="conexao" type="Area2D" parent="." unique_id=145403339]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="conexao" unique_id=1709469094]
+shape = SubResource("CircleShape2D_q1ivv")

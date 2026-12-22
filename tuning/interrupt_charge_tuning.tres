@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InterruptChargeTuning" format=3 uid="uid://e4wk56t3kfue"]
+
+[ext_resource type="Script" uid="uid://ghxya7espq6i" path="res://scripts/match/interrupt_charge_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+starting_recharge_pips = 1
+max_charges = 1
+recharge_beats = 3
+feint_enabled = false

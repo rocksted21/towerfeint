@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c8htmovsxm0lp"
+path="res://.godot/imported/evil laugh.ogg-94234c40ac580064ba21168a61980e64.oggvorbisstr"
+
+[deps]
+
+source_file="res://audio/evil laugh.ogg"
+dest_files=["res://.godot/imported/evil laugh.ogg-94234c40ac580064ba21168a61980e64.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

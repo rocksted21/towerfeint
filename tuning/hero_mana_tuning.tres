@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="HeroManaTuning" format=3 uid="uid://sidxodlq3qia"]
+
+[ext_resource type="Script" uid="uid://bbyr8aoat88f0" path="res://scripts/match/hero_mana_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = true
+seconds_per_pip = 12.0
+interrupt_cost = 5
+skill_cost = 1
+ultimate_unlimited = true

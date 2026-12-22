@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="RankedTuning" format=3 uid="uid://cehhbrnqtobt"]
+
+[ext_resource type="Script" uid="uid://cu5gbkioseqj2" path="res://scripts/net/ranked_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

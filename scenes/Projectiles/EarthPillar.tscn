@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/Projectiles/earth_pillar.gd" id="1_script"]
+[ext_resource type="TileSet" uid="uid://de33ohynueyio" path="res://tilesets/Rocks.tres" id="2_rocks"]
+
+[node name="EarthPillar" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Shadow" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 0.35)
+polygon = PackedVector2Array(6, 3, 5.2, 4.5, 3, 5.6, 0, 6, -3, 5.6, -5.2, 4.5, -6, 3, -5.2, 1.5, -3, 0.4, 0, 0, 3, 0.4, 5.2, 1.5)
+
+[node name="1" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 14, 0, 0, 0)
+tile_set = ExtResource("2_rocks")
+
+[node name="2" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray(0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 17, 0, 0, 0)
+tile_set = ExtResource("2_rocks")
+
+[node name="3" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray(0, 0, 2, 0, 0, 0, 0, 0, 6, 0, 15, 0, 0, 0)
+tile_set = ExtResource("2_rocks")
+
+[node name="4" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray(0, 0, 3, 0, 0, 0, 0, 0, 12, 0, 8, 0, 0, 0)
+tile_set = ExtResource("2_rocks")
+
+[node name="5" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray(0, 0, 4, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0)
+tile_set = ExtResource("2_rocks")

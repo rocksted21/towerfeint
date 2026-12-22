@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ReligiousLeaderTuning" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/troops/religious_leader_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+enabled = true
+decree_speed_grids = 8.0
+decree_half_width_grids = 0.45
+decree_damage_mult = 1.0
+hit_scan_interval = 0.05
+min_frames_between_scans = 2
+consecration_range_grids = 6.0
+attack_pressure_grids = 1.25
+blessing_travel_seconds = 0.55
+consecrated_strike_mult = 4.0
+empowered_shot_seconds = 0.4

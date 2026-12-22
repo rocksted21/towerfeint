@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Velara: coração encantado que vira o inimigo para o seu lado. -->
+  <path fill="#241327" d="M15 27 4 16v-3H2V8h3V5h6v2h3v3h2V10h3V7h3V5h6v3h2v7h-2v3h-2v3h-3v2h-3v2z"/>
+  <path fill="#822a68" d="M15 24 6 15V9h5v2h3v4h3v-4h3V9h5v6l-9 9z"/>
+  <path fill="#e94f9b" d="M15 22 8 15V10h3v2h3v4h3v-4h3v-2h3v5l-8 7z"/>
+  <path fill="#ff8bc6" d="M9 10h2v4H9zm3 5h2v2h-2z"/>
+  <path fill="#5de4ff" d="M25 2h2v3h2v2h-2v3h-2V7h-3V5h3z"/>
+  <path fill="#b6f6ff" d="M25 4h1v2h-2V5h1z"/>
+  <path fill="#f7c7ff" d="M4 20h2v2H4zm21 2h2v2h-2z"/>
+</svg>

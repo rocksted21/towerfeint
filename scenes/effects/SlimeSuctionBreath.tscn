@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://wvj5rddcvjdd"]
+
+[sub_resource type="Gradient" id="Gradient_ar"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.5, 0.95, 0.55, 0, 0.55, 1, 0.6, 0.85, 0.75, 1, 0.8, 0)
+
+[sub_resource type="Gradient" id="Gradient_goela"]
+colors = PackedColorArray(0.8, 1, 0.85, 0.75, 0.25, 0.7, 0.35, 0)
+
+[node name="SlimeSuctionBreath" type="Node2D" unique_id=1006837919]
+
+[node name="Ar" type="CPUParticles2D" parent="." unique_id=2108286449]
+position = Vector2(62, 0)
+amount = 26
+lifetime = 0.34
+randomness = 0.3
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(5, 30)
+direction = Vector2(-1, 0)
+spread = 7.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 170.0
+initial_velocity_max = 250.0
+radial_accel_min = -140.0
+radial_accel_max = -70.0
+scale_amount_min = 2.0
+scale_amount_max = 5.0
+color_ramp = SubResource("Gradient_ar")
+
+[node name="Goela" type="CPUParticles2D" parent="." unique_id=1505723046]
+position = Vector2(16, 0)
+amount = 10
+lifetime = 0.16
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(3, 11)
+direction = Vector2(-1, 0)
+spread = 4.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 90.0
+initial_velocity_max = 140.0
+radial_accel_min = -220.0
+radial_accel_max = -150.0
+scale_amount_min = 1.5
+scale_amount_max = 3.5
+color_ramp = SubResource("Gradient_goela")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/rendering/night_glow/night_glow_preset.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+color = Color(1, 0.92, 0.78, 1)
+team_tint = 0.45
+energy = 0.6
+radius = 20.0
+squash = 0.5
+offset = Vector2(0, 2)
+breathe_hz = 0.6
+breathe_depth = 0.2
+over_energy = 0.65
+over_radius = 24.0
+over_offset = Vector2(0, -14)

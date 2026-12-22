@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="VampireBatReturnTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/towers/vampire_bat_return_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+heal_by_level = PackedInt32Array(1, 1, 1)
+travel_time = 0.35
+arc_height = 12.0

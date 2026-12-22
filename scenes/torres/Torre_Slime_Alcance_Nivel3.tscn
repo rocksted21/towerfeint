@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://bjfc5h0m1g1ml"]
+
+[ext_resource type="Texture2D" uid="uid://37yg3n2abh0" path="res://tilesets/torres_recorte/Torre_Slime_Alcance_Nivel3/v3_idle.png" id="2_idle"]
+[ext_resource type="Texture2D" uid="uid://dmpn0e4itmxy5" path="res://tilesets/torres_recorte/Torre_Slime_Alcance_Nivel3/v3_attack.png" id="3_atk"]
+[ext_resource type="Texture2D" uid="uid://bebaawg0j1h04" path="res://tilesets/torres_recorte/Torre_Slime_Alcance_Nivel3/v3_tapete.png" id="4_tapete"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("3_atk")
+region = Rect2(56, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("3_atk")
+region = Rect2(112, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("3_atk")
+region = Rect2(168, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("3_atk")
+region = Rect2(224, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("3_atk")
+region = Rect2(280, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("3_atk")
+region = Rect2(336, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("3_atk")
+region = Rect2(392, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("3_atk")
+region = Rect2(448, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_default_0"]
+atlas = ExtResource("2_idle")
+region = Rect2(0, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_default_1"]
+atlas = ExtResource("2_idle")
+region = Rect2(56, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_default_2"]
+atlas = ExtResource("2_idle")
+region = Rect2(112, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_default_3"]
+atlas = ExtResource("2_idle")
+region = Rect2(168, 0, 56, 71)
+
+[sub_resource type="AtlasTexture" id="AT_default_4"]
+atlas = ExtResource("2_idle")
+region = Rect2(224, 0, 56, 71)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_default_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CircleShape2D" id="Shape_Tiro"]
+radius = 1.0
+
+[node name="Nivel3" type="Node2D" unique_id=1734345448]
+
+[node name="Sombra" type="Sprite2D" parent="." unique_id=1772903008]
+position = Vector2(-0.5, 0)
+scale = Vector2(1.343, 1.343)
+texture = ExtResource("shadow_tex")
+
+[node name="tile_001" type="AnimatedSprite2D" parent="." unique_id=700022460]
+position = Vector2(0, -35.5)
+sprite_frames = SubResource("SF")
+autoplay = "default"
+
+[node name="tapete" type="Sprite2D" parent="." unique_id=717895368]
+position = Vector2(0, -35.5)
+texture = ExtResource("4_tapete")
+
+[node name="Tiro1" type="Area2D" parent="." unique_id=1144589447]
+position = Vector2(-1, -65)
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1" unique_id=224747374]
+shape = SubResource("Shape_Tiro")
+
+[node name="Tiro2" type="Area2D" parent="." unique_id=1680066474]
+position = Vector2(1, -65)
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro2" unique_id=2058812707]
+shape = SubResource("Shape_Tiro")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=962990232]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

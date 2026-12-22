@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://dbi4a4mkjkcfc"]
+
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://bdg4g4k4qjnw7" path="res://tilesets/torres_recorte/Torre_Religiosos_Especial_Nivel3/personagem/attack.png" id="folha_attack"]
+[ext_resource type="Texture2D" uid="uid://cjpr63pb6qy8y" path="res://tilesets/torres_recorte/Torre_Religiosos_Especial_Nivel3/personagem/default.png" id="folha_default"]
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("folha_attack")
+region = Rect2(0, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("folha_attack")
+region = Rect2(90, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("folha_attack")
+region = Rect2(180, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("folha_attack")
+region = Rect2(270, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("folha_attack")
+region = Rect2(360, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("folha_attack")
+region = Rect2(450, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("folha_attack")
+region = Rect2(540, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("folha_attack")
+region = Rect2(630, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("folha_attack")
+region = Rect2(720, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_0"]
+atlas = ExtResource("folha_default")
+region = Rect2(0, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_1"]
+atlas = ExtResource("folha_default")
+region = Rect2(90, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_2"]
+atlas = ExtResource("folha_default")
+region = Rect2(180, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_3"]
+atlas = ExtResource("folha_default")
+region = Rect2(270, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_4"]
+atlas = ExtResource("folha_default")
+region = Rect2(360, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_5"]
+atlas = ExtResource("folha_default")
+region = Rect2(450, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_6"]
+atlas = ExtResource("folha_default")
+region = Rect2(540, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_7"]
+atlas = ExtResource("folha_default")
+region = Rect2(630, 0, 90, 62)
+
+[sub_resource type="AtlasTexture" id="AT_default_8"]
+atlas = ExtResource("folha_default")
+region = Rect2(720, 0, 90, 62)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_default_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="Nivel3" type="Node2D" unique_id=1744820240]
+
+[node name="Torre" type="AnimatedSprite2D" parent="." unique_id=1733622710]
+position = Vector2(0, -23)
+sprite_frames = SubResource("SF")
+autoplay = "default"
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1803367475]
+z_index = 100
+z_as_relative = false
+position = Vector2(0, 8)
+script = ExtResource("bar_guide")

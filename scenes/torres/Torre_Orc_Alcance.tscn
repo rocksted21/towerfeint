@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b4obhd1wo63nn"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ca8oc5ym54uxi" path="res://scenes/Tropas/StoneGnoll/StoneGnoll.tscn" id="3_golem"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="TorreOrcAlcance" type="Node2D" unique_id=772486461]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "OrcAlcance"
+
+[node name="torre1" type="Node2D" parent="." unique_id=1472348420]
+position = Vector2(-16, 4)
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=586781999]
+position = Vector2(8, 24)
+
+[node name="Golem" parent="torre1/Nivel1" unique_id=1085782436 instance=ExtResource("3_golem")]
+position = Vector2(9, -40)
+
+[node name="Tiro_Esquerda" type="Area2D" parent="torre1/Nivel1" unique_id=1563346421]
+position = Vector2(8, -28)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/Tiro_Esquerda" unique_id=1308959048]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=454743508]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

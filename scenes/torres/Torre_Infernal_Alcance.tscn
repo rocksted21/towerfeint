@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://b6vyll75j1dci"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_Maos/south_animations.tres" id="4_frames"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="TorreInfernalAlcance" type="Node2D" unique_id=2023541517]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "InfernalAlcance"
+metadata/disable_team_outline = true
+
+[node name="torre1" type="Node2D" parent="." unique_id=1818072151]
+position = Vector2(-1, 16)
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=1262952411]
+position = Vector2(8, 0)
+
+[node name="esquerda" type="Node2D" parent="torre1/Nivel1" unique_id=662077441]
+
+[node name="MaoEsquerda" type="Area2D" parent="torre1/Nivel1/esquerda" unique_id=1560673866]
+position = Vector2(-25, -40)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/esquerda/MaoEsquerda" unique_id=718046899]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="SombraEsquerda" type="Sprite2D" parent="torre1/Nivel1/esquerda" unique_id=726931468]
+position = Vector2(-24, -20)
+scale = Vector2(0.89, 0.89)
+texture = ExtResource("shadow_tex")
+
+[node name="SombraDireita" type="Sprite2D" parent="torre1/Nivel1/esquerda" unique_id=1809252515]
+position = Vector2(10, -20)
+scale = Vector2(0.89, 0.89)
+texture = ExtResource("shadow_tex")
+
+[node name="t1" type="AnimatedSprite2D" parent="torre1/Nivel1/esquerda" unique_id=1378506337]
+position = Vector2(-7, -42)
+sprite_frames = ExtResource("4_frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Direita" type="Node2D" parent="torre1/Nivel1" unique_id=591452661]
+
+[node name="Mao Direita" type="Area2D" parent="torre1/Nivel1/Direita" unique_id=1429910216]
+position = Vector2(11, -40)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/Direita/Mao Direita" unique_id=1559225183]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="Centro" type="Area2D" parent="torre1" unique_id=1103250853]
+position = Vector2(1, -44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Centro" unique_id=2126890109]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1924099431]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

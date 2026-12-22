@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://doqnvh44ma55j"]
+
+[ext_resource type="Script" uid="uid://defne2us1qxjh" path="res://scenes/audio/music_manager.gd" id="1_manager"]
+[ext_resource type="Script" uid="uid://cub5dofn6nhfp" path="res://scenes/audio/music_track.gd" id="2_track"]
+[ext_resource type="Script" uid="uid://bwb6t5kcia220" path="res://scenes/audio/hero_music_group.gd" id="900_hero_group"]
+
+[node name="MusicManager" type="Node" unique_id=900910074]
+script = ExtResource("1_manager")
+
+[node name="PlayerA" type="AudioStreamPlayer" parent="." unique_id=1166210910]
+bus = &"Music"
+
+[node name="PlayerB" type="AudioStreamPlayer" parent="." unique_id=1435057925]
+bus = &"Music"
+
+[node name="PlayerStinger" type="AudioStreamPlayer" parent="." unique_id=1435057926]
+bus = &"Music"
+
+[node name="Menu" type="Node" parent="." unique_id=1925818907]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Out Of Code Intro.mp3"])
+volume_db = -12.0
+
+[node name="Partida_Calma" type="Node" parent="." unique_id=1990993586]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/calmas/1.mp3", "res://audio/Musicas/calmas/2.mp3", "res://audio/Musicas/calmas/5.mp3", "res://audio/Musicas/calmas/7.mp3", "res://audio/Musicas/calmas/8.mp3"])
+volume_db = -10.0
+
+[node name="Partida_Agressiva" type="Node" parent="." unique_id=2069993587]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/agressivas/1.mp3", "res://audio/Musicas/agressivas/2.mp3", "res://audio/Musicas/agressivas/3.mp3", "res://audio/Musicas/agressivas/4.mp3"])
+volume_db = -10.0
+
+[node name="Vitoria" type="Node" parent="." unique_id=677675112]
+script = ExtResource("2_track")
+loop = false
+
+[node name="Derrota" type="Node" parent="." unique_id=1125687110]
+script = ExtResource("2_track")
+loop = false
+
+[node name="Herois" type="Node" parent="." unique_id=2000000000]
+
+[node name="Zarak" type="Node" parent="Herois" unique_id=2000000010]
+script = ExtResource("900_hero_group")
+volume_offset_db = -9.0
+
+[node name="Hino_Zarak" type="Node" parent="Herois/Zarak" unique_id=2000000017]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Infernal_Zarak/hino1.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Zarak_Variante1" type="Node" parent="Herois/Zarak" unique_id=2000000018]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Infernal_Zarak/hino2.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Zarak_Variante2" type="Node" parent="Herois/Zarak" unique_id=2000000019]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Infernal_Zarak/hino3.mp3"])
+volume_db = 0.0
+
+[node name="Ultimate" type="Node" parent="Herois/Zarak" unique_id=2000000040]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Infernal_Zarak/ultimate_02_20_tempo_batida.mp3"])
+volume_db = 0.0
+loop = false
+
+[node name="Gorlas" type="Node" parent="Herois" unique_id=2000000011]
+script = ExtResource("900_hero_group")
+volume_offset_db = -9.0
+
+[node name="Hino_Gorlas" type="Node" parent="Herois/Gorlas" unique_id=2000000020]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Orc_Gorlas/hino1.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Gorlas_Variante1" type="Node" parent="Herois/Gorlas" unique_id=2000000021]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Orc_Gorlas/hino2.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Gorlas_Variante2" type="Node" parent="Herois/Gorlas" unique_id=2000000022]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Orc_Gorlas/hino3.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Gorlas_Variante3" type="Node" parent="Herois/Gorlas" unique_id=2000000023]
+script = ExtResource("2_track")
+volume_db = 0.0
+
+[node name="Ultimate" type="Node" parent="Herois/Gorlas" unique_id=2000000041]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Orc_Gorlas/ultiamte-02-12-tempo.mp3"])
+volume_db = 0.0
+loop = false
+
+[node name="Lumali" type="Node" parent="Herois" unique_id=2000000012]
+script = ExtResource("900_hero_group")
+volume_offset_db = -9.0
+
+[node name="Hino_Lumali" type="Node" parent="Herois/Lumali" unique_id=2000000024]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Slime/hino1.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Lumali_Variante1" type="Node" parent="Herois/Lumali" unique_id=2000000025]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/hino2.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Lumali_Variante2" type="Node" parent="Herois/Lumali" unique_id=2000000026]
+script = ExtResource("2_track")
+volume_db = 0.0
+
+[node name="Hino_Lumali_Variante3" type="Node" parent="Herois/Lumali" unique_id=2000000027]
+script = ExtResource("2_track")
+volume_db = 0.0
+
+[node name="Hino_Lumali_Variante4" type="Node" parent="Herois/Lumali" unique_id=2000000028]
+script = ExtResource("2_track")
+volume_db = 0.0
+
+[node name="Ultimate" type="Node" parent="Herois/Lumali" unique_id=2000000042]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Slime/ultimate_04_05.mp3"])
+volume_db = 0.0
+loop = false
+
+[node name="Velara" type="Node" parent="Herois" unique_id=2000000013]
+script = ExtResource("900_hero_group")
+volume_offset_db = -9.0
+
+[node name="Hino_Velara" type="Node" parent="Herois/Velara" unique_id=2000000029]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/hino1.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Velara_Variante1" type="Node" parent="Herois/Velara" unique_id=2000000030]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/hino2.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Velara_Variante2" type="Node" parent="Herois/Velara" unique_id=2000000031]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/hino3.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Velara_Variante3" type="Node" parent="Herois/Velara" unique_id=2000000032]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/hino4.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Velara_Variante4" type="Node" parent="Herois/Velara" unique_id=2000000033]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/hino5.mp3"])
+volume_db = 0.0
+
+[node name="Ultimate" type="Node" parent="Herois/Velara" unique_id=2000000043]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vampire/ultiamte-02-16-tempo .mp3"])
+volume_db = 0.0
+loop = false
+
+[node name="Vossan" type="Node" parent="Herois" unique_id=2000000014]
+script = ExtResource("900_hero_group")
+volume_offset_db = -9.0
+
+[node name="Hino_Vossan" type="Node" parent="Herois/Vossan" unique_id=2000000034]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vossan/hino1.mp3"])
+volume_db = 0.0
+
+[node name="Hino_Vossan_Variante1" type="Node" parent="Herois/Vossan" unique_id=2000000035]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vossan/hino2.mp3"])
+volume_db = 0.0
+
+[node name="Ultimate" type="Node" parent="Herois/Vossan" unique_id=2000000044]
+script = ExtResource("2_track")
+musicas = Array[String](["res://audio/Musicas/Herois/Vossan/ultimate.mp3"])
+volume_db = 0.0
+loop = false

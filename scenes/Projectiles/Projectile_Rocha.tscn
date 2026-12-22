@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://c4bvju1qdar53"]
+
+[ext_resource type="TileSet" uid="uid://de33ohynueyio" path="res://tilesets/Rocks.tres" id="1_kcd4b"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=457184920]
+scale = Vector2(0.25, 0.25)
+
+[node name="Core" type="CPUParticles2D" parent="." unique_id=470791724]
+visible = false
+amount = 6
+lifetime = 0.16
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 16.0
+scale_amount_min = 6.0
+scale_amount_max = 9.0
+color = Color(1, 0.95, 0.75, 1)
+
+[node name="Trail" type="CPUParticles2D" parent="." unique_id=715620825]
+visible = false
+amount = 10
+lifetime = 0.28
+direction = Vector2(-1, 0)
+spread = 20.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 40.0
+initial_velocity_max = 76.0
+scale_amount_min = 2.0
+scale_amount_max = 4.8
+color = Color(0.85, 0.72, 0.45, 0.8)
+
+[node name="1" type="TileMapLayer" parent="." unique_id=1606069127]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 14, 0, 0, 0)
+tile_set = ExtResource("1_kcd4b")
+
+[node name="2" type="TileMapLayer" parent="." unique_id=1374892966]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17, 0, 0, 0)
+tile_set = ExtResource("1_kcd4b")
+
+[node name="3" type="TileMapLayer" parent="." unique_id=224577325]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 15, 0, 0, 0)
+tile_set = ExtResource("1_kcd4b")
+
+[node name="4" type="TileMapLayer" parent="." unique_id=1600392208]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 8, 0, 0, 0)
+tile_set = ExtResource("1_kcd4b")
+
+[node name="5" type="TileMapLayer" parent="." unique_id=2051792329]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0)
+tile_set = ExtResource("1_kcd4b")

@@ -1,0 +1,13 @@
+[gd_resource type="TileSet" format=3 uid="uid://b8img7w6288se"]
+
+[ext_resource type="Texture2D" uid="uid://6g7gjadnnnl4" path="res://tilesets/mapas/blacksmith-house-interior-and-exterior-assets/PNG/House_interior_objects.png" id="1_f66n0"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4ylpt"]
+texture = ExtResource("1_f66n0")
+11:4/size_in_atlas = Vector2i(2, 2)
+11:4/0 = 0
+11:6/size_in_atlas = Vector2i(2, 2)
+11:6/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_4ylpt")

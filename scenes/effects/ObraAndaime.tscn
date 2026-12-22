@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/effects/obra_andaime.gd" id="1_obra"]
+[ext_resource type="SpriteFrames" path="res://scenes/effects/obra/andaime_frames.tres" id="2_frames"]
+
+[node name="ObraAndaime" type="Node2D"]
+script = ExtResource("1_obra")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_frames")
+animation = &"martelando_largo"

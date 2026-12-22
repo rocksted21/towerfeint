@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ReligiososTowerTuning" format=3 uid="uid://daeipotnsx5u1"]
+
+[ext_resource type="Script" uid="uid://c6dsgqlg65y5p" path="res://scripts/towers/religiosos_tower_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+absolve_heal_by_level = PackedInt32Array(2, 3, 5)
+dove_spawn_offset_by_level = PackedVector2Array(0, -16, 0, -16, 1, -19)
+dove_attack_share_by_level = PackedFloat32Array(1, 1.5, 2)

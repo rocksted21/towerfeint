@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cb2ljjhmggg51"]
+
+[ext_resource type="Texture2D" uid="uid://cv1ck8lva4c0k" path="res://tilesets/torres_recorte/Torre_Infernal_Especial_Nivel2/tile_001.png" id="1_t1"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="Nivel2" type="Node2D" unique_id=1374706268]
+
+[node name="t1" type="Sprite2D" parent="." unique_id=756656427]
+position = Vector2(-39, -60)
+texture = ExtResource("1_t1")
+centered = false
+
+[node name="tiro1" type="Area2D" parent="." unique_id=569961098]
+position = Vector2(-26, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tiro1" unique_id=536112809]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="tiro2" type="Area2D" parent="." unique_id=1813167564]
+position = Vector2(-25, -26)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tiro2" unique_id=381452932]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="tiro3" type="Area2D" parent="." unique_id=40620438]
+position = Vector2(-1, -32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tiro3" unique_id=1229830917]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="tiro4" type="Area2D" parent="." unique_id=88100455]
+position = Vector2(20, -25)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tiro4" unique_id=1846037260]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="tiro5" type="Area2D" parent="." unique_id=1517321636]
+position = Vector2(25, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tiro5" unique_id=574274497]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="revive" type="Area2D" parent="." unique_id=2058407388]
+position = Vector2(-2, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="revive" unique_id=1226994713]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=711437288]
+position = Vector2(-31, 4)
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

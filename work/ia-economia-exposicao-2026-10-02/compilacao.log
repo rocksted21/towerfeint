@@ -1,0 +1,13 @@
+ERROR: Failed to open 'user://logs/godot2026-10-02T13.04.01.log'.
+   at: copy (core/io/dir_access.cpp:429)
+ERROR: Failed to open log file for writing: user://logs/godot.log
+   at: rotate_file (core/io/logger.cpp:169)
+Godot Engine v4.7.2.stable.steam.ed1daf0bf - https://godotengine.org
+
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:1035)
+WARNING: res://tuning/auction_payout_tuning.tres:3 - ext_resource, invalid UID: uid://dpvanrv42hjp5 - using text path instead: res://scripts/match/auction_payout_tuning.gd
+     at: load (scene/resources/resource_format_text.cpp:501)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tools/CompileCheck.gd:52)
+=== COMPILE CHECK: 0 arquivo(s) com erro de 12 ===

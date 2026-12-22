@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bklmm72xcr1ak"]
+
+[ext_resource type="TileSet" uid="uid://de33ohynueyio" path="res://tilesets/Rocks.tres" id="1_4sk6d"]
+
+[node name="Pedregulho" type="Node2D" unique_id=457184920]
+scale = Vector2(0.25, 0.25)
+metadata/flight_style = "arc"
+metadata/travel_arc_height = 40.0
+metadata/travel_wobble_amplitude = 0.0
+
+[node name="1" type="TileMapLayer" parent="." unique_id=1606069127]
+position = Vector2(4, -4)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_4sk6d")
+
+[node name="2" type="TileMapLayer" parent="." unique_id=1915993546]
+visible = false
+position = Vector2(4, -4)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_4sk6d")
+
+[node name="3" type="TileMapLayer" parent="." unique_id=1688671624]
+visible = false
+position = Vector2(4, -8)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_4sk6d")

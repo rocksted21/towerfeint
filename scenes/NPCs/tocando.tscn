@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://2q2n8aha05v1"]
+
+[ext_resource type="Texture2D" uid="uid://bd5m846su1gxs" path="res://tilesets/objetos/tavern-top-down-pixel-rpg-asset-pack/Tiled_files/Animation_Lute_player_full.png" id="1_hle6b"]
+[ext_resource type="TileSet" uid="uid://dk4lylv3q0px" path="res://tilesets/Taverna.tres" id="2_bekql"]
+[ext_resource type="Texture2D" uid="uid://5hi50378ppei" path="res://tilesets/objetos/tavern-top-down-pixel-rpg-asset-pack/Tiled_files/Animation_dancer.png" id="2_cjm41"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cjm41"]
+atlas = ExtResource("1_hle6b")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qana"]
+atlas = ExtResource("1_hle6b")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hnas"]
+atlas = ExtResource("1_hle6b")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnggv"]
+atlas = ExtResource("1_hle6b")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcjiy"]
+atlas = ExtResource("1_hle6b")
+region = Rect2(128, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmoec"]
+atlas = ExtResource("1_hle6b")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1ivv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cjm41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qana")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4hnas")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rnggv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcjiy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmoec")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gn3kr"]
+atlas = ExtResource("2_cjm41")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j2msa"]
+atlas = ExtResource("2_cjm41")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1ac6"]
+atlas = ExtResource("2_cjm41")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ti5na"]
+atlas = ExtResource("2_cjm41")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgjly"]
+atlas = ExtResource("2_cjm41")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1vcp"]
+atlas = ExtResource("2_cjm41")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gs8tc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gn3kr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j2msa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1ac6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ti5na")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgjly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b1vcp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=2097413261]
+
+[node name="guitarrista" type="AnimatedSprite2D" parent="." unique_id=593505118]
+position = Vector2(1128, 809)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+frame_progress = 0.21957506
+
+[node name="jacare" type="AnimatedSprite2D" parent="." unique_id=637849550]
+position = Vector2(1095, 831)
+sprite_frames = SubResource("SpriteFrames_gs8tc")
+frame_progress = 0.4538124
+
+[node name="Taverna" type="TileMapLayer" parent="." unique_id=860357915]
+tile_set = ExtResource("2_bekql")
+
+[node name="Taverna2" type="TileMapLayer" parent="." unique_id=177121949]
+tile_set = ExtResource("2_bekql")

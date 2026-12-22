@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://b8qy4n2xk7grc"]
+
+[ext_resource type="Script" uid="uid://dr1ntun0074fo" path="res://scripts/events/event_grab_celebration.gd" id="1_evgrab"]
+[ext_resource type="TileSet" uid="uid://pwia7wjc1lo3" path="res://tilesets/treasures.tres" id="2_iavxr"]
+[ext_resource type="PackedScene" uid="uid://cjqkjw0sqsyco" path="res://scenes/Tropas/Esqueleto/Esqueleto.tscn" id="3_4p5jn"]
+[ext_resource type="PackedScene" path="res://scenes/Tropas/SlimePadrao/SlimePadrao.tscn" id="4_mjatq"]
+[ext_resource type="PackedScene" path="res://scenes/Tropas/Lizardman/Lizardman.tscn" id="5_1udr8"]
+[ext_resource type="Texture2D" uid="uid://dk4cywgklkv8d" path="res://tilesets/Aseprite/celula_forca.png" id="6_1udr8"]
+[ext_resource type="PackedScene" uid="uid://dgwcsjttc3hcp" path="res://scenes/Tropas/Swordsman1a3/Swordsman1a3.tscn" id="7_4p5jn"]
+[ext_resource type="Texture2D" uid="uid://dncv72juwjg8o" path="res://tilesets/Aseprite/celula_defesa.png" id="7_6sd30"]
+[ext_resource type="Texture2D" uid="uid://44rhpgheke7h" path="res://tilesets/Aseprite/blackout.png" id="9_eid1b"]
+
+[node name="EventGrabCelebration" type="Node2D" unique_id=2102457215]
+z_index = 8
+z_as_relative = false
+script = ExtResource("1_evgrab")
+
+[node name="IconGold" type="Node2D" parent="." unique_id=153207994]
+visible = false
+
+[node name="TileMapLayer" type="TileMapLayer" parent="IconGold" unique_id=1583421870]
+position = Vector2(-7, 5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 1, 0, 0, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_iavxr")
+
+[node name="IconWave" type="Node2D" parent="." unique_id=132797253]
+visible = false
+
+[node name="Esqueleto" parent="IconWave" unique_id=937693482 instance=ExtResource("3_4p5jn")]
+position = Vector2(16, -1)
+
+[node name="SlimePadrao" parent="IconWave" unique_id=2006074421 instance=ExtResource("4_mjatq")]
+position = Vector2(-18, 0)
+
+[node name="Lizardman" parent="IconWave" unique_id=2131311066 instance=ExtResource("5_1udr8")]
+position = Vector2(0, -2)
+
+[node name="IconForca" type="Node2D" parent="." unique_id=1535380089]
+visible = false
+
+[node name="CelulaForca" type="Sprite2D" parent="IconForca" unique_id=1087910025]
+position = Vector2(1, -5)
+texture = ExtResource("6_1udr8")
+
+[node name="IconDefesa" type="Node2D" parent="." unique_id=541058358]
+
+[node name="CelulaDefesa" type="Sprite2D" parent="IconDefesa" unique_id=1708428858]
+position = Vector2(0, 2)
+texture = ExtResource("7_6sd30")
+
+[node name="IconVelocidade" type="Node2D" parent="." unique_id=374248739]
+visible = false
+
+[node name="Swordsman1a3" parent="IconVelocidade" unique_id=154747679 instance=ExtResource("7_4p5jn")]
+position = Vector2(0, -5)
+
+[node name="IconBlackout" type="Node2D" parent="." unique_id=155392693]
+
+[node name="Blackout" type="Sprite2D" parent="IconBlackout" unique_id=2061022056]
+position = Vector2(0, -7)
+texture = ExtResource("9_eid1b")
+
+[node name="IconTower1" type="Node2D" parent="." unique_id=1677395849]
+visible = false
+
+[node name="IconTower2" type="Node2D" parent="." unique_id=605198298]
+visible = false

@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="TroopLevelTuning" format=3 uid="uid://pc2mcqp4fpxd"]
+
+[ext_resource type="Script" uid="uid://ddb35xflm7g21" path="res://scripts/troops/troop_level_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

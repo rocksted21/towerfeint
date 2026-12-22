@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/Projectiles/vampire_bolt.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://FX/kenney_particle_pack/magic_04.png" id="2_magic"]
+
+[node name="VampireBolt" type="Node2D"]
+z_index = 1
+script = ExtResource("1_script")
+
+[node name="Trail" type="CPUParticles2D" parent="."]
+amount = 7
+lifetime = 0.35
+direction = Vector2(-1, 0)
+spread = 18.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 24.0
+scale_amount_min = 0.025
+scale_amount_max = 0.045
+color = Color(0.55, 0.05, 0.35, 0.8)
+texture = ExtResource("2_magic")
+
+[node name="Burst" type="CPUParticles2D" parent="."]
+emitting = false
+one_shot = true
+amount = 8
+lifetime = 0.25
+explosiveness = 0.9
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 50.0
+scale_amount_min = 0.02
+scale_amount_max = 0.04
+color = Color(0.75, 0.05, 0.25, 1.0)
+texture = ExtResource("2_magic")

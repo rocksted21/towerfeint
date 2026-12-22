@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dgs386wwyc6mn"]
+
+[ext_resource type="Script" uid="uid://5cjqrq4vg0oa" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://clvi1vv3p65gq" path="res://FX/kenney_particle_pack/trace_01.png" id="1_dardo"]
+
+[sub_resource type="Gradient" id="Gradient_m1wgg"]
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_y0dxn"]
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_oym7h"]
+offsets = PackedFloat32Array(0.3427673, 1)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 0)
+
+[node name="ProjectileSlimeAcido" type="Node2D" unique_id=929394751]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.85, 1, 0.35, 0.95)
+impact_scale = 0.8
+metadata/travel_wobble_amplitude = 3.0
+metadata/travel_wobble_cycles = 2.5
+
+[node name="Ponta" type="CPUParticles2D" parent="." unique_id=656870253]
+rotation = 1.5707964
+texture = ExtResource("1_dardo")
+lifetime = 0.12
+local_coords = true
+spread = 4.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 10.0
+scale_amount_min = 0.07
+scale_amount_max = 0.1
+color = Color(0.93, 1, 0.6, 1)
+color_ramp = SubResource("Gradient_m1wgg")
+
+[node name="Corpo" type="CPUParticles2D" parent="." unique_id=1313737471]
+rotation = 1.5707964
+amount = 5
+texture = ExtResource("1_dardo")
+lifetime = 0.2
+local_coords = true
+direction = Vector2(-1, 0)
+spread = 6.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 26.0
+scale_amount_min = 0.05
+scale_amount_max = 0.08
+color = Color(0.68, 0.93, 0.2, 0.85)
+color_ramp = SubResource("Gradient_y0dxn")
+
+[node name="Respingo" type="CPUParticles2D" parent="." unique_id=1929105038]
+amount = 8
+lifetime = 0.28
+direction = Vector2(-1, 0)
+spread = 30.0
+gravity = Vector2(0, 60)
+initial_velocity_min = 35.0
+initial_velocity_max = 80.0
+scale_amount_max = 2.0
+color = Color(0.88, 1, 0.4, 0.8)
+color_ramp = SubResource("Gradient_oym7h")

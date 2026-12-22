@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="InfernalCauldronPoolTuning" format=3 uid="uid://c27pbdruix23l"]
+
+[ext_resource type="Script" uid="uid://dfa517ix3vs6g" path="res://scripts/towers/infernal_cauldron_pool_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

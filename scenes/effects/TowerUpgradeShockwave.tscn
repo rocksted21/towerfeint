@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://c8k2fj4mxvhqe"]
+
+[ext_resource type="Script" uid="uid://c4gwifw1g4dx" path="res://scripts/effects/tower_upgrade_shockwave.gd" id="1_shockwave"]
+[ext_resource type="Texture2D" uid="uid://wwv72dwi3y5r" path="res://FX/light_ocluder.jpg" id="3_ssw1e"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_d5467"]
+blend_mode = 1
+
+[sub_resource type="Curve" id="Curve_7nwrp"]
+_data = [Vector2(0, 0.05), 0.0, 0.0, 1, 1, Vector2(0.1, 0.7), 0.0, 0.0, 1, 1, Vector2(0.35, 0.92), 0.0, 0.0, 1, 1, Vector2(1, 1), 0.0, 0.0, 1, 1]
+point_count = 4
+
+[sub_resource type="Gradient" id="Gradient_820lk"]
+offsets = PackedFloat32Array(0, 0.08, 0.3, 0.65, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 0.97, 0.85, 0.95, 1, 0.78, 0.3, 0.75, 1, 0.36, 0.06, 0.35, 0.35, 0.06, 0.02, 0)
+
+[node name="TowerUpgradeShockwave" type="Node2D" unique_id=763776772]
+script = ExtResource("1_shockwave")
+
+[node name="Clarao" type="CPUParticles2D" parent="." unique_id=1558742948]
+material = SubResource("CanvasItemMaterial_d5467")
+emitting = false
+amount = 6
+texture = ExtResource("3_ssw1e")
+lifetime = 0.9
+one_shot = true
+explosiveness = 1.0
+lifetime_randomness = 0.25
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 10.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 90.0
+damping_min = 60.0
+damping_max = 140.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_min = 0.2
+scale_amount_max = 0.6
+scale_amount_curve = SubResource("Curve_7nwrp")
+color_ramp = SubResource("Gradient_820lk")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CombatPhaseTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/match/combat_phase_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = true
+min_seconds = 5.0
+max_seconds = 60.0
+stall_seconds = 8.0
+settle_seconds = 0.8
+cast_bar_seconds = 7.0
+match_turn_limit = 20

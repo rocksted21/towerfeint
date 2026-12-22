@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="TowerOutlineTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/effects/tower_outline_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = false
+outline_width = 0.7

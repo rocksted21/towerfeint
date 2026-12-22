@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://caeymx5u0fe8t"]
+
+[ext_resource type="Script" uid="uid://c0rjyfhshb2tq" path="res://scenes/Projectiles/missile_impact_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://k0qvyog1tdok" path="res://tilesets/undead-tileset-top-down-pixel-art/osso_sem_sombra.png" id="2_td6np"]
+
+[sub_resource type="Gradient" id="Gradient_3ilns"]
+offsets = PackedFloat32Array(0, 0.19607843, 1)
+colors = PackedColorArray(0.871141, 0.8711411, 0.8711411, 1, 1, 1, 1, 0.9627451, 1, 1, 1, 0)
+
+[node name="BoneImpactEffect" type="Node2D" unique_id=1830959118]
+script = ExtResource("1_script")
+
+[node name="Particles" type="CPUParticles2D" parent="." unique_id=516616853]
+scale = Vector2(0.5, 0.5)
+amount = 3
+texture = ExtResource("2_td6np")
+lifetime = 0.7
+explosiveness = 1.0
+randomness = 0.4
+spread = 180.0
+gravity = Vector2(0, 100)
+initial_velocity_min = 104.07
+initial_velocity_max = 124.41
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+damping_min = 51.526
+damping_max = 100.0
+scale_amount_min = 0.4
+scale_amount_max = 0.4
+color_ramp = SubResource("Gradient_3ilns")

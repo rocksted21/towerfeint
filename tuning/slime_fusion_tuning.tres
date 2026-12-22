@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="SlimeFusionTuning" format=3 uid="uid://2c1whgjqwoov"]
+
+[ext_resource type="Script" uid="uid://dwck1rvw1u74j" path="res://scripts/troops/slime_fusion_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

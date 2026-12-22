@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://qpnuuxkc3yaf"]
+
+[ext_resource type="Script" uid="uid://c3f02sjs8xhea" path="res://Scripts/WeaponAudioProfile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cd8wdljflfll8" path="res://Tilesets/conteudo_chests/Bau_Armas/sword-rpg-icons-pixel-art/PNG/Transperent/Icon15.png" id="2_mbnar"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stfen"]
+atlas = ExtResource("2_mbnar")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f16n4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_stfen")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="EspadaIniciante" type="Node2D" unique_id=5968108]
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1467176703]
+sprite_frames = SubResource("SpriteFrames_f16n4")

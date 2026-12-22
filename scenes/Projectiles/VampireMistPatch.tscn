@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+
+[sub_resource type="Gradient" id="Gradient_mancha"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mancha"]
+gradient = SubResource("Gradient_mancha")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Curve" id="Curve_cresce"]
+_data = [Vector2(0, 0.7), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_dissipa"]
+offsets = PackedFloat32Array(0, 0.15, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="VampireMistPatch" type="Node2D"]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Nuvem" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 14
+texture = SubResource("GradientTexture2D_mancha")
+lifetime = 0.8
+one_shot = true
+explosiveness = 0.8
+emission_shape = 3
+emission_rect_extents = Vector2(12, 10)
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, -6)
+initial_velocity_min = 2.0
+initial_velocity_max = 8.0
+damping_min = 2.0
+damping_max = 6.0
+scale_amount_min = 0.7
+scale_amount_max = 1.0
+scale_amount_curve = SubResource("Curve_cresce")
+color = Color(0, 0.75686276, 0.34117648, 0.6)
+color_ramp = SubResource("Gradient_dissipa")

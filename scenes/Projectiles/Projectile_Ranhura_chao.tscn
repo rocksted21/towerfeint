@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://bwsivisnkq1o1"]
+
+[ext_resource type="TileSet" uid="uid://cymkpf361gyhx" path="res://tilesets/Crpita.tres" id="1_5yra0"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=457184920]
+
+[node name="Core" type="CPUParticles2D" parent="." unique_id=470791724]
+visible = false
+amount = 6
+lifetime = 0.16
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 16.0
+scale_amount_min = 6.0
+scale_amount_max = 9.0
+color = Color(1, 0.95, 0.75, 1)
+
+[node name="Trail" type="CPUParticles2D" parent="." unique_id=715620825]
+visible = false
+amount = 10
+lifetime = 0.28
+direction = Vector2(-1, 0)
+spread = 20.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 40.0
+initial_velocity_max = 76.0
+scale_amount_min = 2.0
+scale_amount_max = 4.8
+color = Color(0.85, 0.72, 0.45, 0.8)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1961993455]
+
+[node name="Ranhuras" type="TileMapLayer" parent="." unique_id=884990614]
+z_index = -1
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 3, 0, 18, 0, 4, 0, 0, 0)
+tile_set = ExtResource("1_5yra0")
+
+[node name="Ranhuras2" type="TileMapLayer" parent="." unique_id=869913147]
+z_index = -1
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 255, 255, 3, 0, 12, 0, 2, 0, 0, 0)
+tile_set = ExtResource("1_5yra0")
+
+[node name="Ranhuras3" type="TileMapLayer" parent="." unique_id=1649430908]
+z_index = -1
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 0, 0, 3, 0, 14, 0, 2, 0, 0, 0)
+tile_set = ExtResource("1_5yra0")
+
+[node name="Ranhuras4" type="TileMapLayer" parent="." unique_id=1574654139]
+z_index = -1
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 3, 0, 20, 0, 4, 0, 0, 0)
+tile_set = ExtResource("1_5yra0")
+
+[node name="Ranhuras5" type="TileMapLayer" parent="." unique_id=582668878]
+z_index = -1
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 3, 0, 20, 0, 4, 0, 0, 0, 254, 255, 255, 255, 3, 0, 22, 0, 4, 0, 0, 0, 1, 0, 255, 255, 3, 0, 22, 0, 4, 0, 0, 0, 1, 0, 0, 0, 3, 0, 20, 0, 4, 0, 0, 0, 0, 0, 1, 0, 3, 0, 17, 0, 2, 0, 0, 0)
+tile_set = ExtResource("1_5yra0")
+
+[node name="Ranhuras6" type="TileMapLayer" parent="." unique_id=2065771416]
+z_index = -1
+position = Vector2(0, -1)
+tile_set = ExtResource("1_5yra0")

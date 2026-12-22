@@ -1,0 +1,23 @@
+# Elipse de alcance do Olho do Beholder (infernal_tower.gd), aposentada em
+# 2026-08-30 pela padronização de alcance (todo arquétipo virou quadrado de
+# grids medido do footprint, ver TowerSystem._tower_range_rect).
+# Original de 2026-08-29:
+
+## O alcance do Olho deixou de ser um circulo e virou uma ELIPSE: continua
+## enxergando fundo pra cima/pra baixo (o raio vertical e o alcance cheio do
+## arquetipo) mas perde 2 celulas de cada lado no eixo da marcha.
+const VAMPIRE_BEHOLDER_LATERAL_SHRINK_CELLS := 2.0
+
+## Os dois raios da elipse acima, em pixels. Piso de meia celula pra ela nunca
+## ficar com alcance lateral zero (ou negativo) se um dia o alcance base do
+## arquetipo "especial" encolher.
+func _beholder_range_radii(range_limit: float) -> Vector2:
+	var lateral := maxf(range_limit - VAMPIRE_BEHOLDER_LATERAL_SHRINK_CELLS * float(game.CELL), float(game.CELL) * 0.5)
+	return Vector2(lateral, range_limit)
+
+## O ponto esta dentro da elipse de alcance do Olho? Normaliza cada eixo pelo
+## proprio raio e testa o circulo unitario.
+func _beholder_in_range(origin: Vector2, point: Vector2, range_limit: float) -> bool:
+	var radii := _beholder_range_radii(range_limit)
+	var offset := point - origin
+	return Vector2(offset.x / radii.x, offset.y / radii.y).length_squared() <= 1.0

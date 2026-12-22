@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dvq57m3oomffl"]
+
+[ext_resource type="Script" uid="uid://dye0105ukr7um" path="res://scenes/Tropas/Ghost/ground_bite_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://45tku8d1rcfk" path="res://FX/kenney_particle_pack/scratch_01.png" id="2_scratch"]
+
+[sub_resource type="Gradient" id="Gradient_bite"]
+colors = PackedColorArray(0.75, 0.95, 0.85, 0.95, 0.35, 0.55, 0.5, 0)
+
+[node name="GroundBiteEffect" type="Node2D" unique_id=1401337941]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Claws" type="CPUParticles2D" parent="." unique_id=665124447]
+z_index = 1
+emitting = false
+texture = ExtResource("2_scratch")
+lifetime = 0.32
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, -1)
+spread = 40.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 24.0
+initial_velocity_max = 46.0
+angular_velocity_min = -120.0
+angular_velocity_max = 120.0
+scale_amount_min = 0.035
+scale_amount_max = 0.06
+color = Color(0.75, 0.95, 0.85, 0.95)
+color_ramp = SubResource("Gradient_bite")

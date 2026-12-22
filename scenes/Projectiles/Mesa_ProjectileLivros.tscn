@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dcgia2sj78qau"]
+
+[ext_resource type="TileSet" uid="uid://dan5vkgws6i3v" path="res://mage_tower.tres" id="1_7c0j5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q4nm1"]
+
+[node name="ProjectileArcoLongo" type="Node2D" unique_id=268501296]
+
+[node name="Pentagrama" type="TileMapLayer" parent="." unique_id=354571256]
+tile_map_data = PackedByteArray(0, 0, 252, 255, 0, 0, 0, 0, 12, 0, 7, 0, 0, 0)
+tile_set = ExtResource("1_7c0j5")
+
+[node name="Mesa" type="TileMapLayer" parent="." unique_id=288958296]
+tile_map_data = PackedByteArray(0, 0, 252, 255, 0, 0, 0, 0, 3, 0, 6, 0, 0, 16)
+tile_set = ExtResource("1_7c0j5")
+
+[node name="Tiro_Livro" type="Area2D" parent="." unique_id=63927366]
+position = Vector2(-62, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro_Livro" unique_id=78811041]
+shape = SubResource("CircleShape2D_q4nm1")

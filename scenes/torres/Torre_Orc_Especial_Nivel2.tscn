@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://sbap5fm6plpm"]
+
+[ext_resource type="Texture2D" uid="uid://dho4xgfclh0nx" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel2/tile_001.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bxf73wl2cfuge" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel2/tile_002.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://crguyvdyujy5" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel2/tile_004.png" id="4"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="Curve2D" id="Curve2D_wja58"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 14, -66, 159, 0, -12, -4, 9, -66, 205, 10, -6, -9, 0, -88, 220, 9, 0, 3, -10, -120, 220, -4, 13, 0, 0, -112, 189)
+}
+point_count = 5
+
+[sub_resource type="Curve2D" id="Curve2D_depvd"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 14, -158, 159, 0, -12, 4, 9, -158, 205, -10, -6, 9, 0, -136, 220, -9, 0, -3, -10, -104, 220, 4, 13, 0, 0, -112, 189)
+}
+point_count = 5
+
+[node name="Nivel2" type="Node2D" unique_id=672684595]
+
+[node name="obj_atras" type="Node2D" parent="." unique_id=682711963]
+position = Vector2(0, -4)
+
+[node name="t1" type="Sprite2D" parent="obj_atras" unique_id=2141479311]
+position = Vector2(8, -24)
+texture = ExtResource("1")
+centered = false
+
+[node name="obj_atras2" type="Node2D" parent="." unique_id=1242596345]
+position = Vector2(0, -4)
+
+[node name="t2" type="Sprite2D" parent="obj_atras2" unique_id=1032377721]
+visible = false
+position = Vector2(-56, -56)
+texture = ExtResource("2")
+centered = false
+
+[node name="Nivel3" type="Node2D" parent="." unique_id=677687640]
+position = Vector2(-32, -36)
+
+[node name="t4" type="Sprite2D" parent="Nivel3" unique_id=1295324095]
+position = Vector2(0, -24)
+texture = ExtResource("4")
+centered = false
+
+[node name="trilha_cave_direita" type="Path2D" parent="." unique_id=433794456]
+position = Vector2(112, -189)
+curve = SubResource("Curve2D_wja58")
+
+[node name="trilha_cave_esquerda" type="Path2D" parent="." unique_id=349784116]
+position = Vector2(112, -189)
+curve = SubResource("Curve2D_depvd")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=656781653]
+z_index = 100
+z_as_relative = false
+position = Vector2(0, 8)
+script = ExtResource("bar_guide")
+bar_offset_delta = Vector2(0, 8)

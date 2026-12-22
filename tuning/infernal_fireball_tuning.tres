@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="InfernalFireballTuning" format=3]
+
+[ext_resource type="Script" path="res://scenes/Projectiles/infernal_fireball_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+travel_time = 0.2
+scale_by_level = PackedFloat32Array(0.45, 0.55, 0.65)

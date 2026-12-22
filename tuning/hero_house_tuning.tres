@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroHouseTuning" format=3 uid="uid://bayueojpugrso"]
+
+[ext_resource type="Script" uid="uid://dbnynhcarqy2i" path="res://scripts/heroes/base/hero_house_tuning.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dineeweqh0663" path="res://ui/casas/casa_orc.png" id="2_orc"]
+[ext_resource type="Texture2D" uid="uid://ciabmw11tfh3" path="res://ui/casas/casa_vampire.png" id="3_vampire"]
+[ext_resource type="Texture2D" uid="uid://7oledcnbwnkr" path="res://ui/casas/casa_infernal.png" id="4_infernal"]
+[ext_resource type="Texture2D" uid="uid://dixqffmg7t1kr" path="res://ui/casas/casa_slime.png" id="5_slime"]
+[ext_resource type="Texture2D" uid="uid://bxjs5r8inbhkp" path="res://ui/casas/casa_religiosos.png" id="6_religiosos"]
+
+[resource]
+script = ExtResource("1_script")
+art = {
+"infernal": [ExtResource("4_infernal")],
+"orc": [ExtResource("2_orc")],
+"religiosos": [ExtResource("6_religiosos")],
+"slime": [ExtResource("5_slime")],
+"vampire": [ExtResource("3_vampire")]
+}
+stage_scale = Vector3(0.85, 0.93, 1)
+offset_red = Vector2(-16, 16)
+art_scale = 0.95

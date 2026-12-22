@@ -1,0 +1,16 @@
+[gd_resource type="TileSet" format=3 uid="uid://cqhquclg5es64"]
+
+[ext_resource type="Texture2D" uid="uid://bkcvd6aoyrxel" path="res://tilesets/Craftrpix Arvores/Trees_texture_shadows_dark_source.png" id="1_vd331"]
+[ext_resource type="Texture2D" uid="uid://1yrfcov4dqsu" path="res://tilesets/Craftrpix Arvores/Trees_source.png" id="2_nuwtm"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kf2dw"]
+texture = ExtResource("1_vd331")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qo4mw"]
+texture = ExtResource("2_nuwtm")
+30:0/size_in_atlas = Vector2i(4, 5)
+30:0/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_kf2dw")
+sources/1 = SubResource("TileSetAtlasSource_qo4mw")

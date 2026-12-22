@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://b2uq5aicojmyj"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cbjj7aywe5xhk" path="res://tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel1/v3_idle.png" id="2_idle"]
+[ext_resource type="Texture2D" uid="uid://c227n4sdx86rg" path="res://tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel1/v3_attack.png" id="3_atk"]
+[ext_resource type="PackedScene" uid="uid://0kpafnanyqyw" path="res://scenes/Projectiles/Projectile_BestaPesada.tscn" id="3_itf2e"]
+[ext_resource type="PackedScene" uid="uid://bgemu1kjnsp6v" path="res://scenes/Projectiles/WeaponBuffEffect1.tscn" id="3_se2m2"]
+[ext_resource type="PackedScene" uid="uid://d4hgyrg3j7elo" path="res://scenes/Projectiles/WeaponBuffEffect2.tscn" id="4_itf2e"]
+[ext_resource type="PackedScene" uid="uid://doysy0x2gg6y1" path="res://scenes/Projectiles/WeaponBuffEffect3.tscn" id="7_wbe3"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("3_atk")
+region = Rect2(0, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("3_atk")
+region = Rect2(36, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("3_atk")
+region = Rect2(72, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("3_atk")
+region = Rect2(108, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("3_atk")
+region = Rect2(144, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("3_atk")
+region = Rect2(180, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("3_atk")
+region = Rect2(216, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("3_atk")
+region = Rect2(252, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("3_atk")
+region = Rect2(288, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_0"]
+atlas = ExtResource("2_idle")
+region = Rect2(0, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_1"]
+atlas = ExtResource("2_idle")
+region = Rect2(36, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_2"]
+atlas = ExtResource("2_idle")
+region = Rect2(72, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_3"]
+atlas = ExtResource("2_idle")
+region = Rect2(108, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_4"]
+atlas = ExtResource("2_idle")
+region = Rect2(144, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_5"]
+atlas = ExtResource("2_idle")
+region = Rect2(180, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_6"]
+atlas = ExtResource("2_idle")
+region = Rect2(216, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_7"]
+atlas = ExtResource("2_idle")
+region = Rect2(252, 0, 36, 38)
+
+[sub_resource type="AtlasTexture" id="AT_default_8"]
+atlas = ExtResource("2_idle")
+region = Rect2(288, 0, 36, 38)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_default_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="TorreOrcMeleeEspecial" type="Node2D" unique_id=2037242221]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "OrcMeleeEspecial"
+level_1_projectile_scene = ExtResource("3_se2m2")
+level_2_projectile_scene = ExtResource("4_itf2e")
+level_3_projectile_scene = ExtResource("7_wbe3")
+level_3_projectile_scene_2 = ExtResource("3_itf2e")
+support_projectile_scene = ExtResource("3_itf2e")
+
+[node name="torre1" type="Node2D" parent="." unique_id=120800294]
+position = Vector2(0, 16)
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=1101406582]
+
+[node name="Sombra" type="Sprite2D" parent="torre1/Nivel1" unique_id=957806248]
+position = Vector2(0, -18)
+scale = Vector2(0.971, 0.971)
+texture = ExtResource("shadow_tex")
+
+[node name="Orc" type="AnimatedSprite2D" parent="torre1/Nivel1" unique_id=683258349]
+position = Vector2(0, -35)
+sprite_frames = SubResource("SF")
+autoplay = "default"
+
+[node name="Arma" parent="torre1/Nivel1" unique_id=1490629763 instance=ExtResource("3_se2m2")]
+position = Vector2(12, -38)
+rotation = -1.5707964
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=770228902]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

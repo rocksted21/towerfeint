@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bbocx3vyfa8bv"]
+
+[ext_resource type="TileSet" uid="uid://b4pdxxupuylyg" path="res://tilesets/DG_Objetos.tres" id="1_i2dpr"]
+
+[node name="vela_undead" type="Node2D" unique_id=1424440633]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=12443959]
+position = Vector2(0, -6)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_i2dpr")

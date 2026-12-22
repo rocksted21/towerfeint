@@ -1,0 +1,166 @@
+GIMP Palette
+Name: ordem
+Columns: 0
+#
+# familia 1
+ 17  11   0	familia1
+ 45  24   9	familia1
+ 60  36  32	familia1
+ 62  35  33	familia1
+ 65  34  33	familia1
+ 72  36  32	familia1
+ 79  39  31	familia1
+ 86  35  25	familia1
+ 92  31  18	familia1
+ 85  35  28	familia1
+ 78  42  39	familia1
+ 78  46  40	familia1
+ 78  49  41	familia1
+ 81  47  39	familia1
+ 85  45  36	familia1
+ 90  44  35	familia1
+ 96  43  34	familia1
+ 93  46  38	familia1
+ 90  49  43	familia1
+ 92  50  42	familia1
+ 95  51  40	familia1
+ 95  53  45	familia1
+ 94  56  51	familia1
+103  59  51	familia1
+112  63  50	familia1
+110  64  54	familia1
+108  65  59	familia1
+110  68  61	familia1
+112  72  64	familia1
+120  72  59	familia1
+129  74  54	familia1
+137  73  50	familia1
+146  72  45	familia1
+134  75  58	familia1
+121  80  72	familia1
+123  81  72	familia1
+126  82  71	familia1
+135  82  64	familia1
+145  84  56	familia1
+157  90  53	familia1
+170  98  49	familia1
+166  97  56	familia1
+161  96  64	familia1
+166  81  61	familia1
+171  64  58	familia1
+164  83  68	familia1
+156  99  79	familia1
+172  89  70	familia1
+189  76  60	familia1
+188  97  63	familia1
+187 117  66	familia1
+188 117  65	familia1
+189 118  64	familia1
+195 105  61	familia1
+199  91  59	familia1
+209 119  55	familia1
+218 152  51	familia1
+216 152  53	familia1
+213 151  56	familia1
+198 134  72	familia1
+184 124  88	familia1
+204 131  72	familia1
+224 144  57	familia1
+207 137  76	familia1
+190 134  95	familia1
+223 148  66	familia1
+255 175  38	familia1
+246 189  47	familia1
+238 201  56	familia1
+216 155  79	familia1
+194 130 101	familia1
+205 137  90	familia1
+216 149  79	familia1
+217 151  96	familia1
+219 155 112	familia1
+237 186  97	familia1
+255 231  83	familia1
+247 203 105	familia1
+240 185 126	familia1
+246 200 135	familia1
+251 215 146	familia1
+# familia 2
+ 40  70  35	familia2
+ 49  84  44	familia2
+ 58  97  53	familia2
+ 62 100  52	familia2
+ 66 103  50	familia2
+ 72 111  54	familia2
+ 78 119  59	familia2
+# familia 3
+ 40  71  74	familia3
+ 45  85  83	familia3
+ 49  97  87	familia3
+ 53 126 144	familia3
+ 51 108 198	familia3
+ 49 119 206	familia3
+ 51 132 210	familia3
+ 53 147 221	familia3
+ 56 163 231	familia3
+ 53 181 244	familia3
+ 52 201 255	familia3
+115 199 254	familia3
+177 213 254	familia3
+194 217 242	familia3
+210 221 232	familia3
+204 231 245	familia3
+201 246 255	familia3
+212 251 255	familia3
+224 255 255	familia3
+# familia 4
+ 31  39  97	familia4
+ 42  47  93	familia4
+ 54  57  88	familia4
+ 64  68  88	familia4
+ 75  78  88	familia4
+ 59  73 113	familia4
+ 41  68 140	familia4
+ 44  78 154	familia4
+ 46  88 169	familia4
+ 70  94 147	familia4
+ 94 103 125	familia4
+ 96 109 145	familia4
+ 98 114 165	familia4
+120 142 200	familia4
+150 175 227	familia4
+# familia 5
+ 51  47  57	familia5
+# familia 6
+ 47  25  26	familia6
+ 48  26  27	familia6
+ 49  26  27	familia6
+ 55  26  32	familia6
+ 62  26  38	familia6
+ 69  29  41	familia6
+ 77  32  44	familia6
+ 82  34  46	familia6
+ 88  35  47	familia6
+ 89  35  49	familia6
+ 89  36  51	familia6
+ 88  37  54	familia6
+ 87  39  56	familia6
+ 94  40  55	familia6
+101  41  54	familia6
+101  41  53	familia6
+102  41  51	familia6
+102  42  56	familia6
+101  44  61	familia6
+106  44  58	familia6
+111  43  54	familia6
+113  44  55	familia6
+115  45  55	familia6
+122  47  56	familia6
+130  49  56	familia6
+139  54  68	familia6
+148  60  80	familia6
+151  58  69	familia6
+154  56  57	familia6
+161  62  69	familia6
+168  69  82	familia6
+181  70  80	familia6
+190  75  81	familia6

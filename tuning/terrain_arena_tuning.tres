@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TerrainArenaTuning" format=3 uid="uid://dyibw6q66m0k0"]
+
+[ext_resource type="Script" uid="uid://c4iled2p20r6m" path="res://scripts/rendering/terrain_arena_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+modo = 3
+nos_prop_do_heroi = PackedStringArray("Velas", "vela_")
+adornos_por_heroi = false
+adorno_sair_saturacao = 0.8
+adorno_fixo_saturacao = 0.8

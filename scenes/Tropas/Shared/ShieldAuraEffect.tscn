@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://cyryljt1du6eg"]
+
+[ext_resource type="Script" uid="uid://ctlgb3wfwnfl1" path="res://scenes/Tropas/Shared/shield_aura_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bqbiusptrshwa" path="res://FX/shield4/00.png" id="2_kdno0"]
+[ext_resource type="Texture2D" uid="uid://b2ca8ryboghg1" path="res://FX/shield4/01.png" id="3_8ishp"]
+[ext_resource type="Texture2D" uid="uid://c2dr2gq58bwpi" path="res://FX/shield4/02.png" id="4_rvkqw"]
+[ext_resource type="Texture2D" uid="uid://wao0sbfry4x3" path="res://FX/shield4/03.png" id="5_ns1pa"]
+[ext_resource type="Texture2D" uid="uid://dcumt5n351soe" path="res://FX/shield4/04.png" id="6_7v4e2"]
+[ext_resource type="Texture2D" uid="uid://dw3huvnwq6k7i" path="res://FX/shield4/05.png" id="7_1w160"]
+[ext_resource type="Texture2D" uid="uid://nneg5wd3qssw" path="res://FX/shield4/06.png" id="8_16k5n"]
+[ext_resource type="Texture2D" uid="uid://ce1nkdmeay63f" path="res://FX/shield4/07.png" id="9_xh42v"]
+[ext_resource type="Texture2D" uid="uid://csymxyadubt7s" path="res://FX/shield4/08.png" id="10_6ota0"]
+[ext_resource type="Texture2D" uid="uid://cv0oa3rg3kqt0" path="res://FX/shield4/09.png" id="11_fdrwv"]
+[ext_resource type="Texture2D" uid="uid://b0mxyeg1fdgyn" path="res://FX/shield4/10.png" id="12_s48cv"]
+[ext_resource type="Texture2D" uid="uid://bnswva6gdjtp6" path="res://FX/shield4/11.png" id="13_umm0r"]
+[ext_resource type="Texture2D" uid="uid://dippupih148pt" path="res://FX/shield4/12.png" id="14_3h1hh"]
+[ext_resource type="Texture2D" uid="uid://6a7k16hheb52" path="res://FX/shield4/13.png" id="15_eftdc"]
+[ext_resource type="Texture2D" uid="uid://dkld70wirnt8q" path="res://FX/shield4/14.png" id="16_2u4wa"]
+[ext_resource type="Texture2D" uid="uid://b5wjsxhmc1gqh" path="res://FX/shield4/15.png" id="17_h2cag"]
+[ext_resource type="Texture2D" uid="uid://bfyx5kf1jkcw7" path="res://FX/shield4/16.png" id="18_wkck7"]
+[ext_resource type="Texture2D" uid="uid://dewlkajm0o7ri" path="res://FX/shield4/17.png" id="19_c3nug"]
+[ext_resource type="Texture2D" uid="uid://6or7hwnhmksa" path="res://FX/shield4/18.png" id="20_wqkpt"]
+[ext_resource type="Texture2D" uid="uid://c3o5efs4cg4lb" path="res://FX/shield4/19.png" id="21_2kbeo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1ivv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_kdno0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8ishp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rvkqw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ns1pa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7v4e2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1w160")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_16k5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xh42v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6ota0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_fdrwv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_s48cv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_umm0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3h1hh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_eftdc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2u4wa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_h2cag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_wkck7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_c3nug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_wqkpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_2kbeo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="ShieldAuraEffect" type="Node2D" unique_id=2101189281]
+script = ExtResource("1_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1095132466]
+position = Vector2(0, -8)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+autoplay = "default"
+frame_progress = 0.672201

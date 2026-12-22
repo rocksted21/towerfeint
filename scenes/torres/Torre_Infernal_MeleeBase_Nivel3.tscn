@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://d13fiwmn4kdtb"]
+
+[ext_resource type="SpriteFrames" path="res://tilesets/torres_recorte/Torre_Infernal_MeleeBase_Nivel3_PixelLab/south_animations.tres" id="1_sprite_frames"]
+[ext_resource type="Script" uid="uid://ds65xq2scdka4" path="res://scripts/effects/demon_tail_leash.gd" id="2_chicote"]
+[ext_resource type="Resource" uid="uid://detbbi0q2a1a5" path="res://tuning/demon_tail_leash.tres" id="3_chicote_tuning"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tiro"]
+
+[node name="Nivel3" type="Node2D" unique_id=890703538]
+position = Vector2(0, -24)
+
+[node name="torre" type="Node2D" parent="." unique_id=446604333]
+position = Vector2(0, -4)
+scale = Vector2(0.75, 0.75)
+
+[node name="Sombra" type="Sprite2D" parent="torre" unique_id=1226325634]
+position = Vector2(-1, 37)
+scale = Vector2(1.543, 1.543)
+texture = ExtResource("shadow_tex")
+
+[node name="SinoSprite" type="AnimatedSprite2D" parent="torre" unique_id=487685342]
+sprite_frames = ExtResource("1_sprite_frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro1" type="Area2D" parent="." unique_id=111479001]
+position = Vector2(1, -26)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1" unique_id=121381410]
+shape = SubResource("CircleShape2D_tiro")
+
+[node name="AtaqueProprio" type="Node2D" parent="Tiro1" unique_id=377045553]
+script = ExtResource("2_chicote")
+tuning = ExtResource("3_chicote_tuning")
+visual_sprite_path = NodePath("../../torre/SinoSprite")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=710763265]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")
+torre1_offset = Vector2(8, 0)

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c0hitvmp1base"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://7c5rfftm7tea" path="res://FX/kenney_particle_pack/PNG (Transparent)/star_07.png" id="2_5o2t5"]
+
+[sub_resource type="Gradient" id="Gradient_vampbase"]
+colors = PackedColorArray(0.35, 0.03, 0.05, 1, 0.5, 0.06, 0.08, 0)
+
+[node name="Hit" type="Node2D" unique_id=639723336]
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Drip" type="CPUParticles2D" parent="." unique_id=1077776065]
+z_index = 1
+emitting = false
+amount = 4
+texture = ExtResource("2_5o2t5")
+lifetime = 0.35
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, -1)
+spread = 30.0
+gravity = Vector2(0, -40)
+initial_velocity_min = 10.0
+initial_velocity_max = 22.0
+scale_amount_min = 0.08
+scale_amount_max = 0.12
+color = Color(0.35, 0.03, 0.05, 1)
+color_ramp = SubResource("Gradient_vampbase")

@@ -1,0 +1,69 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/Tropas/Demon/demon_fire_effect.gd" id="1_script"]
+
+[sub_resource type="Gradient" id="Gradient_nv1"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.9, 0.5, 1, 1, 0.55, 0.12, 0.9, 0.7, 0.15, 0.05, 0)
+
+[sub_resource type="Gradient" id="Gradient_nv2"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(1, 0.97, 0.7, 1, 1, 0.6, 0.15, 1, 0.8, 0.15, 0.04, 0)
+
+[sub_resource type="Gradient" id="Gradient_nv3"]
+offsets = PackedFloat32Array(0, 0.3, 0.7, 1)
+colors = PackedColorArray(1, 1, 0.9, 1, 1, 0.75, 0.25, 1, 0.95, 0.25, 0.06, 0.9, 0.6, 0.08, 0.3, 0)
+
+[node name="DemonFireEffect" type="Node2D"]
+script = ExtResource("1_script")
+
+; Nível 1 — foguinho fraco: um sopro curto, quase só a ponta acendendo.
+[node name="Nivel1" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 5
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.9
+randomness = 0.5
+direction = Vector2(1, -0.15)
+spread = 20.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 26.0
+initial_velocity_max = 55.0
+scale_amount_min = 1.0
+scale_amount_max = 1.5
+color_ramp = SubResource("Gradient_nv1")
+
+; Nível 2 — médio: jato com o dobro de fogo e mais alcance.
+[node name="Nivel2" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 10
+lifetime = 0.42
+one_shot = true
+explosiveness = 0.9
+randomness = 0.5
+direction = Vector2(1, -0.15)
+spread = 26.0
+gravity = Vector2(0, -40)
+initial_velocity_min = 42.0
+initial_velocity_max = 90.0
+scale_amount_min = 1.0
+scale_amount_max = 2.0
+color_ramp = SubResource("Gradient_nv2")
+
+; Nível 3 — forte: labareda larga, quente (quase branca no miolo) e longa.
+[node name="Nivel3" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 17
+lifetime = 0.55
+one_shot = true
+explosiveness = 0.85
+randomness = 0.55
+direction = Vector2(1, -0.15)
+spread = 34.0
+gravity = Vector2(0, -50)
+initial_velocity_min = 60.0
+initial_velocity_max = 135.0
+scale_amount_min = 1.5
+scale_amount_max = 2.0
+color_ramp = SubResource("Gradient_nv3")

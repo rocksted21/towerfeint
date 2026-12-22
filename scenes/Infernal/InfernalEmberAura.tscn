@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cn24v2b2o8qki"]
+
+[sub_resource type="Gradient" id="Gradient_brasa_infernal"]
+offsets = PackedFloat32Array(0, 0.9527027)
+colors = PackedColorArray(1, 0.6, 0.2, 0.8, 0.8, 0.3, 0.08, 0.5)
+
+[node name="InfernalEmberAura" type="CPUParticles2D" unique_id=1274091902]
+position = Vector2(0, 5)
+amount = 2
+lifetime = 1.6
+randomness = 0.75
+emission_shape = 3
+emission_rect_extents = Vector2(6, 2)
+direction = Vector2(0, -1)
+spread = 22.0
+gravity = Vector2(0, -10)
+initial_velocity_min = 3.0
+initial_velocity_max = 8.0
+scale_amount_min = 1.5
+scale_amount_max = 3.0
+color_ramp = SubResource("Gradient_brasa_infernal")

@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://cc6odwpkdk2fo"]
+
+[ext_resource type="Texture2D" uid="uid://dgs76slx2mh1t" path="res://tilesets/torres_recorte/Torre_Religiosos_MeleeEspecial_Nivel3/v3_idle.png" id="tex_idle"]
+[ext_resource type="Texture2D" uid="uid://dvjppn53xdvdk" path="res://tilesets/torres_recorte/Torre_Religiosos_MeleeEspecial_Nivel3/v3_attack.png" id="tex_attack"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("tex_attack")
+region = Rect2(0, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("tex_attack")
+region = Rect2(52, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("tex_attack")
+region = Rect2(104, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("tex_attack")
+region = Rect2(156, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("tex_attack")
+region = Rect2(208, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("tex_attack")
+region = Rect2(260, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("tex_attack")
+region = Rect2(312, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("tex_attack")
+region = Rect2(364, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("tex_attack")
+region = Rect2(416, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_idle_0"]
+atlas = ExtResource("tex_idle")
+region = Rect2(0, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_idle_1"]
+atlas = ExtResource("tex_idle")
+region = Rect2(52, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_idle_2"]
+atlas = ExtResource("tex_idle")
+region = Rect2(104, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_idle_3"]
+atlas = ExtResource("tex_idle")
+region = Rect2(156, 0, 52, 68)
+
+[sub_resource type="AtlasTexture" id="AT_idle_4"]
+atlas = ExtResource("tex_idle")
+region = Rect2(208, 0, 52, 68)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_8")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_idle_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_idle_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_idle_4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="Nivel3" type="Node2D" unique_id=1485016798]
+
+[node name="Torre" type="AnimatedSprite2D" parent="." unique_id=205721627]
+texture_filter = 1
+position = Vector2(0, -32)
+scale = Vector2(1, 1)
+sprite_frames = SubResource("SF")
+autoplay = "default"
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=1823034311]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

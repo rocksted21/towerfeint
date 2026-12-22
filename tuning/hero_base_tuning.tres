@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="HeroBaseTuning" format=3 uid="uid://celo8crldln5h"]
+
+[ext_resource type="Script" uid="uid://coa53ujnp0r6g" path="res://scripts/heroes/base/hero_base_tuning.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dycku7wyitw5f" path="res://tilesets/torres_recorte/Torre_Infernal_MeleeEspecial_Nivel2/tile_002.png" id="2_caldeirao"]
+
+[resource]
+script = ExtResource("1_script")
+split_draw_offset = Vector2(-18, 14)
+split_draw_offset_red = Vector2(18, 36)
+cauldron_texture = ExtResource("2_caldeirao")
+cauldron_offset = Vector2(8, -4)

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TowerDamageTuning" format=3 uid="uid://cqvbmd1sl6qm7"]
+
+[ext_resource type="Script" uid="uid://ltir181ucbto" path="res://scripts/towers/tower_damage_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+global_percent = 36.0
+orc_melee_especial_percent = 90.0
+vampire_melee_especial_percent = 90.0
+infernal_melee_especial_percent = 90.0
+slime_melee_especial_percent = 90.0

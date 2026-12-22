@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ddnrwf8eahdk1"]
+
+[ext_resource type="TileSet" uid="uid://cnhcih7c6ac" path="res://tilesets/Cursed.tres" id="3_ssxse"]
+[ext_resource type="Script" uid="uid://5o3omqo1jcsm" path="res://scenes/torres/beholder_orbit_level.gd" id="4_orbit"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uhgt0"]
+
+[node name="Nivel3" type="Node2D" unique_id=1601310647]
+script = ExtResource("4_orbit")
+eye_count = 3
+orbit_radius = 22.0
+dive_enabled = true
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=326443617]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")
+
+[node name="torre1" type="Node2D" parent="." unique_id=1039744786]
+position = Vector2(0, -8)
+
+[node name="Cursed" type="TileMapLayer" parent="torre1" unique_id=635277789]
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 0, 0, 27, 0, 0, 0, 0, 0, 254, 255, 1, 0, 18, 0, 0, 0, 0, 0, 252, 255, 254, 255, 1, 0, 16, 0, 1, 0, 0, 0, 4, 0, 254, 255, 1, 0, 24, 0, 1, 0, 0, 0)
+tile_set = ExtResource("3_ssxse")
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=439209040]
+script = ExtResource("4_orbit")
+
+[node name="Tiro1" type="Area2D" parent="torre1/Nivel1" unique_id=1904146326]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/Tiro1" unique_id=1807625375]
+position = Vector2(1, -24)
+shape = SubResource("CircleShape2D_uhgt0")

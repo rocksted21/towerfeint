@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bf1va46c1y75p"]
+
+[ext_resource type="TileSet" uid="uid://dan5vkgws6i3v" path="res://mage_tower.tres" id="1_347bb"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=1912076286]
+
+[node name="livros" type="TileMapLayer" parent="." unique_id=813304841]
+position = Vector2(-4, -4)
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 16, 0, 12, 0, 0, 0)
+tile_set = ExtResource("1_347bb")

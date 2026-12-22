@@ -1,0 +1,38 @@
+GIMP Palette
+Name: ordem_monge
+Columns: 0
+#
+# familia 1
+ 17  11   0	familia1
+ 37  16   8	familia1
+ 47  25  26	familia1
+ 48  26  27	familia1
+ 49  26  27	familia1
+ 57  30  30	familia1
+ 65  34  33	familia1
+ 71  38  36	familia1
+ 78  42  39	familia1
+ 84  45  41	familia1
+ 90  49  43	familia1
+ 92  52  47	familia1
+ 94  56  51	familia1
+103  59  51	familia1
+112  63  50	familia1
+110  64  54	familia1
+108  65  59	familia1
+118  69  57	familia1
+129  74  54	familia1
+170  98  69	familia1
+194 130 101	familia1
+207 142 106	familia1
+219 155 112	familia1
+230 170 118	familia1
+240 185 126	familia1
+246 200 135	familia1
+251 215 146	familia1
+# familia 2
+ 75  78  88	familia2
+ 85  90 106	familia2
+ 94 103 125	familia2
+144 161 186	familia2
+210 221 232	familia2

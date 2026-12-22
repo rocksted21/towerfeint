@@ -1,0 +1,207 @@
+# FAIXA DE BUFF/DEBUFF DE TROPA (removida 2026-09-08)
+#
+# Pedido do usuário: "nunca paro pra ver isso no meio do quebra-pau, eu vejo na
+# tela o que tá acontecendo". Fica só o buff PERMANENTE (célula de atributo,
+# HeroBuffRow — força/defesa/velocidade), que não sai daqui.
+#
+# Histórico: estes ícones já tinham migrado de cima das tropas pro rodapé do
+# dock em 2026-09-01. Este arquivo guarda a versão de rodapé inteira pra poder
+# voltar atrás.
+#
+# ============================================================================
+# COMO RECOLOCAR
+# ============================================================================
+# 1. scripts/ui/MatchUI.gd: na _update_ui, logo após `_update_hero_buff_row()`,
+#    voltar a linha:
+#        _update_troop_status_strip()
+#
+# 2. scripts/ui/MatchUI.gd: colar de volta o bloco GDSCRIPT abaixo (estava
+#    logo depois de _update_hero_buff_row()).
+#
+# 3. scenes/ui/MatchHUD.tscn: colar de volta o bloco de CENA abaixo (estava
+#    logo antes de [node name="CoreHitVignette" ...]). ExtResource("8_tropas")
+#    já existe na cena (usado pelo Marker); se algum dia sumir, é tropas.png.
+#
+# ============================================================================
+# BLOCO GDSCRIPT (MatchUI.gd)
+# ============================================================================
+
+## Ícones que representam um efeito RUIM na tropa — tudo que aparece em
+## troop.buffs e NÃO está neste set cai como BUFF (ver visual_theme.gd
+## BUFF_ICON_TEXTURES pro que cada chave significa/reaproveita).
+const TROOP_DEBUFF_ICONS := {
+	"debuff_armor": true, "debuff_dano": true, "debuff_vida": true,
+	"medo": true, "preso": true, "debuff_velocidade": true,
+	"amaldicoado": true, "queimando": true, "corroido": true, "enjoo": true,
+}
+
+## Faixa de status resumida por TIME, no rodapé ao lado de cada dock (ver
+## TroopStatusLeft/TroopStatusRight em MatchHUD.tscn) — substitui os ícones
+## de buff/debuff que ficavam flutuando em CIMA de cada tropa (removidos de
+## match_renderer._draw_troop, pedido do usuário 2026-09-01: "ícones de
+## buff/debuff tb poluindo"). Junta os buffs/debuffs de TODAS as tropas vivas do
+## time num set (só presença — sem número, sem stack, sem contar QUANTAS
+## tropas têm cada um): cada tipo aparece UMA vez, não importa se é 1 ou 20
+## tropas que têm.
+func _update_troop_status_strip() -> void:
+	for entry in [["blue", "TroopStatusLeft", false], ["red", "TroopStatusRight", true]]:
+		var team: String = entry[0]
+		var strip: Node = game.hud.get_node_or_null(String(entry[1]))
+		if strip == null:
+			continue
+		var marker_last: bool = entry[2]
+		var buff_icons := {}
+		var debuff_icons := {}
+		for troop in game.troops:
+			if str(troop.get("team", "")) != team:
+				continue
+			for buff in troop.get("buffs", []):
+				var icon_name := str(buff.get("icon", ""))
+				if icon_name == "" or icon_name == "tropas":
+					continue
+				# Mesma exceção que o antigo ícone-na-tropa já seguia (ver histórico
+				# de match_renderer._draw_troop_buff_icons): escudo, queimando,
+				# fúria e "grudado" já aparecem no CORPO da tropa (aura, chamas,
+				# lentidão de movimento) — repetir no resumo do time só duplicaria
+				# informação, e queimando/fúria em especial ficariam acesos o tempo
+				# todo numa briga grande.
+				if icon_name == "shield" or icon_name == "grudado" or icon_name == TroopCombat.BURN_STATUS or icon_name == TroopCombat.FURY_STATUS:
+					continue
+				if TROOP_DEBUFF_ICONS.has(icon_name):
+					debuff_icons[icon_name] = true
+				else:
+					buff_icons[icon_name] = true
+		_fill_troop_status_row(strip.get_node("BuffRow") as HBoxContainer, buff_icons, marker_last)
+		_fill_troop_status_row(strip.get_node("DebuffRow") as HBoxContainer, debuff_icons, marker_last)
+
+## Uma fileira (BuffRow ou DebuffRow): o Marker (tropas.png, já na cena) fica
+## colado na PONTA que encosta no dock — 1º filho do lado azul (o resto
+## cresce pra dentro do tabuleiro), ÚLTIMO filho do lado vermelho (o
+## alignment=2/END da fileira gruda o grupo inteiro na borda direita, junto
+## do dock). Sem entrada nenhuma a fileira inteira some; com pelo menos uma
+## o marcador liga, avisando "isto é status de tropa". Ícone que sumiu (
+## nenhuma tropa mais tem) tem o nó removido, não só escondido — a fileira
+## não pode crescer pra sempre.
+## Ícone (32×32, dobrado de 16 — pedido do usuário 2026-09-01: "esta mto
+## pequeno") pisca (alpha oscilando) enquanto está na fileira, pra chamar
+## atenção de relance sem precisar ler texto. Faixa 0.3..1.0 pra nunca sumir
+## de vez (senão vira "meu buff sumiu?" por um instante a cada ciclo).
+const STATUS_ICON_BLINK_SPEED := 5.0
+const STATUS_ICON_BLINK_MIN := 0.3
+
+func _fill_troop_status_row(row: HBoxContainer, icons: Dictionary, marker_last: bool) -> void:
+	if row == null:
+		return
+	var marker := row.get_node("Marker") as TextureRect
+	row.visible = not icons.is_empty()
+	for child in row.get_children():
+		if child == marker:
+			continue
+		var icon_name: String = str(child.name).trim_prefix("Icon_")
+		if not icons.has(icon_name):
+			child.queue_free()
+	var blink: float = lerpf(STATUS_ICON_BLINK_MIN, 1.0, (sin(float(game.animation_clock) * STATUS_ICON_BLINK_SPEED) + 1.0) / 2.0)
+	for icon_name in icons:
+		var node_name := "Icon_%s" % icon_name
+		var icon := row.get_node_or_null(node_name) as TextureRect
+		if icon == null:
+			icon = TextureRect.new()
+			icon.name = node_name
+			icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			icon.custom_minimum_size = Vector2(32, 32)
+			icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+			icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+			row.add_child(icon)
+		icon.texture = game.BUFF_ICON_TEXTURES.get(icon_name, game.BUFF_ICON_TEXTURES.armor)
+		# O ícone da TROPA (Marker) fica estático de propósito — pedido do
+		# usuário: só o status pisca, o marcador é só rótulo fixo ("isto é
+		# status de tropa"), piscar junto ia virar ruído dobrado.
+		icon.modulate.a = blink
+	row.move_child(marker, row.get_child_count() - 1 if marker_last else 0)
+
+# ============================================================================
+# BLOCO DE CENA (MatchHUD.tscn) — colar antes de [node name="CoreHitVignette"]
+# ============================================================================
+
+; Faixa de buff/debuff das TROPAS (2026-09-01, pedido do usuario: "icones de
+; buffs tb poluindo!! vamos remover esses icones de buffs" do tabuleiro).
+; Sai da tropa e vira um resumo por TIME aqui no rodape, colado do lado de
+; fora de cada dock (LeftDock termina em x=112, RightDock comeca em x=848).
+; Cada time tem 2 fileiras: BuffRow (em cima) e DebuffRow (embaixo) - o
+; icone "tropas.png" marca cada fileira que tiver pelo menos 1 entrada (fica
+; junto do rotulo de "isto e' status de tropa", sem numero/stack, so'
+; presenca - ver MatchUI._update_troop_status_strip). alignment=0 (BEGIN) do
+; lado azul deixa a fileira crescer PRA DENTRO do tabuleiro (longe do dock);
+; alignment=2 (END) do lado vermelho espelha isso, crescendo da direita pra
+; dentro. mouse_filter=2 (ignore) em tudo: e' so' leitura, nunca deveria
+; roubar clique do tabuleiro.
+[node name="TroopStatusLeft" type="VBoxContainer" parent="."]
+mouse_filter = 2
+offset_left = 116.0
+offset_top = 460.0
+offset_right = 400.0
+offset_bottom = 530.0
+theme_override_constants/separation = 4
+
+[node name="BuffRow" type="HBoxContainer" parent="TroopStatusLeft"]
+mouse_filter = 2
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Marker" type="TextureRect" parent="TroopStatusLeft/BuffRow"]
+mouse_filter = 2
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("8_tropas")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DebuffRow" type="HBoxContainer" parent="TroopStatusLeft"]
+mouse_filter = 2
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Marker" type="TextureRect" parent="TroopStatusLeft/DebuffRow"]
+mouse_filter = 2
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("8_tropas")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TroopStatusRight" type="VBoxContainer" parent="."]
+mouse_filter = 2
+offset_left = 560.0
+offset_top = 460.0
+offset_right = 844.0
+offset_bottom = 530.0
+theme_override_constants/separation = 4
+alignment = 2
+
+[node name="BuffRow" type="HBoxContainer" parent="TroopStatusRight"]
+mouse_filter = 2
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 4
+
+[node name="Marker" type="TextureRect" parent="TroopStatusRight/BuffRow"]
+mouse_filter = 2
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("8_tropas")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DebuffRow" type="HBoxContainer" parent="TroopStatusRight"]
+mouse_filter = 2
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 4
+
+[node name="Marker" type="TextureRect" parent="TroopStatusRight/DebuffRow"]
+mouse_filter = 2
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("8_tropas")
+expand_mode = 1
+stretch_mode = 5

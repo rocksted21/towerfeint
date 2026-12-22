@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b1ldaclytcyrr"]
+
+[ext_resource type="Script" uid="uid://c0prkiodp3t5c" path="res://scripts/towers/tower_level_fx.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cdxcpj0v4vb36" path="res://FX/kenney_particle_pack/spark_05.png" id="2_spark"]
+[ext_resource type="Texture2D" uid="uid://b8vco7wk6x3up" path="res://FX/kenney_particle_pack/star_01.png" id="3_star"]
+[ext_resource type="Texture2D" uid="uid://dthjjsa2jx3r3" path="res://FX/kenney_particle_pack/twirl_01.png" id="5_twirl"]
+
+[node name="TowerLevelFX" type="Node2D" unique_id=149309528]
+z_index = 2
+texture_filter = 1
+script = ExtResource("1_script")
+
+[node name="KenneyLevelThreeTwirl" type="Sprite2D" parent="." unique_id=1006154803]
+visible = false
+modulate = Color(1, 1, 1, 0.28)
+texture_filter = 1
+position = Vector2(0, -34)
+scale = Vector2(0.065, 0.065)
+texture = ExtResource("5_twirl")
+
+[node name="KenneyArcaneMotes" type="CPUParticles2D" parent="." unique_id=936644078]
+z_index = 1
+texture_filter = 1
+position = Vector2(0, -31)
+scale = Vector2(0.5, 1)
+emitting = false
+amount = 1
+texture = ExtResource("2_spark")
+emission_shape = 3
+emission_rect_extents = Vector2(23, 12)
+direction = Vector2(0, -1)
+spread = 24.0
+gravity = Vector2(0, -8)
+initial_velocity_min = 3.0
+initial_velocity_max = 9.0
+scale_amount_min = 0.022
+scale_amount_max = 0.038
+
+[node name="KenneyUpgradeBurst" type="CPUParticles2D" parent="." unique_id=703771415]
+z_index = 1
+texture_filter = 1
+position = Vector2(0, -31)
+emitting = false
+amount = 16
+texture = ExtResource("3_star")
+lifetime = 0.48
+one_shot = true
+explosiveness = 0.92
+emission_shape = 1
+emission_sphere_radius = 8.0
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, -6)
+initial_velocity_min = 18.0
+initial_velocity_max = 42.0
+scale_amount_min = 0.025
+scale_amount_max = 0.05

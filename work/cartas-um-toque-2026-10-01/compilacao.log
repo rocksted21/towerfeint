@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.steam.ed1daf0bf - https://godotengine.org
+
+WARNING: res://tuning/auction_payout_tuning.tres:3 - ext_resource, invalid UID: uid://dpvanrv42hjp5 - using text path instead: res://scripts/match/auction_payout_tuning.gd
+     at: load (scene/resources/resource_format_text.cpp:501)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tools/CompileCheck.gd:49)
+=== COMPILE CHECK: 0 arquivo(s) com erro de 8 ===

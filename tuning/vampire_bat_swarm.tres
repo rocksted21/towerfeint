@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="VampireBatSwarmTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/towers/vampire_bat_swarm_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+bats_by_level = PackedInt32Array(1, 2, 3)
+bat_stagger = 0.12
+split_damage_between_bats = true

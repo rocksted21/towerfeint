@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RankingTuning" format=3 uid="uid://bi5407wel43md"]
+
+[ext_resource type="Script" uid="uid://d0p7khomtmxaq" path="res://scripts/ranking/ranking_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+game_key = "dev_a33d344807714ece87da67b78d4d8035"
+google_web_client_id = "810882646748-el3foq8j3rvov63fth87mfc79906gs6n.apps.googleusercontent.com"
+white_label_domain_key = "hxe6a6oq"

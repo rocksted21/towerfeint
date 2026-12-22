@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="HeroNameplateTuning" format=3 uid="uid://dsf3une2g3e2l"]
+
+[ext_resource type="Script" uid="uid://cuwgkapqjwn52" path="res://scripts/heroes/hero_nameplate_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+flourish_enabled = false

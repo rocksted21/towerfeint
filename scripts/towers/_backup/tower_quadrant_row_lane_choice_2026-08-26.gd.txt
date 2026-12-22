@@ -1,0 +1,98 @@
+# BACKUP — não é um script ativo (extensão .gd.txt, o Godot ignora).
+#
+# Código removido de scripts/towers/tower_system.gd em 2026-08-26, a pedido
+# do usuário: no mapa clássico (cena1.tscn, wide_central_lane == false), o
+# jogador podia escolher em qual das DUAS linhas da zona de construção (a de
+# cima ou a de baixo do quadrante azul) plantar a torre — e essa escolha
+# decidia em qual lane central a tropa de reforço nascia (ver
+# ROW_CENTRAL_LANE em scripts/data/tower_scenes.gd). Mecanismo não usado mais
+# desde a virada pras lanes largas (cena2, 2026-08-26); guardado aqui caso
+# precise voltar no futuro.
+#
+# Pra restaurar: colar as duas funções de volta em tower_system.gd, no lugar
+# de _tower_reinforcement_lane_pool e _tower_anchor_row atuais, e reverter
+# _resolve_tower_anchor pra passar `cell.y` adiante em vez do valor fixo.
+
+## Quais lanes o reforço de uma torre pode usar, em ordem de preferência.
+##
+## Recebe a LINHA MIRADA (`feeder_row`, ver game.tower_feeder_row), não a
+## célula/âncora — de propósito. Pra uma torre de 1 célula (melee) a linha
+## mirada e a âncora são a mesma coisa; pra alcance/especial (2 células de
+## altura) a âncora SEMPRE cai na linha de baixo da zona
+## (_tower_anchor_row), então usar `cell.y` faria as duas linhas da zona de
+## baixo se comportarem igual — sem a distinção que dá escolha real de rota
+## (2026-08-24, pedido do usuário: "não consigo definir se elas nascem no
+## rodapé ou no meio caso eu mande criar no grid 5 ou 6"). Quem chama decide
+## qual linha é essa: torre já construída lê game.tower_feeder_row; o
+## indicador de posicionamento (ver
+## match_renderer._draw_tower_placement_lane_hint) usa a linha sob o mouse
+## direto, sem esperar a torre nascer.
+func _tower_reinforcement_lane_pool(feeder_row: int) -> Array[int]:
+	if game.footer_lane_active and feeder_row == game.FOOTER_FEEDER_ROW:
+		var footer_only: Array[int] = [int(game.FOOTER_LANE)]
+		return footer_only
+	if game.top_lane_active and feeder_row == game.TOP_FEEDER_ROW:
+		var top_only: Array[int] = [int(game.TOP_LANE)]
+		return top_only
+	# Lanes largas (cena2): a zona NORTE alimenta a lane de cima, a SUL a de
+	# baixo — a zona inteira aponta pra lane colada nela, sem linha preferida
+	# dentro da zona (as duas fileiras da zona valem igual).
+	# A OUTRA lane entra como segunda opção do pool, nunca como destino normal:
+	# só a torre especial olha além do primeiro item (ver o teto de 1 especial
+	# vivo por lane em _spawn_tower_reinforcements). É o que dá alcance nas duas
+	# rotas pra única especial que cabe na partida — nasce na lane dela e, com
+	# esse ainda vivo, o próximo vai pra lane de lá.
+	if game.wide_central_lane:
+		var north_base: int = int(game.tower_rows[0])
+		var north_first := _tower_zone_base_row(feeder_row) == north_base
+		var wide_pool: Array[int] = [
+			int(game.WIDE_CENTRAL_LANES[0] if north_first else game.WIDE_CENTRAL_LANES[1]),
+			int(game.WIDE_CENTRAL_LANES[1] if north_first else game.WIDE_CENTRAL_LANES[0]),
+		]
+		return wide_pool
+	# ESTE era o ramo do mapa clássico (cena1): a lane preferida dependia de
+	# QUAL LINHA da zona (cima/baixo) a torre mirou, via o dicionário
+	# ROW_CENTRAL_LANE (scripts/data/tower_scenes.gd) — {1:3, 2:3, 5:4, 6:3}.
+	var preferred: int = int(game.ROW_CENTRAL_LANE.get(feeder_row, game._nearest_lane(feeder_row)))
+	var pool: Array[int] = [preferred]
+	for lane in game.CENTRAL_LANES:
+		if int(lane) != preferred:
+			pool.append(int(lane))
+	return pool
+
+
+## Linha em que o pé da torre pode parar dentro da zona mirada. Uma torre que
+## já nasce com 2 células de altura (alcance/especial) só cabe pisando na
+## linha de BAIXO da zona, então a mira nela é grudada ali; uma melee, que
+## nasce com 1 célula, para exatamente na linha que o jogador apontou — ERA
+## AQUI que o jogador escolhia "de cima ou de baixo do quadrante" pra uma
+## torre melee, e essa escolha de linha alimentava feeder_row acima.
+func _tower_anchor_row(slot: String, y: int) -> int:
+	var base_row := _tower_zone_base_row(y)
+	if base_row < 0:
+		return y
+	if _tower_visual_height(slot, 1) >= 2:
+		return base_row + 1
+	return y
+
+# ---
+# Também removido: a tabela de dados usada pelo ramo clássico de
+# _tower_reinforcement_lane_pool acima. Vivia em scripts/data/tower_scenes.gd
+# (const ROW_CENTRAL_LANE) e era reexportada em scripts/arcane_feint_match.gd
+# como `const ROW_CENTRAL_LANE := TowerScenes.ROW_CENTRAL_LANE`.
+
+## Linha do tabuleiro clássico -> lane central que aquela linha alimenta
+## quando o flanco correspondente está desligado.
+## As duas zonas viraram SIMÉTRICAS em 2026-08-24 (antes só a de baixo tinha
+## flanco): em cada zona, a linha colada ao centro (2 em cima, 5 embaixo)
+## sempre alimenta a rota central mais próxima; a linha colada ao flanco (1
+## em cima, 6 embaixo) alimenta o flanco quando ele está ativo (ver
+## TOP_FEEDER_ROW/FOOTER_FEEDER_ROW) e cai no valor abaixo (rota superior,
+## pra manter o comportamento de sempre) quando o flanco daquele lado está
+## desligado.
+const ROW_CENTRAL_LANE := {
+	1: 3,
+	2: 3,
+	5: 4,
+	6: 3,
+}

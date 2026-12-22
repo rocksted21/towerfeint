@@ -1,0 +1,137 @@
+{
+	"layers": [
+		{
+			"cells": [],
+			"name": "Nivel1",
+			"path": "torre1/Nivel1",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 32,
+						"y": 0
+					},
+					"cell": {
+						"x": -2,
+						"y": -1
+					},
+					"local_pos": {
+						"x": -24.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_Especial_Nivel1/tile_001.png",
+					"region_size": {
+						"x": 32,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "obj_atras",
+			"path": "torre1/Nivel1/obj_atras",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 35,
+						"y": 15
+					},
+					"cell": {
+						"x": 1,
+						"y": -2
+					},
+					"local_pos": {
+						"x": 24.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_Especial_Nivel1/tile_002.png",
+					"region_size": {
+						"x": 48,
+						"y": 64
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "obj_atras2",
+			"path": "torre1/Nivel1/obj_atras2",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 34,
+						"y": 11
+					},
+					"cell": {
+						"x": 0,
+						"y": -1
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_Especial_Nivel1/tile_003.png",
+					"region_size": {
+						"x": 64,
+						"y": 64
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 8,
+						"y": 0
+					}
+				}
+			],
+			"name": "cave",
+			"path": "torre1/Nivel1/cave",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "torre1/Nivel1",
+	"scene": "res://scenes/torres/Torre_Orc_Especial.tscn"
+}

@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+; MORDIDA DE GELO do Slime Padrão nível 2 (melee_base, ver TroopCombat.
+; _spawn_slime_padrao_bite_vfx) — "abocanha o chão" com rachadura de gelo.
+; Estouro de UM golpe (script imp_burst.gd, one-shot + sumiço em alpha).
+;
+; Onde o esporo do nv1 sobe, este AFUNDA e ESTALA: estilhaços de gelo
+; baixos e rápidos + um punhado de neblina fria subindo devagar — é o par
+; visual do status que ele aplica (ver SLIME_PADRAO_FROST_GOO_DURATION em
+; troop_combat.gd, o mesmo GOO_STATUS/"grudado" da Cusparada, só mais
+; curto).
+;
+; ATENÇÃO — comentário em .tscn é ";", NUNCA "##". E CPUParticles2D sem
+; texture no Godot 4 é um quadrado de 1x1 pixel, ou seja, invisível.
+
+[ext_resource type="Script" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="2_estilhaco"]
+[ext_resource type="Texture2D" uid="uid://br8negvgqiaju" path="res://FX/kenney_particle_pack/smoke_01.png" id="3_neblina"]
+
+[node name="SlimeFrostBiteBurst" type="Node2D"]
+z_index = 1
+script = ExtResource("1_script")
+
+; Estilhaços de gelo estalando pros lados, baixos.
+[node name="Estilhacos" type="CPUParticles2D" parent="."]
+amount = 5
+texture = ExtResource("2_estilhaco")
+lifetime = 0.3
+one_shot = true
+explosiveness = 1.0
+spread = 60.0
+direction = Vector2(0, -1)
+gravity = Vector2(0, 60)
+initial_velocity_min = 30.0
+initial_velocity_max = 60.0
+scale_amount_min = 0.025
+scale_amount_max = 0.05
+color = Color(0.75, 0.92, 1.0, 0.95)
+
+; Neblina fria subindo devagar — dá o "frio" que os estilhaços sozinhos
+; não leem.
+[node name="Neblina" type="CPUParticles2D" parent="."]
+amount = 3
+texture = ExtResource("3_neblina")
+lifetime = 0.55
+one_shot = true
+explosiveness = 0.85
+direction = Vector2(0, -1)
+spread = 30.0
+gravity = Vector2(0, -14)
+initial_velocity_min = 6.0
+initial_velocity_max = 16.0
+scale_amount_min = 0.03
+scale_amount_max = 0.06
+color = Color(0.65, 0.85, 0.95, 0.4)

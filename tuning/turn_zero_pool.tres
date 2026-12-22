@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="TurnZeroPool" format=3 uid="uid://dwvrc7jgmg2kw"]
+
+[ext_resource type="Script" uid="uid://cb88d8y4j5k60" path="res://scripts/match/turn_zero/turn_zero_pool.gd" id="1_pool"]
+[ext_resource type="Script" uid="uid://defi2bs4bnf35" path="res://scripts/match/turn_zero/turn_zero_entry.gd" id="2_entry"]
+
+[sub_resource type="Resource" id="Entry_celulas"]
+script = ExtResource("2_entry")
+id = "celulas"
+label = "CELULAS DE FORCA"
+rule = "DISPUTE POR BUFFS PERMANENTES"
+banner = "CELULAS DE FORCA"
+
+[sub_resource type="Resource" id="Entry_wave"]
+script = ExtResource("2_entry")
+id = "wave"
+label = "WAVE EXTRA"
+rule = "DISPUTE POR TROPAS DE GRACA"
+banner = "WAVE EXTRA"
+
+[sub_resource type="Resource" id="Entry_apagao"]
+script = ExtResource("2_entry")
+id = "apagao"
+label = "APAGAO"
+rule = "AS TORRES DESLIGAM POR 2 TURNOS"
+banner = "APAGAO"
+
+[sub_resource type="Resource" id="Entry_forja"]
+script = ExtResource("2_entry")
+id = "forja"
+label = "FORJA"
+rule = "SEMPRE"
+
+[resource]
+script = ExtResource("1_pool")
+neutral_towers = Array[Resource]([SubResource("Entry_forja")])
+events = Array[Resource]([SubResource("Entry_celulas"), SubResource("Entry_wave"), SubResource("Entry_apagao")])

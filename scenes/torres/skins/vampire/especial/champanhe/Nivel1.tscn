@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://dnwjmu2on4akt"]
+
+[ext_resource type="Script" uid="uid://cvuvlgvynv7o4" path="res://scripts/towers/vampire_blood_tub_meter.gd" id="2_medidor"]
+[ext_resource type="Texture2D" uid="uid://s7i0oahvjm6h" path="res://scenes/torres/skins/vampire/especial/champanhe/arte/Nivel1/v3_idle.png" id="3_idle"]
+[ext_resource type="Texture2D" uid="uid://b6w1mhw25u58v" path="res://scenes/torres/skins/vampire/especial/champanhe/arte/Nivel1/v3_attack.png" id="4_atk"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="AtlasTexture" id="AT_attack_0"]
+atlas = ExtResource("4_atk")
+region = Rect2(0, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_1"]
+atlas = ExtResource("4_atk")
+region = Rect2(48, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_2"]
+atlas = ExtResource("4_atk")
+region = Rect2(96, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_3"]
+atlas = ExtResource("4_atk")
+region = Rect2(144, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_4"]
+atlas = ExtResource("4_atk")
+region = Rect2(192, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_5"]
+atlas = ExtResource("4_atk")
+region = Rect2(240, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_6"]
+atlas = ExtResource("4_atk")
+region = Rect2(288, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_7"]
+atlas = ExtResource("4_atk")
+region = Rect2(336, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_attack_8"]
+atlas = ExtResource("4_atk")
+region = Rect2(384, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_default_0"]
+atlas = ExtResource("3_idle")
+region = Rect2(0, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_default_1"]
+atlas = ExtResource("3_idle")
+region = Rect2(48, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_default_2"]
+atlas = ExtResource("3_idle")
+region = Rect2(96, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_default_3"]
+atlas = ExtResource("3_idle")
+region = Rect2(144, 0, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AT_default_4"]
+atlas = ExtResource("3_idle")
+region = Rect2(192, 0, 48, 51)
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_attack_8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_default_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_default_4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CircleShape2D" id="Shape_Tiro"]
+radius = 1.0
+
+[node name="Nivel1" type="Node2D" unique_id=2041969729]
+
+[node name="tile_001" type="AnimatedSprite2D" parent="." unique_id=1239722505]
+position = Vector2(0, -25.5)
+sprite_frames = SubResource("SF")
+autoplay = "default"
+
+[node name="Medidor" type="Node2D" parent="." unique_id=119862126]
+z_index = 1
+position = Vector2(0, -25.5)
+script = ExtResource("2_medidor")
+basin_offset = Vector2(-18, 0.5)
+basin_size = Vector2(28, 8)
+blood_color = Color(0.85, 0.62, 0.18, 1)
+crest_color = Color(1, 0.94, 0.6, 1)
+
+[node name="Sangue" type="Node2D" parent="." unique_id=193295417]
+position = Vector2(-4, -25)
+
+[node name="Tiro1" type="Area2D" parent="." unique_id=811869802]
+position = Vector2(-4, -25)
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1" unique_id=903781140]
+shape = SubResource("Shape_Tiro")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=450083679]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

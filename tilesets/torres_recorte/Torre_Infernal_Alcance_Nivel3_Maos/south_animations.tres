@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/00.png" id="frame_1"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/01.png" id="frame_2"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/02.png" id="frame_3"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/03.png" id="frame_4"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/04.png" id="frame_5"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/05.png" id="frame_6"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/idle/06.png" id="frame_7"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/00.png" id="frame_8"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/01.png" id="frame_9"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/02.png" id="frame_10"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/03.png" id="frame_11"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/04.png" id="frame_12"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/05.png" id="frame_13"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/06.png" id="frame_14"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/07.png" id="frame_15"]
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel3_Maos/south/attack/08.png" id="frame_16"]
+
+[resource]
+animations = [{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("frame_1")},
+{"duration": 1.0, "texture": ExtResource("frame_2")},
+{"duration": 1.0, "texture": ExtResource("frame_3")},
+{"duration": 1.0, "texture": ExtResource("frame_4")},
+{"duration": 1.0, "texture": ExtResource("frame_5")},
+{"duration": 1.0, "texture": ExtResource("frame_6")},
+{"duration": 1.0, "texture": ExtResource("frame_7")}
+],
+"loop": true,
+"name": &"idle",
+"speed": 10.0}, {
+"frames": [
+{"duration": 1.0, "texture": ExtResource("frame_8")},
+{"duration": 1.0, "texture": ExtResource("frame_9")},
+{"duration": 1.0, "texture": ExtResource("frame_10")},
+{"duration": 1.0, "texture": ExtResource("frame_11")},
+{"duration": 1.0, "texture": ExtResource("frame_12")},
+{"duration": 1.0, "texture": ExtResource("frame_13")},
+{"duration": 1.0, "texture": ExtResource("frame_14")},
+{"duration": 1.0, "texture": ExtResource("frame_15")},
+{"duration": 1.0, "texture": ExtResource("frame_16")}
+],
+"loop": false,
+"name": &"attack",
+"speed": 12.0}]

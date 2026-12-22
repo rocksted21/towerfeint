@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TroopBandLockTuning" format=3 uid="uid://cq0ac5jhwgm72"]
+
+[ext_resource type="Script" uid="uid://cppffswcds1pa" path="res://scripts/troops/troop_band_lock_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+elite_ignores_lock = false

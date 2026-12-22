@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Natureza: CASCA — escudo de casca de árvore com espinhos pra fora e um broto em cima. -->
+  <path fill="#e8dca0" d="M15 0h2v3h-2zM3 9h3v2H3zm23 0h3v2h-3zM1 17h4v2H1zm26 0h4v2h-4zM4 25h3v2H4zm21 0h3v2h-3z"/>
+  <path fill="#241a10" d="M9 4h14v2h2v2h1v14h-1v3h-2v2h-3v2h-8v-2H9v-2H7v-3H6V8h1V6h2z"/>
+  <path fill="#7a5230" d="M10 6h12v2h2v14h-1v2h-2v2h-2v1h-6v-1h-2v-2H9v-2H8V8h2z"/>
+  <path fill="#a7743f" d="M11 7h3v19h-2v-2h-1zm7 0h3v17h-1v2h-2z"/>
+  <path fill="#4e3219" d="M14 9h1v6h-1zm3 4h1v8h-1zm-6 2h1v5h-1zm9-5h1v4h-1z"/>
+  <path fill="#5fae3a" d="M15 1h2v1h3v2h-3v2h-2V4h-3V2h3z"/>
+  <path fill="#9be06a" d="M17 2h2v1h-2z"/>
+</svg>

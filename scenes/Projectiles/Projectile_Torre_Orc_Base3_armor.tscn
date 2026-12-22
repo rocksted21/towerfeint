@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dfnh82b7kvge8"]
+
+[ext_resource type="TileSet" uid="uid://jiy81ofylx4p" path="res://tilesets/Armor_Weapons.tres" id="1_lss76"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=1912076286]
+
+[node name="corpo" type="TileMapLayer" parent="." unique_id=104402960]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 2, 0, 22, 0, 6, 0, 0, 0)
+tile_set = ExtResource("1_lss76")
+
+[node name="cabeca" type="TileMapLayer" parent="." unique_id=94994751]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 2, 0, 20, 0, 6, 0, 0, 0)
+tile_set = ExtResource("1_lss76")

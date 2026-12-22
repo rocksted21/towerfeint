@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/options_screen.gd" id="2_script"]
+
+[node name="Options" type="CanvasLayer"]
+layer = 100
+script = ExtResource("2_script")

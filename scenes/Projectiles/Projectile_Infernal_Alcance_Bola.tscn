@@ -1,0 +1,64 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scenes/Projectiles/infernal_fireball.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c1xquyba258f4" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_6.png" id="fb_6"]
+[ext_resource type="Texture2D" uid="uid://duib8b7xd5gox" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_7.png" id="fb_7"]
+[ext_resource type="Texture2D" uid="uid://86ptf6kqnn1a" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_8.png" id="fb_8"]
+[ext_resource type="Texture2D" uid="uid://oowm2qvi2gqc" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_9.png" id="fb_9"]
+[ext_resource type="Texture2D" uid="uid://pbh60kooce3b" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_10.png" id="fb_10"]
+[ext_resource type="Texture2D" uid="uid://b2calhm0voxw3" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_11.png" id="fb_11"]
+[ext_resource type="Texture2D" uid="uid://dmsih6yd3nq47" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_12.png" id="fb_12"]
+[ext_resource type="Texture2D" uid="uid://b0ccrancc82hf" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_13.png" id="fb_13"]
+[ext_resource type="Texture2D" uid="uid://bbfp18bs7o18r" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_14.png" id="fb_14"]
+[ext_resource type="Texture2D" uid="uid://brhmit5mlg520" path="res://FX/fire-magic-effects-pixel-art/PNG/Fireball/fireball_15.png" id="fb_15"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bola"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("fb_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_15")
+}],
+"loop": false,
+"name": &"estouro",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("fb_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fb_10")
+}],
+"loop": true,
+"name": &"voo",
+"speed": 16.0
+}]
+
+[node name="ProjectileInfernalAlcanceBola" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+offset = Vector2(-21, -4)
+sprite_frames = SubResource("SpriteFrames_bola")
+animation = &"voo"

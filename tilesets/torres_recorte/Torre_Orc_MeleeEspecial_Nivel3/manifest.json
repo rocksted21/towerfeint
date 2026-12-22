@@ -1,0 +1,258 @@
+{
+	"layers": [
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 3,
+						"y": 5
+					},
+					"cell": {
+						"x": -1,
+						"y": -1
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_001.png",
+					"region_size": {
+						"x": 48,
+						"y": 64
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": -4,
+						"y": 8
+					}
+				}
+			],
+			"name": "Nivel3",
+			"path": "torre1/torre1/Nivel3",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 61,
+						"y": 23
+					},
+					"cell": {
+						"x": -1,
+						"y": -1
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_002.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				},
+				{
+					"atlas_coords": {
+						"x": 37,
+						"y": 12
+					},
+					"cell": {
+						"x": 0,
+						"y": -2
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_003.png",
+					"region_size": {
+						"x": 48,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "ARMAS7",
+			"path": "torre1/torre1/Nivel3/ARMAS7",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 34,
+						"y": 14
+					},
+					"cell": {
+						"x": -1,
+						"y": -3
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -40.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_004.png",
+					"region_size": {
+						"x": 32,
+						"y": 16
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				},
+				{
+					"atlas_coords": {
+						"x": 63,
+						"y": 23
+					},
+					"cell": {
+						"x": 0,
+						"y": -3
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -40.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_005.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				},
+				{
+					"atlas_coords": {
+						"x": 68,
+						"y": 20
+					},
+					"cell": {
+						"x": -1,
+						"y": -1
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_006.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "ARMAS8",
+			"path": "torre1/torre1/Nivel3/ARMAS8",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 66,
+						"y": 22
+					},
+					"cell": {
+						"x": -1,
+						"y": -3
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -40.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_007.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				},
+				{
+					"atlas_coords": {
+						"x": 60,
+						"y": 25
+					},
+					"cell": {
+						"x": 0,
+						"y": -2
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -24.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel3/tile_008.png",
+					"region_size": {
+						"x": 16,
+						"y": 16
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "ARMAS9",
+			"path": "torre1/torre1/Nivel3/ARMAS9",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "torre1/torre1/Nivel3",
+	"scene": "res://scenes/torres/Torre_Orc_MeleeEspecial.tscn"
+}

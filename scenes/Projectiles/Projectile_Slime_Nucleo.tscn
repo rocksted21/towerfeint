@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+; NÚCLEO GELATINOSO (Torre_Slime_Especial, ver slime_tower.gd/
+; _slime_core_fire). A torre especial: acerta TODOS no alcance de uma vez e
+; ainda cospe slimes aliados novos.
+;
+; PLACEHOLDER, 100% partícula (ver Projectile_Slime_Poca.tscn pro porquê,
+; pras regras de ";" e pra tabela de cor/forma das quatro).
+;
+; Leitura pretendida: um ORBE de gel VIVO — e a única das quatro que sai da
+; família verde de propósito. Ciano/turquesa brilhante, quase mágico. Esta
+; torre dispara UM projétil por inimigo no alcance na mesma rajada, então
+; ela precisa ser legível com vários na tela ao mesmo tempo (daí o amount
+; baixo em cada um) E precisa não se confundir com os outros três verdes que
+; podem estar no ar junto — se a especial parecesse "cusparada maior", o
+; jogador nunca saberia qual das quatro torres disparou.
+
+[ext_resource type="Script" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://bfuxmn1a8afht" path="res://FX/kenney_particle_pack/magic_05.png" id="1_core"]
+[ext_resource type="Texture2D" uid="uid://0b8sggn40k2y" path="res://FX/kenney_particle_pack/light_02.png" id="2_glow"]
+
+[node name="ProjectileSlimeNucleo" type="Node2D"]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.35, 0.95, 0.85, 0.95)
+impact_scale = 0.65
+metadata/travel_wobble_amplitude = 8.0
+metadata/travel_wobble_cycles = 1.5
+
+[node name="Core" type="CPUParticles2D" parent="."]
+texture = ExtResource("1_core")
+amount = 4
+lifetime = 0.24
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 12.0
+scale_amount_min = 0.035
+scale_amount_max = 0.055
+color = Color(0.4, 1, 0.9, 0.98)
+
+; Halo que fica pra trás — mais lento e mais transparente que o núcleo, pra
+; dar a sensação de gel suspenso em vez de fogo. Puxa pro azul: é o que
+; garante que este projétil nunca vira "mais um verde" numa salva cheia.
+[node name="Halo" type="CPUParticles2D" parent="."]
+texture = ExtResource("2_glow")
+amount = 6
+lifetime = 0.4
+direction = Vector2(-1, 0)
+spread = 40.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.025
+scale_amount_max = 0.05
+color = Color(0.2, 0.72, 0.95, 0.5)

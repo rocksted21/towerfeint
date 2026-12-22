@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TurnPhaseTuning" format=3 uid="uid://btkun7258a6tb"]
+
+[ext_resource type="Script" uid="uid://blkl4bilv18em" path="res://scripts/match/turn_phase_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+announce_seconds = 0.0
+lock_actions_in_combat = false
+combat_only = true
+cast_seconds = 5.0

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="OrcBastionGuardTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/towers/orc_bastion_guard_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+hp_bonus_pct_by_level = PackedInt32Array(33, 66, 100)
+reduction_after_break_by_level = PackedInt32Array(0, 25, 35)
+push_radius_by_level = PackedFloat32Array(0, 0, 48)
+taunt_enabled = true
+scan_interval = 0.5

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://48xgcccrme"]
+
+[ext_resource type="Script" uid="uid://32s1ggy46h4u" path="res://scenes/Projectiles/hit_effect.gd" id="1_wcuhu"]
+[ext_resource type="Texture2D" uid="uid://chhis2biwd5s" path="res://FX/kenney_particle_pack/PNG (Transparent)/magic_04.png" id="2_wcuhu"]
+
+[sub_resource type="Gradient" id="Gradient_xslash"]
+colors = PackedColorArray(0.91764706, 0.88235295, 0.5686275, 1, 0.6, 0.1, 0.08, 0)
+
+[node name="Hit" type="Node2D" unique_id=819549682]
+z_as_relative = false
+script = ExtResource("1_wcuhu")
+
+[node name="hit" type="CPUParticles2D" parent="." unique_id=450950795]
+z_index = 1
+rotation = 1.5707964
+emitting = false
+amount = 4
+texture = ExtResource("2_wcuhu")
+lifetime = 0.2
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, 1)
+spread = 136.67
+gravity = Vector2(0, 0)
+initial_velocity_min = 24.0
+initial_velocity_max = 46.0
+scale_amount_min = 0.09
+scale_amount_max = 0.12
+color = Color(1, 0.9098039, 0.101960786, 1)
+color_ramp = SubResource("Gradient_xslash")

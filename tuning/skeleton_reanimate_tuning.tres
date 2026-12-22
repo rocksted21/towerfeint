@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="SkeletonReanimateTuning" format=3 uid="uid://wfnkvqi6c8sf"]
+
+[ext_resource type="Script" uid="uid://d4iflpe84wbuq" path="res://scripts/troops/skeleton_reanimate_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="VampireBloodTubTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/towers/vampire_blood_tub_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = true
+drain_interval = 0.5
+drain_share = 0.25
+fill_per_enemy = 0.1
+fill_per_level = 0.04
+overflow_share = 2.0
+overflow_length = 0
+overflow_rest = 0.8
+thread_enabled = true
+max_threads = 6
+blood_color = Color(0.55, 0.04, 0.08, 1)

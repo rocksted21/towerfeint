@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/net_relay/relay_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+relay_host = "tower-feint-relay.leandro-rocksted.workers.dev"
+join_timeout_seconds = 10.0
+join_retry_seconds = 1.5
+room_list_poll_seconds = 3.0
+room_list_poll_window_seconds = 90.0
+ping_seconds = 20.0
+compress_over_bytes = 160
+buffer_bytes = 1048576

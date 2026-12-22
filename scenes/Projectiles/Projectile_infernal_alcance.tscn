@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://bik5nnqjc222a"]
+
+[ext_resource type="Script" uid="uid://h6a5jv6ftpa5" path="res://scenes/Projectiles/projectile_infernal_alcance.gd" id="1_my0rk"]
+[ext_resource type="Texture2D" uid="uid://drjfodmioi8ch" path="res://FX/Effect and Bullet 16x16/Fire Effect and Bullet 16x16.png" id="2_2fett"]
+
+[sub_resource type="Gradient" id="Gradient_my0rk"]
+colors = PackedColorArray(0.16, 0.1, 0.12, 0.6, 0.05, 0.03, 0.04, 0)
+
+[sub_resource type="Gradient" id="Gradient_1bact"]
+offsets = PackedFloat32Array(0, 0.982659)
+colors = PackedColorArray(1, 0.38039216, 0.078431375, 0.8509804, 1, 0.38039216, 0.078431375, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7yhm1"]
+atlas = ExtResource("2_2fett")
+region = Rect2(272, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogy2n"]
+atlas = ExtResource("2_2fett")
+region = Rect2(256, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_spke5"]
+atlas = ExtResource("2_2fett")
+region = Rect2(240, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6loxu"]
+atlas = ExtResource("2_2fett")
+region = Rect2(224, 144, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_my0rk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7yhm1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogy2n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_spke5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6loxu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1bact"]
+radius = 8.0
+
+[node name="alcance" type="Node2D" unique_id=457184920]
+script = ExtResource("1_my0rk")
+
+[node name="Smoke" type="CPUParticles2D" parent="." unique_id=498851280]
+z_index = -1
+amount = 7
+lifetime = 0.2
+direction = Vector2(-1, 0)
+spread = 26.0
+gravity = Vector2(0, -18)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 3.0
+scale_amount_max = 4.0
+color = Color(0.16, 0.1, 0.12, 0.55)
+color_ramp = SubResource("Gradient_my0rk")
+
+[node name="Trail" type="CPUParticles2D" parent="." unique_id=1760704142]
+z_index = -1
+amount = 15
+lifetime = 0.15000000000000002
+direction = Vector2(-1, 0)
+spread = 18.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 38.0
+initial_velocity_max = 74.0
+scale_amount_min = 1.5
+scale_amount_max = 3.0
+color = Color(1, 0.38, 0.08, 0.85)
+color_ramp = SubResource("Gradient_1bact")
+
+[node name="Tiro1" type="AnimatedSprite2D" parent="." unique_id=358152229]
+rotation = -1.5707964
+sprite_frames = SubResource("SpriteFrames_my0rk")
+autoplay = "default"
+frame_progress = 0.39244312
+
+[node name="Area2D" type="Area2D" parent="Tiro1" unique_id=1138418377]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tiro1/Area2D" unique_id=1089914155]
+scale = Vector2(0.5, 0.5)
+shape = SubResource("CircleShape2D_1bact")

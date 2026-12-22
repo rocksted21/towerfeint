@@ -1,0 +1,281 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cf25wktkcvq2c"]
+
+[ext_resource type="Texture2D" uid="uid://b0top62o5jms6" path="res://scenes/effects/obra/andaime_estreito_desabando.png" id="tex_estreito_desabando"]
+[ext_resource type="Texture2D" uid="uid://dsfrmrftfc3in" path="res://scenes/effects/obra/andaime_estreito_martelando.png" id="tex_estreito_martelando"]
+[ext_resource type="Texture2D" uid="uid://6vdpcgmeoj14" path="res://scenes/effects/obra/andaime_largo_desabando.png" id="tex_largo_desabando"]
+[ext_resource type="Texture2D" uid="uid://crx1uj0ibiumi" path="res://scenes/effects/obra/andaime_largo_martelando.png" id="tex_largo_martelando"]
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_0"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_1"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_2"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_3"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_4"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(128, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_5"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_6"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_7"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(224, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_estreito_8"]
+atlas = ExtResource("tex_estreito_desabando")
+region = Rect2(256, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_0"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_1"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_2"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_3"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_4"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_5"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_6"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_7"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_desabando_largo_8"]
+atlas = ExtResource("tex_largo_desabando")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_0"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_1"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_2"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_3"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_4"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(128, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_5"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_6"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_7"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(224, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_estreito_8"]
+atlas = ExtResource("tex_estreito_martelando")
+region = Rect2(256, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_0"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_1"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_2"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_3"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_4"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_5"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_6"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_7"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="A_martelando_largo_8"]
+atlas = ExtResource("tex_largo_martelando")
+region = Rect2(512, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_estreito_8")
+}],
+"loop": 0,
+"name": &"desabando_estreito",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_desabando_largo_8")
+}],
+"loop": 0,
+"name": &"desabando_largo",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_estreito_8")
+}],
+"loop": 1,
+"name": &"martelando_estreito",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("A_martelando_largo_8")
+}],
+"loop": 1,
+"name": &"martelando_largo",
+"speed": 9.0
+}]

@@ -1,0 +1,9 @@
+{
+  "source": "PixelLab character a82043d4-ff80-4b15-88df-ad857390fed5",
+  "idle_animation_group": "92c4c8f3-3bee-4255-8676-120b20e892aa",
+  "attack_animation_group": "36422f31-fa8e-48a0-8747-86213d69299e",
+  "view": "south",
+  "idle_frames": 5,
+  "attack_frames": 9,
+  "sprite_size": "48x48"
+}

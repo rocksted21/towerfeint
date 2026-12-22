@@ -1,0 +1,73 @@
+GIMP Palette
+Name: Arcane Feint Master
+Columns: 5
+# Arcane Feint — paleta-mestra v2
+# Cada grupo segue da sombra para a luz: sombra | meio-sombra | base | luz | brilho
+# As bases azul, vermelho, dourado e roxo preservam as cores oficiais atuais da UI.
+#
+# NOITE / TINTA
+  8   6  15  noite_sombra
+ 14   7  22  noite_base_ui
+ 30  23  48  painel_base_ui
+ 54  41  74  violeta_sombra_luz
+ 89  71 113  violeta_luz
+# AZUL — base UI #54C9FF
+ 23  50  73  azul_sombra
+ 37 107 145  azul_meio
+ 84 201 255  azul_base_ui
+139 224 255  azul_luz
+217 246 255  azul_brilho
+# VERMELHO — base UI #FF6579
+ 78  37  53  vermelho_sombra
+164  59  83  vermelho_meio
+255 101 121  vermelho_base_ui
+255 154 167  vermelho_luz
+255 225 229  vermelho_brilho
+# DOURADO — base UI #FFD36B
+ 86  56  25  dourado_sombra
+156 100  43  dourado_meio
+255 211 107  dourado_base_ui
+255 227 154  dourado_luz
+255 244 209  dourado_brilho
+# ROXO — base neutra UI #C9A8FF
+ 50  37  78  roxo_sombra
+115  86 159  roxo_meio
+201 168 255  roxo_base_ui
+224 204 255  roxo_luz
+245 237 255  roxo_brilho
+# VERDE — natureza e estados positivos
+ 32  57  50  verde_sombra
+ 70 121  90  verde_meio
+130 201 121  verde_base
+175 227 160  verde_luz
+226 244 211  verde_brilho
+# MADEIRA
+ 41  26  24  madeira_sombra
+ 87  54  37  madeira_meio
+137  86  58  madeira_base
+187 128  75  madeira_luz
+229 186 125  madeira_brilho
+# PEDRA / METAL FRIO
+ 39  40  53  pedra_sombra
+ 77  83  99  pedra_meio
+129 136 155  pedra_base
+190 197 209  pedra_luz
+237 241 245  pedra_brilho
+# PELE
+ 79  45  57  pele_sombra
+150  85  76  pele_meio
+212 139 110  pele_base
+240 183 146  pele_luz
+255 225 193  pele_brilho
+# ANIL — azul-royal dos Religiosos, tecido e vitral
+ 16  24  63  anil_sombra
+ 27  46 134  anil_meio
+ 42  79 196  anil_base
+ 90 133 238  anil_luz
+179 202 255  anil_brilho
+# FOGO — chama, vela, brasa (Infernal)
+ 90  26  18  fogo_sombra
+184  50  28  fogo_meio
+242 107  29  fogo_base
+255 169  58  fogo_luz
+255 229 138  fogo_brilho

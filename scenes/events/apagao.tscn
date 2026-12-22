@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c2skul7ydua7e"]
+
+[ext_resource type="TileSet" uid="uid://dan5vkgws6i3v" path="res://mage_tower.tres" id="1_lneov"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="apagao" type="Node2D" unique_id=485376331]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1106916763]
+tile_map_data = PackedByteArray(0, 0, 255, 255, 255, 255, 0, 0, 8, 0, 11, 0, 0, 0, 0, 0, 255, 255, 0, 0, 9, 0, 11, 0, 0, 0)
+tile_set = ExtResource("1_lneov")
+
+[node name="contagem" type="Area2D" parent="." unique_id=172270250]
+position = Vector2(0, -13)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="contagem" unique_id=1051833776]
+shape = SubResource("CircleShape2D_q1ivv")

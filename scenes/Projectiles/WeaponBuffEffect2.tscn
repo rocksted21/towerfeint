@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d4hgyrg3j7elo"]
+
+[ext_resource type="TileSet" uid="uid://jiy81ofylx4p" path="res://tilesets/Armor_Weapons.tres" id="1_a17v7"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ogpki"]
+radius = 4.0
+height = 24.0
+
+[node name="Weapon" type="Node2D" unique_id=1928072005]
+
+[node name="Arma2" type="TileMapLayer" parent="." unique_id=1574350804]
+position = Vector2(8, 8)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 255, 255, 1, 0, 14, 0, 3, 0, 0, 96)
+tile_set = ExtResource("1_a17v7")
+
+[node name="Area2D" type="Area2D" parent="Arma2" unique_id=1021731563]
+position = Vector2(-8, -8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Arma2/Area2D" unique_id=825923274]
+shape = SubResource("CapsuleShape2D_ogpki")

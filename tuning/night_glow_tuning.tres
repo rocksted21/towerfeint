@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/rendering/night_glow/night_glow_tuning.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dhem8uq1ae5fc" path="res://FX/light_falloff_alpha.png" id="2_tex"]
+[ext_resource type="Resource" path="res://tuning/night_glow/caldeirao.tres" id="3_pot"]
+[ext_resource type="Resource" path="res://tuning/night_glow/heroi.tres" id="4_hero"]
+[ext_resource type="Resource" path="res://tuning/night_glow/nucleo.tres" id="5_core"]
+[ext_resource type="Resource" path="res://tuning/night_glow/torre.tres" id="6_tower"]
+
+[resource]
+script = ExtResource("1_script")
+texture = ExtResource("2_tex")
+cauldron = ExtResource("3_pot")
+hero = ExtResource("4_hero")
+core = ExtResource("5_core")
+tower = ExtResource("6_tower")
+towers_mode = 2

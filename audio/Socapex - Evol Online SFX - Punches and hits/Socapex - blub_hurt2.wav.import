@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b7uco78wiqwyh"
+path="res://.godot/imported/Socapex - blub_hurt2.wav-0a68887efd582ac8a73801a54b4ced19.sample"
+
+[deps]
+
+source_file="res://audio/Socapex - Evol Online SFX - Punches and hits/Socapex - blub_hurt2.wav"
+dest_files=["res://.godot/imported/Socapex - blub_hurt2.wav-0a68887efd582ac8a73801a54b4ced19.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

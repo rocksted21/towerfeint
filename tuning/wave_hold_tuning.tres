@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="WaveHoldTuning" format=3 uid="uid://cchyyshf50503"]
+
+[ext_resource type="Script" uid="uid://dadtttlv5se6l" path="res://scripts/match/wave_hold_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+enabled = false

@@ -1,0 +1,10 @@
+{
+  "saida": "tilesets/torres_recorte/Torre_Religiosos_MeleeBase_Nivel2/personagem",
+  "cache": "work/campanario-idle-2026-09-30/n2",
+  "anims": {
+    "default": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/5aad9c61-b34f-46d5-b0e0-4489363f5393/animations/2206c8d1-cee7-47a4-9b65-c869b0d90c55/south/%d.png?t=1790809043858", "n": 9},
+    "attack": {"url": "local-%d.png", "n": 9}
+  },
+  "cena": "scenes/torres/Torre_Religiosos_MeleeBase_Nivel2.tscn",
+  "no_sprite": "Torre"
+}

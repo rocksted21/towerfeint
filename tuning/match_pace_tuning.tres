@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="MatchPaceTuning" format=3 uid="uid://ccx2lfuqvaasn"]
+
+[ext_resource type="Script" uid="uid://5h3wom2goq4l" path="res://scripts/match/match_pace_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+troop_speed = 1.0
+tower_attack_speed_mult = 1.4

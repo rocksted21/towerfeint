@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://b6amp7noo0vrp"]
+
+[ext_resource type="Texture2D" uid="uid://dpqi74fcckwsn" path="res://tilesets/mapas/dungeon-pixel-tileset-for-rpg-and-roguelike-game/PNG/ghost_trap.png" id="2_p6l46"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hrc6"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(460, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x6rx1"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(0, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ml5mt"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(46, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fos8l"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(92, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dk751"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(138, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_102bb"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(184, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12l4p"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(230, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxwo8"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(276, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l78bt"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(322, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_57dqw"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(368, 0, 46, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aiq8h"]
+atlas = ExtResource("2_p6l46")
+region = Rect2(414, 0, 46, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1ivv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4hrc6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x6rx1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ml5mt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fos8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dk751")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_102bb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12l4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxwo8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l78bt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_57dqw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aiq8h")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=457184920]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=284747166]
+modulate = Color(0, 0, 0, 1)
+z_index = 3
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+autoplay = "default"
+frame = 10
+frame_progress = 1.0

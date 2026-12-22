@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TouchAimTuning" format=3 uid="uid://dwuflbr5a5nik"]
+
+[ext_resource type="Script" uid="uid://b1qslpo1ydqt4" path="res://scripts/ui/touch_aim_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+force_on_desktop = true

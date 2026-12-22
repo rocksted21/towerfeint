@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://0pue4vjfybtb"]
+
+[ext_resource type="Script" uid="uid://dblwgn3kik1hb" path="res://scripts/towers/vampire_mist_wisp.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://w0mt35vwkh8b" path="res://FX/New_All_Fire_Bullet_Pixel_16x16/All_Fire_Bullet_Pixel_16x16_03.png" id="2_6xu8h"]
+
+[sub_resource type="Gradient" id="Gradient_mancha"]
+colors = PackedColorArray(1, 1, 1, 0.85, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mancha"]
+gradient = SubResource("Gradient_mancha")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Curve" id="Curve_cresce"]
+_data = [Vector2(0, 0.6), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_dissipa"]
+offsets = PackedFloat32Array(0, 0.3, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.7, 1, 1, 1, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ovqi"]
+atlas = ExtResource("2_6xu8h")
+region = Rect2(576, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qswe4"]
+atlas = ExtResource("2_6xu8h")
+region = Rect2(592, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdfjx"]
+atlas = ExtResource("2_6xu8h")
+region = Rect2(608, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k6ud5"]
+atlas = ExtResource("2_6xu8h")
+region = Rect2(624, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1awfl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ovqi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qswe4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sdfjx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k6ud5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="VampireMistWisp" type="Node2D" unique_id=538289327]
+z_index = 0
+z_as_relative = false
+script = ExtResource("1_script")
+metadata/above_actors = true
+
+[node name="Rastro" type="CPUParticles2D" parent="." unique_id=1745138883]
+amount = 10
+texture = SubResource("GradientTexture2D_mancha")
+lifetime = 0.35
+emission_shape = 1
+emission_sphere_radius = 3.0
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 12.0
+damping_min = 10.0
+damping_max = 20.0
+scale_amount_min = 0.45
+scale_amount_max = 0.7
+scale_amount_curve = SubResource("Curve_cresce")
+color = Color(0, 0.75686276, 0.34117648, 0.55)
+color_ramp = SubResource("Gradient_dissipa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=133035665]
+sprite_frames = SubResource("SpriteFrames_1awfl")
+autoplay = "default"
+frame_progress = 0.05573213

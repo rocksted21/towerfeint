@@ -1,0 +1,1270 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Theme" uid="uid://daff361qwd4f" path="res://themes/arcane_feint_theme.tres" id="1_theme"]
+[ext_resource type="Texture2D" uid="uid://cevb6v50q4n7i" path="res://ui/icones/moeda.png" id="2_moeda"]
+[ext_resource type="PackedScene" path="res://scenes/ui/SettingsButton.tscn" id="3_settings"]
+[ext_resource type="Texture2D" path="res://ui/icones/buff_dano.png" id="5_celula"]
+[ext_resource type="Texture2D" path="res://ui/icones/buff_armor.png" id="6_defesa"]
+[ext_resource type="Texture2D" path="res://ui/icones/buff_velocidade.png" id="7_velocidade"]
+[ext_resource type="Texture2D" path="res://ui/icones/maiores/tropas.png" id="8_tropas"]
+
+[sub_resource type="Gradient" id="Grad_CoreHit"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.95, 0.05, 0.05, 0.04, 0.95, 0.08, 0.08, 0.06, 1, 0.13, 0.13, 0.82)
+
+[sub_resource type="GradientTexture2D" id="GradTex_CoreHit"]
+gradient = SubResource("Grad_CoreHit")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="StyleBoxFlat" id="Style_Blue"]
+bg_color = Color(0.035, 0.025, 0.085, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.329412, 0.788235, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_Red"]
+bg_color = Color(0.035, 0.025, 0.085, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.396078, 0.474510, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_Gold"]
+bg_color = Color(0.035, 0.025, 0.085, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.827451, 0.419608, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="Style_Neutral"]
+bg_color = Color(0.035, 0.025, 0.085, 0.5)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.788235, 0.658824, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 4
+
+
+[node name="MatchHUD" type="CanvasLayer"]
+layer = 5
+
+; SPEED2X (2026-09-18, pedido do usuario: "as vezes tem so uma tropa no meio
+; da lane... tem que ficar esperando, isso ta chato"). Botao de VERDADE, do
+; TAMANHO dos botoes da dock (100x62, mesmo molde do JUNTAR) - fica no topo,
+; ao lado da RightDock. Contra IA/PC liga sozinho no clique (sem "outro
+; jogador" pra concordar); ONLINE vira VOTO: cada lado acende o proprio
+; clique e so acelera de verdade (2x) quando os dois lados estao acesos ao
+; mesmo tempo (ver scripts/match/speed2x_vote.gd e MatchUI._toggle_game_speed_2x).
+[node name="Speed2x" type="Button" parent="."]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -218.0
+offset_top = 6.0
+offset_right = -118.0
+offset_bottom = 76.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="Speed2x"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "1x"
+
+; ─────────────── A DOCK QUEBRADA EM DOIS (2026-09-06) ───────────────
+; Pedido do usuario: "ja q os docks estao ficando bem livres... pensei em
+; quebrar essa dock, deixando dois botoes ao topo e os outros ao sul... com
+; isso ganhamos o MEIO". O ouro e a vida sairam daqui hoje (ver os dois
+; comentarios acima), e o que sobrou foi uma coluna de 524px de painel solido
+; tapando a lateral inteira do tabuleiro — justo na altura em que mora o
+; NUCLEO de cada lado.
+;
+; Agora "LeftDock"/"RightDock" nao sao mais Panel: sao Control TRANSPARENTE
+; (mouse_filter=2, nao come clique) que so' AGRUPA. Quem tem moldura sao os
+; dois Frame_* aqui dentro, um em cima e um embaixo, e entre eles fica um vao
+; de 122px por onde se ve o tabuleiro.
+;
+; Os botoes continuam filhos DIRETOS do dock (e nao dos Frame_*) de proposito:
+; meia duzia de arquivos chegam neles por "LeftDock/Slot_MeleeBase" e
+; companhia (ver MatchUI._make_ui). Os Frame_* sao os PRIMEIROS filhos, entao
+; desenham atras dos botoes sem roubar nenhum caminho de no'.
+;
+; QUEM FICA EM CIMA: o que quase nao se toca (ULTIMATE/ESPECIAL de um lado,
+; EMOTE/PROFANAR do outro). QUEM FICA EMBAIXO: o que se aperta todo turno —
+; e o INTERROMPER, que e' a unica jogada da fase de combate e a mais urgente
+; da partida, fica no canto de BAIXO, onde o polegar mora num celular deitado.
+[node name="LeftDock" type="Control" parent="."]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 8.0
+offset_right = 112.0
+offset_bottom = 532.0
+
+[node name="Frame_Top" type="Panel" parent="LeftDock"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 112.0
+offset_bottom = 188.0
+theme_override_styles/panel = SubResource("Style_Blue")
+
+[node name="Frame_Bottom" type="Panel" parent="LeftDock"]
+offset_left = 0.0
+offset_top = 310.0
+offset_right = 112.0
+offset_bottom = 524.0
+theme_override_styles/panel = SubResource("Style_Blue")
+
+; ENGRENAGEM DE VOLTA PRA DENTRO DO DOCK (2026-09-06). Ela morava solta no
+; canto do TABULEIRO desde 2026-08-31, e o comentario de la' explicava o
+; porque: "nao sobra canto livre DENTRO da coluna do dock sem empurrar o
+; layout inteiro dele". Pois e' — o layout inteiro acabou de ser refeito, e a
+; faixa de 38px no topo do bloco de cima existe justamente pra isso. Ela
+; espelha o RELOGIO, que ocupa a MESMA faixa no dock direito (ver
+; scripts/ui/match_clock_dock.gd, DOCK_RECT). Um simbolo de cada lado, na
+; mesma altura, dentro da moldura: e' o que faz os dois blocos de cima terem
+; a mesma cara sem inventar enfeite.
+[node name="SettingsButton" parent="LeftDock" instance=ExtResource("3_settings")]
+custom_minimum_size = Vector2(40, 40)
+offset_left = 38.0
+offset_top = 3.0
+offset_right = 78.0
+offset_bottom = 43.0
+
+; OURO do jogador REMOVIDO do dock (2026-09-06, pedido do usuario: "tirar o
+; ouro da dock e botar no meu heroi, igual fica o do P2 — pra ficar simetrico
+; e uniforme; ta estranho eu olhar pro ouro do P2 e depois pro meu heroi e nao
+; ter nada"). Os dois lados agora leem ouro/vida na placa do proprio heroi no
+; tabuleiro (ver scripts/heroes/hero_status_pip.gd e status_pip_enemy_only em
+; hero_nameplate_tuning.gd). O topo dos dois docks fica vazio de proposito —
+; e' o mesmo vazio que o RightDock ja' tinha desde 2026-09-04, e e' o que
+; deixa os dois espelhados.
+
+[node name="Slot_MeleeBase" type="Button" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 318.0
+offset_right = 106.0
+offset_bottom = 380.0
+theme = ExtResource("1_theme")
+
+[node name="Swatch" type="ColorRect" parent="LeftDock/Slot_MeleeBase"]
+mouse_filter = 2
+offset_left = 4.0
+offset_top = 24.0
+offset_right = 18.0
+offset_bottom = 38.0
+color = Color(0.329412, 0.788235, 1, 1)
+
+[node name="NameLabel" type="Label" parent="LeftDock/Slot_MeleeBase"]
+mouse_filter = 2
+offset_left = 22.0
+offset_top = 20.0
+offset_right = 96.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+vertical_alignment = 1
+text = "RAPIDA"
+autowrap_mode = 2
+
+[node name="CostLabel" type="HBoxContainer" parent="LeftDock/Slot_MeleeBase"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 50.0
+offset_right = 100.0
+offset_bottom = 70.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="LeftDock/Slot_MeleeBase/CostLabel"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="LeftDock/Slot_MeleeBase/CostLabel"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "40"
+
+[node name="Slot_MeleeEspecial" type="Button" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 386.0
+offset_right = 106.0
+offset_bottom = 448.0
+theme = ExtResource("1_theme")
+
+[node name="Swatch" type="ColorRect" parent="LeftDock/Slot_MeleeEspecial"]
+mouse_filter = 2
+offset_left = 4.0
+offset_top = 24.0
+offset_right = 18.0
+offset_bottom = 38.0
+color = Color(1, 0.615686, 0.270588, 1)
+
+[node name="NameLabel" type="Label" parent="LeftDock/Slot_MeleeEspecial"]
+mouse_filter = 2
+offset_left = 22.0
+offset_top = 20.0
+offset_right = 96.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+vertical_alignment = 1
+text = "AREA"
+autowrap_mode = 2
+
+[node name="CostLabel" type="HBoxContainer" parent="LeftDock/Slot_MeleeEspecial"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 50.0
+offset_right = 100.0
+offset_bottom = 70.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="LeftDock/Slot_MeleeEspecial/CostLabel"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="LeftDock/Slot_MeleeEspecial/CostLabel"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "40"
+
+[node name="Slot_Alcance" type="Button" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 454.0
+offset_right = 106.0
+offset_bottom = 516.0
+theme = ExtResource("1_theme")
+
+[node name="Swatch" type="ColorRect" parent="LeftDock/Slot_Alcance"]
+mouse_filter = 2
+offset_left = 4.0
+offset_top = 24.0
+offset_right = 18.0
+offset_bottom = 38.0
+color = Color(0.560784, 0.850980, 0.478431, 1)
+
+[node name="NameLabel" type="Label" parent="LeftDock/Slot_Alcance"]
+mouse_filter = 2
+offset_left = 22.0
+offset_top = 20.0
+offset_right = 96.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+vertical_alignment = 1
+text = "ALCANCE"
+autowrap_mode = 2
+
+[node name="CostLabel" type="HBoxContainer" parent="LeftDock/Slot_Alcance"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 50.0
+offset_right = 100.0
+offset_bottom = 70.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="LeftDock/Slot_Alcance/CostLabel"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="LeftDock/Slot_Alcance/CostLabel"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "40"
+
+[node name="Slot_Especial" type="Button" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 118.0
+offset_right = 106.0
+offset_bottom = 180.0
+theme = ExtResource("1_theme")
+
+[node name="Swatch" type="ColorRect" parent="LeftDock/Slot_Especial"]
+mouse_filter = 2
+offset_left = 4.0
+offset_top = 24.0
+offset_right = 18.0
+offset_bottom = 38.0
+color = Color(0.788235, 0.658824, 1, 1)
+
+[node name="NameLabel" type="Label" parent="LeftDock/Slot_Especial"]
+mouse_filter = 2
+offset_left = 22.0
+offset_top = 20.0
+offset_right = 96.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+vertical_alignment = 1
+text = "ESPECIAL"
+autowrap_mode = 2
+
+[node name="CostLabel" type="HBoxContainer" parent="LeftDock/Slot_Especial"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 50.0
+offset_right = 100.0
+offset_bottom = 70.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="LeftDock/Slot_Especial/CostLabel"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="LeftDock/Slot_Especial/CostLabel"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "40"
+
+; Botao do ULTIMATE de heroi (ver scripts/heroes/hero_ultimate_system.gd).
+; 5o slot do dock esquerdo (2026-08-31, pedido do usuario: o botao RECUAR
+; flutuava solto no meio da lane, "poluindo a tela" - agora mora no dock, no
+; mesmo estilo dos outros 4). SEMPRE visivel (pedido do usuario: o
+; aparece/some sozinho do RECUAR antigo parecia quebrado) - o codigo cobre a
+; parte ainda nao carregada com um veu escuro que encolhe da esquerda pra
+; direita conforme a carga sobe (ver MatchUI._update_hero_skill_button),
+; ate pulsar em ambar com carga cheia. Nome real (por heroi) e escrito 1x em
+; MatchUI._make_ui — o texto abaixo e so placeholder de editor.
+[node name="Slot_HeroSkill" type="Button" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 50.0
+offset_right = 106.0
+offset_bottom = 112.0
+theme = ExtResource("1_theme")
+
+[node name="NameLabel" type="Label" parent="LeftDock/Slot_HeroSkill"]
+mouse_filter = 2
+text = "ULTIMATE"
+
+; VENDER MORA NO MESMO RETANGULO DO ULTIMATE (2026-09-22, pedido do usuario:
+; "o botao do ultimate so pode ser usado na fase de combate! e o botao de
+; vender so pode ser usado na fase de ritual de construcao... vamos otimizar o
+; espaco"). Ele nasceu em 2026-09-18 flutuando no topo esquerdo (118..218),
+; espelho do SPEED2X, e de la' saiu: os dois verbos nunca valem na mesma fase,
+; entao dividem o 5o slot da dock e o canto de cima do tabuleiro fica limpo.
+; Quem alterna e' PhaseSlotSwap (scripts/ui/phase_slot_swap.gd), e a TROCA
+; deixa o slot morto por 0,4s pra o dedo que descia no VENDER nao gastar o
+; ultimate, que dispara no mesmo clique e vale uma vez por partida.
+;
+; Offsets IDENTICOS aos do Slot_HeroSkill acima, de proposito: e' o mesmo
+; retangulo, so muda o dono. O vestuario continua o de botao flutuante (sem
+; caixa, icone 64 em escala 1.0, ver scripts/ui/floating_icon_button.gd),
+; igual a engrenagem, que tambem mora dentro do dock sem moldura propria.
+[node name="SellMode" type="Button" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 50.0
+offset_right = 106.0
+offset_bottom = 112.0
+theme = ExtResource("1_theme")
+
+; VIDA DO NUCLEO REMOVIDA do dock (2026-09-06, pedido do usuario: "colocamos o
+; nucleo de volta ao jogo, agora podemos ate remover o indicador de vida da
+; dock"). O numero vive na placa do heroi (hero_status_pip.gd) e o nucleo em
+; si esta' no tabuleiro; o "susto" de dano continua na vinheta vermelha da
+; tela (MatchUI._update_core_hit_vignette).
+
+; Buffs de CELULA DE ATRIBUTO carregados pelo heroi azul (game.hero_buff,
+; forca/defesa/velocidade) - sairam de cima da cabeca do heroi (onde
+; empilhavam com CastRing/selo de torre, pedido do usuario 2026-08-31). Desde
+; 2026-09-06 moram no VAO entre os dois blocos do dock, sem painel atras: sao
+; 3 iconinhos de 20px que quase sempre estao invisiveis (cada um so' aparece
+; enquanto o heroi carrega aquele buff, ver MatchUI._update_hero_buff_row),
+; entao nao valem ocupar espaco de moldura - e ali eles ficam na altura do
+; heroi, que e' de quem eles falam.
+[node name="HeroBuffRow" type="HBoxContainer" parent="LeftDock"]
+offset_left = 6.0
+offset_top = 262.0
+offset_right = 106.0
+offset_bottom = 306.0
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="Icon_forca" type="TextureRect" parent="LeftDock/HeroBuffRow"]
+visible = false
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_celula")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Icon_defesa" type="TextureRect" parent="LeftDock/HeroBuffRow"]
+visible = false
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("6_defesa")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Icon_velocidade" type="TextureRect" parent="LeftDock/HeroBuffRow"]
+visible = false
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("7_velocidade")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RightDock" type="Control" parent="."]
+mouse_filter = 2
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -112.0
+offset_top = 8.0
+offset_right = 0.0
+offset_bottom = 532.0
+
+[node name="Frame_Top" type="Panel" parent="RightDock"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 112.0
+offset_bottom = 188.0
+theme_override_styles/panel = SubResource("Style_Red")
+
+[node name="Frame_Bottom" type="Panel" parent="RightDock"]
+offset_left = 0.0
+offset_top = 310.0
+offset_right = 112.0
+offset_bottom = 524.0
+theme_override_styles/panel = SubResource("Style_Red")
+
+; MENTIR SAIU DA DOCK (2026-09-23): a mentira virou o outro final da barra do
+; meio (VERDADE ou MENTIRA, ver scripts/ui/verb_bar.gd). O no fica dormente,
+; escondido e sem clique, igual ao PROFANAR. O slot 318 agora e do EVOLUIR.
+[node name="Action_Feint" type="Button" parent="RightDock"]
+visible = false
+mouse_filter = 2
+offset_left = 6.0
+offset_top = 318.0
+offset_right = 106.0
+offset_bottom = 380.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Feint"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "MENTIR"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Feint"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 46.0
+offset_right = 100.0
+offset_bottom = 66.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="RightDock/Action_Feint/ActionCost"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="RightDock/Action_Feint/ActionCost"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "10"
+
+[node name="Action_Capture" type="Button" parent="RightDock"]
+offset_left = 6.0
+offset_top = 118.0
+offset_right = 106.0
+offset_bottom = 180.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Capture"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "CAPTURAR"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Capture"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 46.0
+offset_right = 100.0
+offset_bottom = 66.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="RightDock/Action_Capture/ActionCost"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="RightDock/Action_Capture/ActionCost"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "30"
+
+[node name="Action_Profane" type="Button" parent="RightDock"]
+visible = false
+mouse_filter = 2
+offset_left = 6.0
+offset_top = 118.0
+offset_right = 106.0
+offset_bottom = 180.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Profane"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "SABOTAR"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Profane"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 46.0
+offset_right = 100.0
+offset_bottom = 66.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="RightDock/Action_Profane/ActionCost"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="RightDock/Action_Profane/ActionCost"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "30"
+
+[node name="Action_Interrupt" type="Button" parent="RightDock"]
+offset_left = 6.0
+offset_top = 386.0
+offset_right = 106.0
+offset_bottom = 448.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Interrupt"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 12.0
+offset_right = 100.0
+offset_bottom = 48.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+text = "INTERROMPER"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Interrupt"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 54.0
+offset_right = 100.0
+offset_bottom = 74.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="RightDock/Action_Interrupt/ActionCost"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="RightDock/Action_Interrupt/ActionCost"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "30"
+
+; EVOLUIR e ENVIAR (2026-09-23): verbos que agem numa torre SUA ja de pe. A
+; dock arma o verbo, uma torre ja vem marcada no tabuleiro e a barra do meio
+; sela VERDADE ou MENTIRA (ver scripts/ui/target_verb_aim.gd). EVOLUIR ficou
+; com a vaga do MENTIR (318) e ENVIAR com a do JUNTAR (454), que esta
+; dormente; o INTERROMPER nao se mexeu. Sem chip de preco: o do EVOLUIR muda
+; de torre pra torre e aparece na barra; ENVIAR custa 10/20/30 por nivel.
+[node name="Action_Upgrade" type="Button" parent="RightDock"]
+offset_left = 6.0
+offset_top = 318.0
+offset_right = 106.0
+offset_bottom = 380.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Upgrade"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "EVOLUIR"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Upgrade"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 46.0
+offset_right = 100.0
+offset_bottom = 66.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="RightDock/Action_Upgrade/ActionCost"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="RightDock/Action_Upgrade/ActionCost"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = ""
+
+[node name="Action_Send" type="Button" parent="RightDock"]
+offset_left = 6.0
+offset_top = 454.0
+offset_right = 106.0
+offset_bottom = 516.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Send"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "ENVIAR"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Send"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 46.0
+offset_right = 100.0
+offset_bottom = 66.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="CostIcon" type="TextureRect" parent="RightDock/Action_Send/ActionCost"]
+mouse_filter = 2
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CostNumber" type="Label" parent="RightDock/Action_Send/ActionCost"]
+mouse_filter = 2
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = ""
+
+; Botao de EMOTE (ver scripts/ui/emote_system.gd). 5º slot do dock direito,
+; simétrico ao ultimate de herói do dock esquerdo (2026-08-31, pedido do
+; usuario). Puramente cosmético — sem efeito na partida. Ícone/faixa
+; montados em EmoteSystem._setup_slot_button (ver MatchUI._make_ui), não na
+; cena. O HINO (2026-09-02) NÃO é um botão próprio — vive dentro do leque
+; deste mesmo botão (ver EmoteSystem._open_flyout), pedido do usuário depois
+; de eu ter colocado um 6º botão no dock sem perguntar.
+; JUNTAR (2026-09-14, ver scripts/match/wave_hold.gd): a virada em que as
+; torres NAO cospem, pra a leva sair dobrada na virada seguinte. Terceiro
+; slot do dock direito — o INTERROMPER ocupava dois e voltou a um, deixando
+; os dois docks com tres botoes iguais embaixo. Sem chip de custo: segurar
+; nao gasta ouro nem a acao do turno, o preco e passar uma virada sem
+; reposicao.
+[node name="Action_Hold" type="Button" parent="RightDock"]
+offset_left = 6.0
+offset_top = 454.0
+offset_right = 106.0
+offset_bottom = 516.0
+theme = ExtResource("1_theme")
+
+[node name="ActionName" type="Label" parent="RightDock/Action_Hold"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 20.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "JUNTAR"
+
+[node name="ActionCost" type="HBoxContainer" parent="RightDock/Action_Hold"]
+mouse_filter = 2
+offset_left = 0.0
+offset_top = 46.0
+offset_right = 100.0
+offset_bottom = 66.0
+alignment = 1
+theme_override_constants/separation = 4
+
+[node name="Slot_Emote" type="Button" parent="RightDock"]
+offset_left = 6.0
+offset_top = 58.0
+offset_right = 106.0
+offset_bottom = 112.0
+theme = ExtResource("1_theme")
+
+; Buffs de CELULA DE ATRIBUTO carregados pelo heroi vermelho (P2/IA) - mesma
+; ideia do HeroBuffRow do LeftDock, no vao entre os dois blocos deste dock.
+; Ver MatchUI._update_hero_buff_row.
+[node name="HeroBuffRow" type="HBoxContainer" parent="RightDock"]
+offset_left = 6.0
+offset_top = 262.0
+offset_right = 106.0
+offset_bottom = 306.0
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="Icon_forca" type="TextureRect" parent="RightDock/HeroBuffRow"]
+visible = false
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_celula")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Icon_defesa" type="TextureRect" parent="RightDock/HeroBuffRow"]
+visible = false
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("6_defesa")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Icon_velocidade" type="TextureRect" parent="RightDock/HeroBuffRow"]
+visible = false
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("7_velocidade")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ContestPanel" type="Panel" parent="."]
+visible = false
+offset_left = 290.0
+offset_top = 78.0
+offset_right = 670.0
+offset_bottom = 238.0
+theme_override_styles/panel = SubResource("Style_Gold")
+
+[node name="TitleLabel" type="Label" parent="ContestPanel"]
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 368.0
+offset_bottom = 33.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "DISPUTA PELA TORRE"
+
+[node name="BidCaption" type="Label" parent="ContestPanel"]
+offset_left = 12.0
+offset_top = 32.0
+offset_right = 368.0
+offset_bottom = 48.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "TOTAL APOSTADO"
+
+[node name="BidLabel" type="Label" parent="ContestPanel"]
+offset_left = 12.0
+offset_top = 45.0
+offset_right = 368.0
+offset_bottom = 77.0
+pivot_offset = Vector2(178, 16)
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 25
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "0"
+
+[node name="RevealHint" type="Label" parent="ContestPanel"]
+offset_left = 12.0
+offset_top = 76.0
+offset_right = 368.0
+offset_bottom = 92.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.796078, 0.749020, 0.909804, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "REVELA NA VIRADA"
+
+[node name="TimerBarBg" type="ColorRect" parent="ContestPanel"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 93.0
+offset_right = 368.0
+offset_bottom = 99.0
+color = Color(0.12, 0.09, 0.18, 1)
+
+[node name="TimerBarFill" type="ColorRect" parent="ContestPanel"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 93.0
+offset_right = 368.0
+offset_bottom = 99.0
+color = Color(1, 0.827451, 0.419608, 1)
+
+[node name="Bid_Plus5" type="Button" parent="ContestPanel"]
+offset_left = 12.0
+offset_top = 102.0
+offset_right = 92.0
+offset_bottom = 148.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 15
+modulate = Color(1, 0.827451, 0.419608, 1)
+text = "+5"
+
+[node name="Bid_Plus10" type="Button" parent="ContestPanel"]
+offset_left = 101.0
+offset_top = 102.0
+offset_right = 181.0
+offset_bottom = 148.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 15
+modulate = Color(1, 0.827451, 0.419608, 1)
+text = "+10"
+
+[node name="Bid_Minus5" type="Button" parent="ContestPanel"]
+offset_left = 190.0
+offset_top = 102.0
+offset_right = 270.0
+offset_bottom = 148.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 15
+modulate = Color(1, 0.396078, 0.474510, 1)
+text = "−5"
+
+[node name="Bid_Minus10" type="Button" parent="ContestPanel"]
+offset_left = 279.0
+offset_top = 102.0
+offset_right = 359.0
+offset_bottom = 148.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 15
+modulate = Color(1, 0.396078, 0.474510, 1)
+text = "−10"
+
+[node name="TowerMenu" type="Panel" parent="."]
+visible = false
+offset_right = 190.0
+offset_bottom = 84.0
+theme_override_styles/panel = SubResource("Style_Neutral")
+
+[node name="ContestIntroModal" type="Panel" parent="."]
+visible = false
+offset_left = 290.0
+offset_top = 140.0
+offset_right = 670.0
+offset_bottom = 320.0
+theme_override_styles/panel = SubResource("Style_Gold")
+
+[node name="TitleRow" type="HBoxContainer" parent="ContestIntroModal"]
+offset_left = 12.0
+offset_top = 14.0
+offset_right = 368.0
+offset_bottom = 46.0
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="TitleIcon" type="TextureRect" parent="ContestIntroModal/TitleRow"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_moeda")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="ContestIntroModal/TitleRow"]
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "LEILÃO!"
+
+[node name="Line1" type="Label" parent="ContestIntroModal"]
+offset_left = 12.0
+offset_top = 54.0
+offset_right = 368.0
+offset_bottom = 76.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Aposte e ganhe!"
+
+[node name="Line2" type="Label" parent="ContestIntroModal"]
+offset_left = 12.0
+offset_top = 82.0
+offset_right = 368.0
+offset_bottom = 120.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.796078, 0.749020, 0.909804, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+text = "O Perdedor recebe o Gold que o outro apostou!!"
+
+[node name="TimerBarBg" type="ColorRect" parent="ContestIntroModal"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 110.0
+offset_right = 368.0
+offset_bottom = 116.0
+color = Color(0.12, 0.09, 0.18, 1)
+
+[node name="TimerBarFill" type="ColorRect" parent="ContestIntroModal"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 110.0
+offset_right = 368.0
+offset_bottom = 116.0
+color = Color(1, 0.827451, 0.419608, 1)
+
+[node name="OkButton" type="Button" parent="ContestIntroModal"]
+offset_left = 130.0
+offset_top = 130.0
+offset_right = 250.0
+offset_bottom = 168.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 16
+text = "OK"
+
+[node name="AttributeCellIntroModal" type="Panel" parent="."]
+visible = false
+offset_left = 290.0
+offset_top = 140.0
+offset_right = 670.0
+offset_bottom = 320.0
+theme_override_styles/panel = SubResource("Style_Gold")
+
+[node name="TitleRow" type="HBoxContainer" parent="AttributeCellIntroModal"]
+offset_left = 12.0
+offset_top = 14.0
+offset_right = 368.0
+offset_bottom = 46.0
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="TitleIcon" type="TextureRect" parent="AttributeCellIntroModal/TitleRow"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_celula")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="AttributeCellIntroModal/TitleRow"]
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(1, 0.827451, 0.419608, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "CÉLULA DE ENERGIA!"
+
+[node name="Line1" type="Label" parent="AttributeCellIntroModal"]
+offset_left = 12.0
+offset_top = 54.0
+offset_right = 368.0
+offset_bottom = 104.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Exército até o fim: FORÇA +30%, DEFESA +30%, VELOCIDADE +60%. É de quem chegar primeiro."
+autowrap_mode = 2
+
+[node name="TimerBarBg" type="ColorRect" parent="AttributeCellIntroModal"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 110.0
+offset_right = 368.0
+offset_bottom = 116.0
+color = Color(0.12, 0.09, 0.18, 1)
+
+[node name="TimerBarFill" type="ColorRect" parent="AttributeCellIntroModal"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 110.0
+offset_right = 368.0
+offset_bottom = 116.0
+color = Color(1, 0.827451, 0.419608, 1)
+
+[node name="OkButton" type="Button" parent="AttributeCellIntroModal"]
+offset_left = 130.0
+offset_top = 130.0
+offset_right = 250.0
+offset_bottom = 168.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 16
+text = "OK"
+
+; AVISO DO APAGAO / GERADOR (2026-09-04, queixa do usuario: "nao esta tendo o
+; aviso que o evento apareceu pra ser interagido, ele simplesmente acontece...
+; tem que ter o mesmo comportamento da celula de forca"). Mesmo molde do
+; AttributeCellIntroModal acima (mesma confirmacao dupla, mesma barra de
+; prazo) - so' a moldura e' vermelha, pra o aviso ler como ameaca e nao como
+; premio. Ver MatchUI._show_blackout_intro / TowerSystem._tick_blackout.
+[node name="BlackoutIntroModal" type="Panel" parent="."]
+visible = false
+offset_left = 290.0
+offset_top = 140.0
+offset_right = 670.0
+offset_bottom = 320.0
+theme_override_styles/panel = SubResource("Style_Red")
+
+[node name="TitleLabel" type="Label" parent="BlackoutIntroModal"]
+offset_left = 12.0
+offset_top = 16.0
+offset_right = 368.0
+offset_bottom = 52.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(1, 0.427451, 0.407843, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "APAGÃO NO PRÓXIMO TURNO"
+
+[node name="Line1" type="Label" parent="BlackoutIntroModal"]
+offset_left = 12.0
+offset_top = 60.0
+offset_right = 368.0
+offset_bottom = 108.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(1, 0.960784, 0.901961, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Mande o herói AGORA ao GERADOR: suas torres não apagam."
+autowrap_mode = 2
+
+[node name="TimerBarBg" type="ColorRect" parent="BlackoutIntroModal"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 118.0
+offset_right = 368.0
+offset_bottom = 124.0
+color = Color(0.12, 0.09, 0.18, 1)
+
+[node name="TimerBarFill" type="ColorRect" parent="BlackoutIntroModal"]
+mouse_filter = 2
+offset_left = 12.0
+offset_top = 118.0
+offset_right = 368.0
+offset_bottom = 124.0
+color = Color(1, 0.427451, 0.407843, 1)
+
+[node name="OkButton" type="Button" parent="BlackoutIntroModal"]
+offset_left = 120.0
+offset_top = 132.0
+offset_right = 260.0
+offset_bottom = 176.0
+theme = ExtResource("1_theme")
+theme_override_font_sizes/font_size = 20
+text = "OK"
+
+; A faixa de buff/debuff das TROPAS (nos TroopStatusLeft/TroopStatusRight, com
+; BuffRow/DebuffRow + Marker) foi REMOVIDA em 2026-09-08 - "no meio do
+; quebra-pau eu nem olho pra isso". So' o buff PERMANENTE (HeroBuffRow, celula
+; de atributo) continua. Os nos + o codigo de MatchUI estao guardados em
+; scripts/ui/_backup/troop_status_strip_2026-09-08.gd.txt, com instrucoes de
+; como recolocar. ExtResource("8_tropas") segue em uso por outros nos.
+
+[node name="CoreHitVignette" type="TextureRect" parent="."]
+texture_filter = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("GradTex_CoreHit")
+expand_mode = 1
+stretch_mode = 0
+modulate = Color(1, 1, 1, 0)

@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://b3kekmycpr6m8"]
+
+[ext_resource type="Script" uid="uid://d0gqnyokxbuu4" path="res://scenes/effects/orc_fury_aura.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://e01vhpepegpt" path="res://FX/kenney_particle_pack/circle_03.png" id="4_onda"]
+
+[sub_resource type="Curve" id="Curve_onda"]
+_data = [Vector2(0, 0.12), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Grad_onda2"]
+offsets = PackedFloat32Array(0, 0.35, 1)
+colors = PackedColorArray(0.58, 0.18, 0.16, 0.45, 0.42, 0.14, 0.12, 0.22, 0.28, 0.1, 0.09, 0)
+
+[sub_resource type="Gradient" id="Grad_onda3"]
+offsets = PackedFloat32Array(0, 0.3, 1)
+colors = PackedColorArray(0.66, 0.2, 0.17, 0.55, 0.46, 0.15, 0.13, 0.28, 0.28, 0.1, 0.09, 0)
+
+[node name="OrcFuryAura" type="Node2D" unique_id=1006132228]
+script = ExtResource("1_script")
+
+[node name="Stack1" type="Node2D" parent="." unique_id=2011747836]
+visible = false
+
+[node name="Onda" type="CPUParticles2D" parent="Stack1" unique_id=330794505]
+position = Vector2(0, 9)
+scale = Vector2(1, 0.42)
+amount = 1
+texture = ExtResource("4_onda")
+explosiveness = 1.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.09
+scale_amount_max = 0.09
+scale_amount_curve = SubResource("Curve_onda")
+color_ramp = SubResource("Grad_onda2")
+
+[node name="Stack2" type="Node2D" parent="." unique_id=1310563869]
+
+[node name="Onda" type="CPUParticles2D" parent="Stack2" unique_id=1375526363]
+position = Vector2(0, 9)
+scale = Vector2(1, 0.42)
+emitting = false
+amount = 1
+texture = ExtResource("4_onda")
+lifetime = 0.7
+explosiveness = 1.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.11
+scale_amount_max = 0.11
+scale_amount_curve = SubResource("Curve_onda")
+color_ramp = SubResource("Grad_onda2")
+
+[node name="Stack3" type="Node2D" parent="." unique_id=1126590342]
+
+[node name="Onda" type="CPUParticles2D" parent="Stack3" unique_id=854494936]
+position = Vector2(0, 9)
+scale = Vector2(1, 0.42)
+amount = 1
+texture = ExtResource("4_onda")
+lifetime = 0.55
+explosiveness = 1.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.14
+scale_amount_max = 0.14
+scale_amount_curve = SubResource("Curve_onda")
+color_ramp = SubResource("Grad_onda3")
+
+[node name="OndaRapida" type="CPUParticles2D" parent="Stack3" unique_id=639493222]
+position = Vector2(0, 9)
+scale = Vector2(1, 0.42)
+amount = 1
+texture = ExtResource("4_onda")
+lifetime = 0.32
+explosiveness = 1.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.075
+scale_amount_max = 0.075
+scale_amount_curve = SubResource("Curve_onda")
+color_ramp = SubResource("Grad_onda3")

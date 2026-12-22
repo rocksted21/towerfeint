@@ -1,0 +1,240 @@
+{
+	"layers": [
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 2,
+						"y": 14
+					},
+					"cell": {
+						"x": 0,
+						"y": -1
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel2/tile_001.png",
+					"region_size": {
+						"x": 32,
+						"y": 48
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": 8,
+						"y": -8
+					}
+				}
+			],
+			"name": "Nivel2",
+			"path": "torre1/torre1/Nivel2",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 2,
+						"y": 14
+					},
+					"cell": {
+						"x": 0,
+						"y": -3
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -40.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel2/tile_001.png",
+					"region_size": {
+						"x": 32,
+						"y": 48
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": 8,
+						"y": -8
+					}
+				}
+			],
+			"name": "CAIXA2",
+			"path": "torre1/torre1/Nivel2/CAIXA2",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 6,
+						"y": 14
+					},
+					"cell": {
+						"x": -1,
+						"y": -1
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel2/tile_002.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "Arma1",
+			"path": "torre1/torre1/Nivel2/CAIXA2/Arma1",
+			"position": {
+				"x": 0.0,
+				"y": -31.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 8,
+						"y": 16
+					},
+					"cell": {
+						"x": 0,
+						"y": -1
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel2/tile_003.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "Arma2",
+			"path": "torre1/torre1/Nivel2/CAIXA2/Arma2",
+			"position": {
+				"x": 0.0,
+				"y": -28.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 6,
+						"y": 14
+					},
+					"cell": {
+						"x": -1,
+						"y": -1
+					},
+					"local_pos": {
+						"x": -8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel2/tile_002.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "Arma1",
+			"path": "torre1/torre1/Nivel2/Arma1",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 8,
+						"y": 16
+					},
+					"cell": {
+						"x": 0,
+						"y": -1
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Orc_MeleeEspecial_Nivel2/tile_003.png",
+					"region_size": {
+						"x": 16,
+						"y": 32
+					},
+					"source_id": 4,
+					"texture_origin": {
+						"x": 0,
+						"y": 0
+					}
+				}
+			],
+			"name": "Arma2",
+			"path": "torre1/torre1/Nivel2/Arma2",
+			"position": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "torre1/torre1/Nivel2",
+	"scene": "res://scenes/torres/Torre_Orc_MeleeEspecial.tscn"
+}

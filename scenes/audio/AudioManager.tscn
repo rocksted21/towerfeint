@@ -1,0 +1,1876 @@
+[gd_scene format=3 uid="uid://c7ajsco522704"]
+
+[ext_resource type="Script" uid="uid://bjrei705n8ubv" path="res://scenes/audio/tower_level_audio.gd" id="1_tower_level_audio"]
+[ext_resource type="Script" uid="uid://c8sgihtq46y8b" path="res://scenes/audio/audio_manager.gd" id="2_audio_manager"]
+[ext_resource type="AudioStream" uid="uid://cp6ne8dx304wn" path="res://audio/k_sci-fi-sounds/Audio/laserSmall_001.ogg" id="3_tv3b6"]
+[ext_resource type="AudioStream" uid="uid://dh8j5yhe1lnkv" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact3.wav" id="4_qw11x"]
+[ext_resource type="AudioStream" uid="uid://cvdm5dpd8v5a6" path="res://audio/k_sci-fi-sounds/Audio/laserSmall_000.ogg" id="4_yg0am"]
+[ext_resource type="AudioStream" uid="uid://fnqfn1qwmu5l" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact4.wav" id="6_isk6y"]
+[ext_resource type="AudioStream" uid="uid://ja31yyqnw2sq" path="res://audio/k_rpg-audio/Audio/handleSmallLeather2.ogg" id="7_0sn53"]
+[ext_resource type="AudioStream" uid="uid://bcr07fewvw313" path="res://audio/k_rpg-audio/Audio/cloth4.ogg" id="8_m2b2p"]
+[ext_resource type="AudioStream" uid="uid://e370lwpihchu" path="res://audio/arrowHit/arrowHit01.wav" id="8_q75ee"]
+[ext_resource type="AudioStream" uid="uid://d4dftc5s6j36g" path="res://audio/512 sounds] By Juhani Junkala/Explosions/Short/sfx_exp_short_soft4.wav" id="9_h4ghx"]
+[ext_resource type="AudioStream" uid="uid://bopaonx78mtg7" path="res://audio/swishes/swish-3.wav" id="9_x10sl"]
+[ext_resource type="AudioStream" uid="uid://b0h0ig2xq52td" path="res://audio/k_rpg-audio/Audio/clothBelt2.ogg" id="10_yu25e"]
+[ext_resource type="AudioStream" uid="uid://cx4ay4h6b0y4j" path="res://audio/k_impact-sounds/Audio/impactTin_medium_001.ogg" id="11_nk6g4"]
+[ext_resource type="AudioStream" uid="uid://dfjgb7j082qt0" path="res://audio/RPG Sound Pack/battle/swing.wav" id="12_digtg"]
+[ext_resource type="AudioStream" uid="uid://c8htmovsxm0lp" path="res://audio/evil laugh.ogg" id="12_wupwt"]
+[ext_resource type="AudioStream" uid="uid://dybpbnsx0nqqq" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit1.wav" id="13_ymfr7"]
+[ext_resource type="AudioStream" uid="uid://dtjsi5n1lnsg8" path="res://audio/k_ui-audio/Audio/click4.ogg" id="14_exrf6"]
+[ext_resource type="AudioStream" uid="uid://cxra65gex1l70" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit9.wav" id="14_k3342"]
+[ext_resource type="AudioStream" uid="uid://35bt74lmik4f" path="res://audio/Punches and hits/Socapex - blub_hurt2.wav" id="14_q75ee"]
+[ext_resource type="AudioStream" uid="uid://c163nyyv856et" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit2.wav" id="15_fxdbt"]
+[ext_resource type="AudioStream" uid="uid://csgxn3kyiid1e" path="res://audio/512 sounds] By Juhani Junkala/Weapons/Lasers/sfx_wpn_laser8.wav" id="15_h1obh"]
+[ext_resource type="AudioStream" uid="uid://ciob2rw1hgfei" path="res://audio/k_ui-audio/Audio/switch10.ogg" id="15_hhuud"]
+[ext_resource type="AudioStream" uid="uid://dw0cp1e6ph4ki" path="res://audio/k_ui-audio/Audio/rollover6.ogg" id="16_p71v7"]
+[ext_resource type="AudioStream" uid="uid://m1of4ha8xdjy" path="res://audio/Beholder_Spell/MP3/FX261.mp3" id="16_qfswg"]
+[ext_resource type="AudioStream" uid="uid://qlvjsdu7kcpl" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_error7.wav" id="17_digtg"]
+[ext_resource type="AudioStream" uid="uid://tvkbij2b42p6" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit4.wav" id="23_borkb"]
+[ext_resource type="AudioStream" uid="uid://6uctwyn2xdjm" path="res://audio/k_rpg-audio/Audio/handleSmallLeather.ogg" id="23_v8tbh"]
+[ext_resource type="AudioStream" uid="uid://b2vq2x7153rc2" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact9.wav" id="24_wupwt"]
+[ext_resource type="AudioStream" uid="uid://bqq1gq0vtgkub" path="res://audio/k_rpg-audio/Audio/doorOpen_1.ogg" id="28_rn0rh"]
+[ext_resource type="AudioStream" uid="uid://dalmfk1pujtkw" path="res://audio/cockatrice/cuckoo.wav" id="31_yu25e"]
+[ext_resource type="AudioStream" uid="uid://710i1svnmlqm" path="res://audio/RPG_Essentials_Free/8_Atk_Magic_SFX/13_Ice_explosion_01.wav" id="33_h1obh"]
+[ext_resource type="AudioStream" uid="uid://b2tmfx1lhun6g" path="res://audio/swishes/swish-5.wav" id="36_506vy"]
+[ext_resource type="AudioStream" uid="uid://ci3j4wg5f5wvh" path="res://audio/512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_soft8.wav" id="37_g2exm"]
+[ext_resource type="AudioStream" uid="uid://4ntwh4ehobss" path="res://audio/k_rpg-audio/Audio/bookOpen.ogg" id="39_ymh86"]
+[ext_resource type="AudioStream" uid="uid://83bt8eppxfga" path="res://audio/k_impact-sounds/Audio/impactPunch_heavy_001.ogg" id="39_yv8hx"]
+[ext_resource type="AudioStream" uid="uid://dcwdyfifqkwty" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit5.wav" id="41_jft8i"]
+[ext_resource type="AudioStream" uid="uid://j5fxmdnqn4ss" path="res://audio/512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_soft9.wav" id="46_e6v3l"]
+[ext_resource type="AudioStream" uid="uid://cpyiej1wfm7yf" path="res://audio/swishes/swish-1.wav" id="50_whqp8"]
+[ext_resource type="AudioStream" uid="uid://c33cm8fkj222o" path="res://audio/512 sounds] By Juhani Junkala/Explosions/Clusters/sfx_exp_cluster3.wav" id="51_e1bo2"]
+[ext_resource type="AudioStream" uid="uid://bo678k17pj22m" path="res://audio/swishes/swish-2.wav" id="51_esxeb"]
+[ext_resource type="AudioStream" uid="uid://buipfcycjqg5x" path="res://audio/RPG Sound Pack/inventory/coin.wav" id="62_e1bo2"]
+[ext_resource type="AudioStream" uid="uid://c7nvysbkf1itv" path="res://audio/casting/100-CC0-SFX/bell_01.ogg" id="62_i0ulg"]
+[ext_resource type="AudioStream" uid="uid://dmxva5rbsl2lv" path="res://audio/slime audios/25_sounds_from_avalanche_minigame/Misc/gust.ogg" id="65_ytix7"]
+[ext_resource type="AudioStream" uid="uid://bakk4mrsu1qj2" path="res://audio/slime audios/25_sounds_from_avalanche_minigame/Misc/jingle.ogg" id="66_8f7se"]
+[ext_resource type="AudioStream" uid="uid://d3xrukglxcwpv" path="res://audio/hjm-smithing.ogg" id="67_e1bo2"]
+[ext_resource type="AudioStream" uid="uid://b4ylp1cnx583m" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_error11.wav" id="71_lqesv"]
+[ext_resource type="AudioStream" uid="uid://co76aqwf5xhwy" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_double3.wav" id="79_4a4pd"]
+[ext_resource type="AudioStream" uid="uid://bjjwiqhp36kki" path="res://audio/RPG_Essentials_Free/10_Battle_SFX/15_Impact_flesh_02.wav" id="82_n7kw6"]
+[ext_resource type="AudioStream" uid="uid://b10qafx4dwq66" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_error1.wav" id="83_lqesv"]
+[ext_resource type="AudioStream" uid="uid://fju55oktbms8" path="res://audio/laugh.ogg" id="90_laugh"]
+[ext_resource type="AudioStream" uid="uid://bdig5gjooawcl" path="res://audio/evil_laugh_02.ogg" id="91_orclaugh"]
+[ext_resource type="AudioStream" uid="uid://cnrsuhxjqhncd" path="res://audio/casting/100-CC0-SFX/bell_03.ogg" id="92_reliquia"]
+[ext_resource type="AudioStream" uid="uid://bbld6ulbrq1tv" path="res://audio/casting/100-CC0-SFX/gong_01.ogg" id="93_leilaoinicio"]
+[ext_resource type="AudioStream" uid="uid://c60axdejrdtr" path="res://audio/casting/100-CC0-SFX/bell_02.ogg" id="94_celulaenergia"]
+[ext_resource type="AudioStream" uid="uid://ochqfkhr8mpu" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_negative1.wav" id="95_leilaoperdido"]
+[ext_resource type="Script" uid="uid://djnhstplk26vo" path="res://scenes/audio/audio_event_profile.gd" id="100_profile"]
+[ext_resource type="AudioStream" uid="uid://dda7spbxudvlt" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit3.wav" id="103_damage"]
+[ext_resource type="AudioStream" uid="uid://de6e5hnelufw8" path="res://audio/512 sounds] By Juhani Junkala/Death Screams/Human/sfx_deathscream_human4.wav" id="104_human_death"]
+[ext_resource type="AudioStream" uid="uid://cooo0en66rhay" path="res://audio/512 sounds] By Juhani Junkala/Death Screams/Alien/sfx_deathscream_alien3.wav" id="105_alien_death"]
+[ext_resource type="AudioStream" uid="uid://bknq1y1lne7np" path="res://audio/512 sounds] By Juhani Junkala/Movement/Footsteps/sfx_movement_footsteps1a.wav" id="106_step"]
+[ext_resource type="AudioStream" uid="uid://c1u61flv48prx" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit6.wav" id="402_hit6"]
+[ext_resource type="AudioStream" uid="uid://bhp4v8yqg3tta" path="res://audio/Beholder_Spell/MP3/FX262.mp3" id="606_beholder_disparo"]
+[ext_resource type="AudioStream" uid="uid://btpny5h873n48" path="res://audio/512 sounds] By Juhani Junkala/Explosions/Medium Length/sfx_exp_medium4.wav" id="607_beholder_impacto"]
+[ext_resource type="AudioStream" uid="uid://b3f0fx1rjs8ip" path="res://audio/swishes/swish-9.wav" id="608_bones_disparo"]
+[ext_resource type="AudioStream" uid="uid://d1thfw8k6c52h" path="res://audio/Falas/Vampire/construcao.MP3" id="710_v_construcao"]
+[ext_resource type="AudioStream" uid="uid://bb71os7nrwjaq" path="res://audio/Falas/Vampire/upgrade.MP3" id="711_v_upgrade"]
+[ext_resource type="AudioStream" uid="uid://lrapytolih2w" path="res://audio/Falas/Vampire/captura.MP3" id="712_v_captura"]
+[ext_resource type="AudioStream" uid="uid://bybidbrxd3s0n" path="res://audio/Falas/Vampire/interromper.MP3" id="713_v_interromper"]
+[ext_resource type="AudioStream" uid="uid://d0rmd3aer4lck" path="res://audio/Falas/Vampire/leilao.MP3" id="714_v_leilao"]
+[ext_resource type="AudioStream" uid="uid://csx4kvbnsi2er" path="res://audio/Falas/Vampire/reliquia.MP3" id="715_v_reliquia"]
+[ext_resource type="AudioStream" uid="uid://dcluw5ix0eso3" path="res://audio/Falas/Vampire/celula.MP3" id="716_v_celula"]
+[ext_resource type="AudioStream" uid="uid://dp7oqunlolilb" path="res://audio/Falas/orc/construcao.MP3" id="720_o_construcao"]
+[ext_resource type="AudioStream" uid="uid://bj42epxfjvdgr" path="res://audio/Falas/orc/upgrade.MP3" id="721_o_upgrade"]
+[ext_resource type="AudioStream" uid="uid://bja64fm8an4oj" path="res://audio/Falas/orc/captura.MP3" id="722_o_captura"]
+[ext_resource type="AudioStream" uid="uid://bs2qxl28hibpd" path="res://audio/Falas/orc/interromper.MP3" id="723_o_interromper"]
+[ext_resource type="AudioStream" uid="uid://dpxo6qitovrsx" path="res://audio/Falas/orc/leilao.MP3" id="724_o_leilao"]
+[ext_resource type="AudioStream" uid="uid://c07rvojc73or5" path="res://audio/Falas/orc/reliquia.MP3" id="725_o_reliquia"]
+[ext_resource type="AudioStream" uid="uid://wuuylwaw7ggs" path="res://audio/Falas/orc/celula.MP3" id="726_o_celula"]
+[ext_resource type="AudioStream" uid="uid://dkk8v03qfw5mu" path="res://audio/Falas/infernal/construcao.MP3" id="730_i_construcao"]
+[ext_resource type="AudioStream" uid="uid://c604exgbgiq3p" path="res://audio/Falas/infernal/upgrade.MP3" id="731_i_upgrade"]
+[ext_resource type="AudioStream" uid="uid://dkhn72fxnm48i" path="res://audio/Falas/infernal/captura.MP3" id="732_i_captura"]
+[ext_resource type="AudioStream" uid="uid://bfpspywxptepk" path="res://audio/Falas/infernal/cancelar.MP3" id="733_i_cancelar"]
+[ext_resource type="AudioStream" uid="uid://bvpyo6s1vcukb" path="res://audio/Falas/infernal/feint.MP3" id="734_i_feint"]
+[ext_resource type="AudioStream" uid="uid://b12wnlnoyrloy" path="res://audio/Falas/infernal/leilao.MP3" id="735_i_leilao"]
+[ext_resource type="AudioStream" uid="uid://bpbx8b25noays" path="res://audio/Falas/infernal/reliquia.MP3" id="736_i_reliquia"]
+[ext_resource type="AudioStream" uid="uid://cbm1gdv6afss6" path="res://audio/Falas/infernal/celula.MP3" id="737_i_celula"]
+[ext_resource type="AudioStream" uid="uid://sneo7djs2o3p" path="res://audio/Falas/slimes/construcao.MP3" id="740_s_construcao"]
+[ext_resource type="AudioStream" uid="uid://dccyx46ejxuy2" path="res://audio/Falas/slimes/upgrade.MP3" id="741_s_upgrade"]
+[ext_resource type="AudioStream" uid="uid://b8xtfcdpi0tcq" path="res://audio/Falas/slimes/captura.MP3" id="742_s_captura"]
+[ext_resource type="AudioStream" uid="uid://scrrfs1wpnqu" path="res://audio/Falas/slimes/cancelar.MP3" id="743_s_cancelar"]
+[ext_resource type="AudioStream" uid="uid://6ergsq3q3p7o" path="res://audio/Falas/slimes/feint.MP3" id="744_s_feint"]
+[ext_resource type="AudioStream" uid="uid://bansywmq7bxn8" path="res://audio/Falas/slimes/leilao.MP3" id="745_s_leilao"]
+[ext_resource type="AudioStream" uid="uid://d4gd31rkt5il" path="res://audio/Falas/slimes/reliquia.MP3" id="746_s_reliquia"]
+[ext_resource type="AudioStream" uid="uid://cr8tpsi4bay6h" path="res://audio/Falas/slimes/celula.MP3" id="747_s_celula"]
+[ext_resource type="AudioStream" uid="uid://bbtyck1c5vfef" path="res://audio/RPG Sound Pack/NPC/slime/slime1.wav" id="800_gosma1"]
+[ext_resource type="AudioStream" uid="uid://emoj0l3vimk8" path="res://audio/RPG Sound Pack/NPC/slime/slime2.wav" id="801_gosma2"]
+[ext_resource type="AudioStream" uid="uid://dpb6m1orlyxlj" path="res://audio/RPG Sound Pack/NPC/slime/slime4.wav" id="803_gosma4"]
+[ext_resource type="AudioStream" uid="uid://cl8env7p08ajt" path="res://audio/RPG Sound Pack/NPC/slime/slime5.wav" id="804_gosma5"]
+[ext_resource type="AudioStream" uid="uid://dnmo57lwotska" path="res://audio/RPG Sound Pack/NPC/slime/slime6.wav" id="805_gosma6"]
+[ext_resource type="AudioStream" uid="uid://b8s4rh8hx18er" path="res://audio/RPG Sound Pack/NPC/slime/slime7.wav" id="806_gosma7"]
+[ext_resource type="AudioStream" uid="uid://cs75af4iocip5" path="res://audio/RPG Sound Pack/NPC/slime/slime9.wav" id="808_gosma9"]
+[ext_resource type="AudioStream" uid="uid://bi5vs1eu5cp5p" path="res://audio/RPG Sound Pack/NPC/slime/slime10.wav" id="809_gosma10"]
+[ext_resource type="AudioStream" uid="uid://2u25jegb7oep" path="res://audio/k_sci-fi-sounds/Audio/slime_001.ogg" id="811_nucleo"]
+[ext_resource type="Script" uid="uid://yoj3ryufimac" path="res://scenes/audio/audio_group.gd" id="900_audio_group"]
+[ext_resource type="AudioStream" uid="uid://by6lgr8qi4sxo" path="res://audio/Tempo_Stop.mp3" id="9001_timestop"]
+[ext_resource type="AudioStream" uid="uid://dhvnnnlwsei3f" path="res://audio/k_ui-audio/Audio/switch2.ogg" id="9010_sorteio_tique"]
+[ext_resource type="AudioStream" uid="uid://cwldnan3i3s77" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_cluster5.wav" id="9011_sorteio_parada"]
+[ext_resource type="AudioStream" uid="uid://byeyhcrnqyuiu" path="res://audio/Musicas/Herois/Infernal_Zarak/nome/Zarak_1.mp3" id="9101_nome_zarak"]
+[ext_resource type="AudioStream" uid="uid://d8rb8bb87p6r" path="res://audio/Musicas/Herois/Orc_Gorlas/nome/Gorlas_1.mp3" id="9102_nome_gorlas"]
+[ext_resource type="AudioStream" uid="uid://dk8nfv8trutfj" path="res://audio/Musicas/Herois/Slime/nome/Lumali_1.mp3" id="9103_nome_lumali"]
+[ext_resource type="AudioStream" uid="uid://ccisclbtg73u0" path="res://audio/Musicas/Herois/Vampire/nome/Velara_1.mp3" id="9104_nome_velara"]
+[ext_resource type="AudioStream" uid="uid://cfpkh54ner44e" path="res://audio/Falas/Vossan/construcao.MP3" id="9201_vossan_construcao"]
+[ext_resource type="AudioStream" uid="uid://br67a441n58ub" path="res://audio/Falas/Vossan/upgrade.MP3" id="9202_vossan_upgrade"]
+[ext_resource type="AudioStream" uid="uid://fd358c1f68fb" path="res://audio/Falas/Vossan/captura.MP3" id="9203_vossan_captura"]
+[ext_resource type="AudioStream" uid="uid://cbk2t64p3xs2v" path="res://audio/Falas/Vossan/cancelar.MP3" id="9204_vossan_cancelar"]
+[ext_resource type="AudioStream" uid="uid://cerm2ywinsq0f" path="res://audio/Falas/Vossan/feint.MP3" id="9205_vossan_feint"]
+[ext_resource type="AudioStream" uid="uid://dlm20yjeb4hjx" path="res://audio/Falas/Vossan/leilao.MP3" id="9206_vossan_leilao"]
+[ext_resource type="AudioStream" uid="uid://06lprtswpb1t" path="res://audio/Falas/Vossan/reliquia.MP3" id="9207_vossan_reliquia"]
+[ext_resource type="AudioStream" uid="uid://ekdu6qp71kmj" path="res://audio/Falas/Vossan/celula.MP3" id="9208_vossan_celula"]
+[ext_resource type="AudioStream" uid="uid://cijrwb7muwbhl" path="res://audio/Musicas/Herois/Vossan/nome/Vossan.mp3" id="9209_vossan_nome"]
+[ext_resource type="AudioStream" uid="uid://c1sqenlhv03j5" path="res://audio/k_impact-sounds/Audio/impactTin_medium_002.ogg" id="at_gorlas_defesa"]
+[ext_resource type="AudioStream" uid="uid://ouf85xvj6yre" path="res://audio/k_impact-sounds/Audio/impactMining_003.ogg" id="at_gorlas_disparo"]
+[ext_resource type="AudioStream" uid="uid://cswkqnkvh1hh4" path="res://audio/512 sounds] By Juhani Junkala/Explosions/Short/sfx_exp_short_hard15.wav" id="at_gorlas_hit"]
+[ext_resource type="AudioStream" uid="uid://ihjg6dgvn0tc" path="res://audio/RPG Sound Pack/NPC/slime/slime3.wav" id="at_lumali_defesa"]
+[ext_resource type="AudioStream" uid="uid://1la25is2j1i0" path="res://audio/k_sci-fi-sounds/Audio/slime_000.ogg" id="at_lumali_disparo"]
+[ext_resource type="AudioStream" uid="uid://5yqpja2ht313" path="res://audio/RPG Sound Pack/NPC/slime/slime8.wav" id="at_lumali_hit"]
+[ext_resource type="AudioStream" uid="uid://c0votnk5fvv22" path="res://audio/RPG Sound Pack/battle/swing2.wav" id="at_velara_defesa"]
+[ext_resource type="AudioStream" uid="uid://dugld4o13t528" path="res://audio/swishes/swish-13.wav" id="at_velara_disparo"]
+[ext_resource type="AudioStream" uid="uid://c3y5jkpy0axy8" path="res://audio/512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit8.wav" id="at_velara_hit"]
+[ext_resource type="AudioStream" uid="uid://5do4beh11w6y" path="res://audio/k_sci-fi-sounds/Audio/thrusterFire_004.ogg" id="at_zarak_defesa"]
+[ext_resource type="AudioStream" uid="uid://cp0vjbin424w0" path="res://audio/flame.ogg" id="at_zarak_disparo"]
+[ext_resource type="AudioStream" uid="uid://c0qquqwnj876u" path="res://audio/RPG_Essentials_Free/8_Atk_Magic_SFX/04_Fire_explosion_04_medium.wav" id="at_zarak_hit"]
+[ext_resource type="AudioStream" uid="uid://vrw2dchrdgpj" path="res://audio/Falas/infernal/eng/cancelar_eng.MP3" id="en_infernal_cancelar"]
+[ext_resource type="AudioStream" uid="uid://b2kw8xonhklo7" path="res://audio/Falas/infernal/eng/captura_eng.MP3" id="en_infernal_captura"]
+[ext_resource type="AudioStream" uid="uid://nira7cjaqkm6" path="res://audio/Falas/infernal/eng/celula_eng.MP3" id="en_infernal_celula"]
+[ext_resource type="AudioStream" uid="uid://cwxaxd2p1b0um" path="res://audio/Falas/infernal/eng/construcao_eng.MP3" id="en_infernal_construcao"]
+[ext_resource type="AudioStream" uid="uid://clgvhocxk5mls" path="res://audio/Falas/infernal/eng/feint_eng.MP3" id="en_infernal_feint"]
+[ext_resource type="AudioStream" uid="uid://deg8mhimkty5l" path="res://audio/Falas/infernal/eng/leilao_eng.MP3" id="en_infernal_leilao"]
+[ext_resource type="AudioStream" uid="uid://vfak2u7xqf0g" path="res://audio/Falas/infernal/eng/reliquia_eng.MP3" id="en_infernal_reliquia"]
+[ext_resource type="AudioStream" uid="uid://dvwktl84pn3qf" path="res://audio/Falas/infernal/eng/upgrade_eng.MP3" id="en_infernal_upgrade"]
+[ext_resource type="AudioStream" uid="uid://cymaa4vwyuasl" path="res://audio/Falas/orc/eng/cancelar_eng.MP3" id="en_orc_cancelar"]
+[ext_resource type="AudioStream" uid="uid://c6eqfb3hokwjk" path="res://audio/Falas/orc/eng/captura_eng.MP3" id="en_orc_captura"]
+[ext_resource type="AudioStream" uid="uid://bfpxx57nmatuu" path="res://audio/Falas/orc/eng/celula_eng.MP3" id="en_orc_celula"]
+[ext_resource type="AudioStream" uid="uid://dbvkv2dc2qeaf" path="res://audio/Falas/orc/eng/construcao_eng.MP3" id="en_orc_construcao"]
+[ext_resource type="AudioStream" uid="uid://1j4fjgp2r5yv" path="res://audio/Falas/orc/eng/feint_eng.MP3" id="en_orc_feint"]
+[ext_resource type="AudioStream" uid="uid://jpbkj0afgtps" path="res://audio/Falas/orc/eng/leilao_eng.MP3" id="en_orc_leilao"]
+[ext_resource type="AudioStream" uid="uid://opfu6e0n484t" path="res://audio/Falas/orc/eng/reliquia_eng.MP3" id="en_orc_reliquia"]
+[ext_resource type="AudioStream" uid="uid://c15q8mnpcxmv" path="res://audio/Falas/orc/eng/upgrade_eng.MP3" id="en_orc_upgrade"]
+[ext_resource type="AudioStream" uid="uid://rf8itcvtx08" path="res://audio/Falas/slimes/eng/cancelar_eng.MP3" id="en_slime_cancelar"]
+[ext_resource type="AudioStream" uid="uid://78qklk38hi13" path="res://audio/Falas/slimes/eng/captura_eng.MP3" id="en_slime_captura"]
+[ext_resource type="AudioStream" uid="uid://5ysxtm36l3wh" path="res://audio/Falas/slimes/eng/celula_eng.MP3" id="en_slime_celula"]
+[ext_resource type="AudioStream" uid="uid://7mkql1q6bbpy" path="res://audio/Falas/slimes/eng/construcao_eng.MP3" id="en_slime_construcao"]
+[ext_resource type="AudioStream" uid="uid://ccj5q02f5j6gm" path="res://audio/Falas/slimes/eng/feint_eng.MP3" id="en_slime_feint"]
+[ext_resource type="AudioStream" uid="uid://c8iblhkrl6c1q" path="res://audio/Falas/slimes/eng/leilao_eng.MP3" id="en_slime_leilao"]
+[ext_resource type="AudioStream" uid="uid://dchq2b1uc75od" path="res://audio/Falas/slimes/eng/reliquia_eng.MP3" id="en_slime_reliquia"]
+[ext_resource type="AudioStream" uid="uid://6334ws2g6gxt" path="res://audio/Falas/slimes/eng/upgrade_engf.MP3" id="en_slime_upgrade"]
+[ext_resource type="AudioStream" uid="uid://bdwxcauinwsa4" path="res://audio/Falas/Vampire/eng/cancelar_eng.MP3" id="en_vampiro_cancelar"]
+[ext_resource type="AudioStream" uid="uid://dktyr2ktuunrs" path="res://audio/Falas/Vampire/eng/captura_eng.MP3" id="en_vampiro_captura"]
+[ext_resource type="AudioStream" uid="uid://d3qu31ejdgtuw" path="res://audio/Falas/Vampire/eng/celula_eng.MP3" id="en_vampiro_celula"]
+[ext_resource type="AudioStream" uid="uid://qopehhs71nlc" path="res://audio/Falas/Vampire/eng/construcao_eng.MP3" id="en_vampiro_construcao"]
+[ext_resource type="AudioStream" uid="uid://b5nsbbadatw3c" path="res://audio/Falas/Vampire/eng/feint_eng.MP3" id="en_vampiro_feint"]
+[ext_resource type="AudioStream" uid="uid://c184gijq1ukf6" path="res://audio/Falas/Vampire/eng/leilao_eng.MP3" id="en_vampiro_leilao"]
+[ext_resource type="AudioStream" uid="uid://bfght3yy8knol" path="res://audio/Falas/Vampire/eng/reliquia_eng.MP3" id="en_vampiro_reliquia"]
+[ext_resource type="AudioStream" uid="uid://cc3mt3mxldjy2" path="res://audio/Falas/Vampire/eng/upgrade_eng.MP3" id="en_vampiro_upgrade"]
+[ext_resource type="AudioStream" uid="uid://bobc7xb5agpb3" path="res://audio/Falas/Vossan/cancelar_eng.MP3" id="en_vossan_cancelar"]
+[ext_resource type="AudioStream" uid="uid://bokxc8dm1h57l" path="res://audio/Falas/Vossan/captura_eng.MP3" id="en_vossan_captura"]
+[ext_resource type="AudioStream" uid="uid://c2gi7884aisvs" path="res://audio/Falas/Vossan/celula_eng.MP3" id="en_vossan_celula"]
+[ext_resource type="AudioStream" uid="uid://covkqvmmnms15" path="res://audio/Falas/Vossan/construcao_eng.MP3" id="en_vossan_construcao"]
+[ext_resource type="AudioStream" uid="uid://dfypfpe78oghq" path="res://audio/Falas/Vossan/feint_eng.MP3" id="en_vossan_feint"]
+[ext_resource type="AudioStream" uid="uid://hlkja6qvo8hx" path="res://audio/Falas/Vossan/leilao_eng.MP3" id="en_vossan_leilao"]
+[ext_resource type="AudioStream" uid="uid://i4y6frsv6e0w" path="res://audio/Falas/Vossan/reliquia_eng.MP3" id="en_vossan_reliquia"]
+[ext_resource type="AudioStream" uid="uid://k7ds0wujee6j" path="res://audio/Falas/Vossan/upgrade_eng.MP3" id="en_vossan_upgrade"]
+
+[node name="AudioManager" type="Node" unique_id=1036305332]
+script = ExtResource("2_audio_manager")
+
+[node name="Torres" type="Node" parent="." unique_id=1981828308]
+script = ExtResource("900_audio_group")
+
+[node name="Torre1" type="Node" parent="Torres" unique_id=162704681]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/Torre1" unique_id=299726000]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre 1 — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo_volume_db = -10.0
+impacto = ExtResource("4_qw11x")
+impacto_volume_db = -12.0
+
+[node name="Nivel2" type="Node" parent="Torres/Torre1" unique_id=1474464259]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre 1 — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("3_tv3b6")
+disparo_volume_db = -10.0
+impacto = ExtResource("4_qw11x")
+impacto_volume_db = -12.0
+
+[node name="Nivel3" type="Node" parent="Torres/Torre1" unique_id=783362120]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre 1 — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("3_tv3b6")
+disparo_volume_db = -10.0
+impacto = ExtResource("4_qw11x")
+impacto_volume_db = -12.0
+
+[node name="Torre2" type="Node" parent="Torres" unique_id=6026888]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/Torre2" unique_id=66093885]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre 2 — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("4_yg0am")
+disparo_volume_db = -10.0
+impacto = ExtResource("6_isk6y")
+impacto_volume_db = -12.0
+
+[node name="Nivel2" type="Node" parent="Torres/Torre2" unique_id=1695149538]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre 2 — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("4_yg0am")
+disparo_volume_db = -10.0
+impacto = ExtResource("6_isk6y")
+impacto_volume_db = -12.0
+
+[node name="Nivel3" type="Node" parent="Torres/Torre2" unique_id=927097077]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre 2 — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("4_yg0am")
+disparo_volume_db = -10.0
+impacto = ExtResource("6_isk6y")
+impacto_volume_db = -12.0
+
+[node name="InfernalMeleeBase" type="Node" parent="Torres" unique_id=200100081]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/InfernalMeleeBase" unique_id=200100082]
+script = ExtResource("1_tower_level_audio")
+descricao = "Altar do Demônio (Torre_Infernal_MeleeBase / torre neutra) — Nível 1. Conjuração ao mirar a maldição, explosão de fogo no golpe."
+disparo = ExtResource("at_zarak_disparo")
+disparo_volume_db = -60.0
+impacto = ExtResource("at_zarak_hit")
+impacto_volume_db = -16.0
+
+[node name="Nivel2" type="Node" parent="Torres/InfernalMeleeBase" unique_id=200100083]
+script = ExtResource("1_tower_level_audio")
+descricao = "Altar do Demônio (Torre_Infernal_MeleeBase / torre neutra) — Nível 2. Conjuração ao mirar a maldição, explosão de fogo no golpe."
+disparo_volume_db = -11.0
+impacto = ExtResource("at_zarak_hit")
+impacto_volume_db = -16.0
+
+[node name="Nivel3" type="Node" parent="Torres/InfernalMeleeBase" unique_id=200100084]
+script = ExtResource("1_tower_level_audio")
+descricao = "Altar do Demônio (Torre_Infernal_MeleeBase / torre neutra) — Nível 3. Conjuração ao mirar a maldição, explosão de fogo no golpe."
+disparo_volume_db = -10.0
+impacto = ExtResource("at_zarak_hit")
+impacto_volume_db = -15.0
+
+[node name="InfernalAlcance" type="Node" parent="Torres" unique_id=200100091]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/InfernalAlcance" unique_id=200100092]
+script = ExtResource("1_tower_level_audio")
+descricao = "Diabrete (Torre_Infernal_Alcance) — Nível 1. Sopro de dragão em cone ao disparar, estouro de fogo quando o sopro atinge a área."
+disparo_volume_db = -26.0
+impacto = ExtResource("9_h4ghx")
+impacto_volume_db = -29.0
+
+[node name="Nivel2" type="Node" parent="Torres/InfernalAlcance" unique_id=200100093]
+script = ExtResource("1_tower_level_audio")
+descricao = "Diabrete (Torre_Infernal_Alcance) — Nível 2. Sopro de dragão em cone ao disparar, estouro de fogo quando o sopro atinge a área."
+disparo_volume_db = -26.0
+impacto = ExtResource("9_h4ghx")
+impacto_volume_db = -29.0
+
+[node name="Nivel3" type="Node" parent="Torres/InfernalAlcance" unique_id=200100094]
+script = ExtResource("1_tower_level_audio")
+descricao = "Diabrete (Torre_Infernal_Alcance) — Nível 3. Sopro de dragão em cone ao disparar, estouro de fogo quando o sopro atinge a área."
+disparo_volume_db = -22.0
+impacto = ExtResource("9_h4ghx")
+impacto_volume_db = -29.0
+
+[node name="VampireEspecial" type="Node" parent="Torres" unique_id=200100101]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/VampireEspecial" unique_id=200100102]
+script = ExtResource("1_tower_level_audio")
+descricao = "Olho do Beholder (Torre_Vampire_Especial) — Nível 1. Toca ao abrir o feixe (kamehameha) e a cada tick de dano que acerta o alvo."
+disparo = ExtResource("606_beholder_disparo")
+disparo_volume_db = -18.0
+impacto = ExtResource("607_beholder_impacto")
+impacto_volume_db = -24.0
+
+[node name="Nivel2" type="Node" parent="Torres/VampireEspecial" unique_id=200100103]
+script = ExtResource("1_tower_level_audio")
+descricao = "Olho do Beholder (Torre_Vampire_Especial) — Nível 2. Toca ao abrir o feixe (kamehameha) e a cada tick de dano que acerta o alvo."
+disparo = ExtResource("606_beholder_disparo")
+disparo_volume_db = -18.0
+impacto = ExtResource("607_beholder_impacto")
+impacto_volume_db = -24.0
+
+[node name="Nivel3" type="Node" parent="Torres/VampireEspecial" unique_id=200100104]
+script = ExtResource("1_tower_level_audio")
+descricao = "Olho do Beholder (Torre_Vampire_Especial) — Nível 3. Toca ao abrir o feixe (kamehameha) e a cada tick de dano que acerta o alvo."
+disparo = ExtResource("606_beholder_disparo")
+disparo_volume_db = -18.0
+impacto = ExtResource("607_beholder_impacto")
+impacto_volume_db = -24.0
+
+[node name="InfernalMeleeEspecial" type="Node" parent="Torres" unique_id=200100111]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/InfernalMeleeEspecial" unique_id=200100112]
+script = ExtResource("1_tower_level_audio")
+descricao = "Ossos Amaldiçoados (Torre_Infernal_MeleeEspecial) — Nível 1. Som ao disparar o projétil e ao atingir o alvo."
+disparo = ExtResource("608_bones_disparo")
+disparo_volume_db = -24.0
+impacto = ExtResource("14_k3342")
+impacto_volume_db = -32.0
+
+[node name="Nivel2" type="Node" parent="Torres/InfernalMeleeEspecial" unique_id=200100113]
+script = ExtResource("1_tower_level_audio")
+descricao = "Ossos Amaldiçoados (Torre_Infernal_MeleeEspecial) — Nível 2. Som ao disparar o projétil e ao atingir o alvo."
+disparo = ExtResource("608_bones_disparo")
+disparo_volume_db = -18.0
+impacto = ExtResource("at_gorlas_defesa")
+impacto_volume_db = -14.0
+
+[node name="Nivel3" type="Node" parent="Torres/InfernalMeleeEspecial" unique_id=200100114]
+script = ExtResource("1_tower_level_audio")
+descricao = "Ossos Amaldiçoados (Torre_Infernal_MeleeEspecial) — Nível 3. Som ao disparar o projétil e ao atingir o alvo."
+disparo = ExtResource("608_bones_disparo")
+disparo_volume_db = -18.0
+impacto = ExtResource("at_gorlas_defesa")
+impacto_volume_db = -12.0
+
+[node name="OrcAlcance" type="Node" parent="Torres" unique_id=200100001]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/OrcAlcance" unique_id=200100002]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Alcance — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("at_velara_disparo")
+disparo_volume_db = -16.0
+impacto = ExtResource("8_q75ee")
+impacto_volume_db = -20.0
+
+[node name="Nivel2" type="Node" parent="Torres/OrcAlcance" unique_id=200100003]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Alcance — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("at_velara_disparo")
+disparo_volume_db = -20.0
+impacto = ExtResource("8_q75ee")
+impacto_volume_db = -20.0
+
+[node name="Nivel3" type="Node" parent="Torres/OrcAlcance" unique_id=200100004]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Alcance — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("at_velara_disparo")
+disparo_volume_db = -20.0
+impacto = ExtResource("8_q75ee")
+impacto_volume_db = -20.0
+
+[node name="OrcEspecial" type="Node" parent="Torres" unique_id=200100011]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/OrcEspecial" unique_id=200100012]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Especial — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("at_velara_disparo")
+disparo_volume_db = -16.0
+impacto = ExtResource("8_q75ee")
+impacto_volume_db = -16.0
+
+[node name="Nivel2" type="Node" parent="Torres/OrcEspecial" unique_id=200100013]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Especial — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("at_velara_disparo")
+disparo_volume_db = -16.0
+impacto = ExtResource("8_q75ee")
+impacto_volume_db = -16.0
+
+[node name="Nivel3" type="Node" parent="Torres/OrcEspecial" unique_id=200100014]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Especial — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo_volume_db = -16.0
+impacto = ExtResource("8_q75ee")
+impacto_volume_db = -16.0
+
+[node name="OrcMeleeBase" type="Node" parent="Torres" unique_id=200100021]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/OrcMeleeBase" unique_id=200100022]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Melee Base — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("7_0sn53")
+disparo_volume_db = -10.0
+impacto = ExtResource("8_m2b2p")
+impacto_volume_db = -12.0
+impacto_ricochete = ExtResource("at_gorlas_disparo")
+impacto_ricochete_volume_db = -13.0
+
+[node name="Nivel2" type="Node" parent="Torres/OrcMeleeBase" unique_id=200100023]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Melee Base — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("7_0sn53")
+disparo_volume_db = -10.0
+impacto = ExtResource("8_m2b2p")
+impacto_volume_db = -12.0
+impacto_ricochete = ExtResource("11_nk6g4")
+impacto_ricochete_volume_db = -17.0
+
+[node name="Nivel3" type="Node" parent="Torres/OrcMeleeBase" unique_id=200100024]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Melee Base — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("7_0sn53")
+disparo_volume_db = -10.0
+impacto = ExtResource("8_m2b2p")
+impacto_volume_db = -12.0
+impacto_ricochete = ExtResource("11_nk6g4")
+impacto_ricochete_volume_db = -16.0
+
+[node name="OrcMeleeEspecial" type="Node" parent="Torres" unique_id=200100031]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/OrcMeleeEspecial" unique_id=200100032]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Melee Especial — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("9_x10sl")
+disparo_volume_db = -20.0
+impacto = ExtResource("10_yu25e")
+impacto_volume_db = -20.0
+
+[node name="Nivel2" type="Node" parent="Torres/OrcMeleeEspecial" unique_id=200100033]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Melee Especial — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("9_x10sl")
+disparo_volume_db = -20.0
+impacto = ExtResource("10_yu25e")
+impacto_volume_db = -24.0
+
+[node name="Nivel3" type="Node" parent="Torres/OrcMeleeEspecial" unique_id=200100034]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Orc Melee Especial — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("9_x10sl")
+disparo_volume_db = -20.0
+impacto = ExtResource("10_yu25e")
+impacto_volume_db = -24.0
+
+[node name="VampireAlcance" type="Node" parent="Torres" unique_id=200100041]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/VampireAlcance" unique_id=200100042]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Alcance — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("4_yg0am")
+disparo_volume_db = -14.0
+impacto = ExtResource("6_isk6y")
+impacto_volume_db = -14.0
+abertura = ExtResource("28_rn0rh")
+abertura_volume_db = -20.0
+
+[node name="Nivel2" type="Node" parent="Torres/VampireAlcance" unique_id=200100043]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Alcance — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("4_yg0am")
+disparo_volume_db = -14.0
+impacto = ExtResource("6_isk6y")
+impacto_volume_db = -14.0
+abertura = ExtResource("28_rn0rh")
+abertura_volume_db = -20.0
+
+[node name="Nivel3" type="Node" parent="Torres/VampireAlcance" unique_id=200100044]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Alcance — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("4_yg0am")
+disparo_volume_db = -14.0
+impacto = ExtResource("6_isk6y")
+impacto_volume_db = -14.0
+abertura = ExtResource("28_rn0rh")
+abertura_volume_db = -20.0
+
+[node name="InfernalEspecial" type="Node" parent="Torres" unique_id=200100051]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/InfernalEspecial" unique_id=200100052]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Infernal Especial — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("15_h1obh")
+disparo_volume_db = -18.0
+impacto = ExtResource("23_borkb")
+impacto_volume_db = -18.0
+
+[node name="Nivel2" type="Node" parent="Torres/InfernalEspecial" unique_id=200100053]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Infernal Especial — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("15_h1obh")
+disparo_volume_db = -14.0
+impacto = ExtResource("23_borkb")
+impacto_volume_db = -16.0
+
+[node name="Nivel3" type="Node" parent="Torres/InfernalEspecial" unique_id=200100054]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Infernal Especial — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("15_h1obh")
+disparo_volume_db = -14.0
+impacto = ExtResource("23_borkb")
+impacto_volume_db = -16.0
+
+[node name="VampireMeleeBase" type="Node" parent="Torres" unique_id=200100061]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/VampireMeleeBase" unique_id=200100062]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Melee Base — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("14_q75ee")
+disparo_volume_db = -10.0
+impacto_volume_db = -12.0
+
+[node name="Nivel2" type="Node" parent="Torres/VampireMeleeBase" unique_id=200100063]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Melee Base — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("14_q75ee")
+disparo_volume_db = -10.0
+impacto_volume_db = -12.0
+
+[node name="Nivel3" type="Node" parent="Torres/VampireMeleeBase" unique_id=200100064]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Melee Base — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("14_q75ee")
+disparo_volume_db = -10.0
+impacto_volume_db = -12.0
+
+[node name="VampireMeleeEspecial" type="Node" parent="Torres" unique_id=200100071]
+script = ExtResource("900_audio_group")
+
+[node name="Nivel1" type="Node" parent="Torres/VampireMeleeEspecial" unique_id=200100072]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Melee Especial — Nivel 1. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("36_506vy")
+disparo_volume_db = -18.5
+impacto_volume_db = -12.0
+
+[node name="Nivel2" type="Node" parent="Torres/VampireMeleeEspecial" unique_id=200100073]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Melee Especial — Nivel 2. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("36_506vy")
+disparo_volume_db = -10.0
+impacto_volume_db = -12.0
+
+[node name="Nivel3" type="Node" parent="Torres/VampireMeleeEspecial" unique_id=200100074]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Vampire Melee Especial — Nivel 3. Som ao disparar o projetil e ao atingir o alvo."
+disparo = ExtResource("36_506vy")
+disparo_volume_db = -18.0
+impacto_volume_db = -12.0
+
+[node name="SlimeMeleeBase" type="Node" parent="Torres" unique_id=200100121]
+script = ExtResource("900_audio_group")
+volume_db = -4.0
+
+[node name="Nivel1" type="Node" parent="Torres/SlimeMeleeBase" unique_id=200100122]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Poca Pegajosa, Nivel 1. Som ao disparar e ao acertar."
+disparo = ExtResource("808_gosma9")
+disparo_volume_db = -22.0
+impacto = ExtResource("805_gosma6")
+impacto_volume_db = -22.0
+
+[node name="Nivel2" type="Node" parent="Torres/SlimeMeleeBase" unique_id=200100123]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Poca Pegajosa, Nivel 2. Som ao disparar e ao acertar."
+disparo = ExtResource("808_gosma9")
+disparo_volume_db = -22.0
+impacto = ExtResource("805_gosma6")
+impacto_volume_db = -22.0
+
+[node name="Nivel3" type="Node" parent="Torres/SlimeMeleeBase" unique_id=200100124]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Poca Pegajosa, Nivel 3. Som ao disparar e ao acertar."
+disparo = ExtResource("808_gosma9")
+disparo_volume_db = -22.0
+impacto = ExtResource("805_gosma6")
+impacto_volume_db = -22.0
+
+[node name="SlimeMeleeEspecial" type="Node" parent="Torres" unique_id=200100125]
+script = ExtResource("900_audio_group")
+volume_db = -4.0
+
+[node name="Nivel1" type="Node" parent="Torres/SlimeMeleeEspecial" unique_id=200100126]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Cuspidor Acido, Nivel 1. Som ao disparar e ao acertar."
+disparo = ExtResource("at_lumali_disparo")
+disparo_volume_db = -22.0
+impacto = ExtResource("806_gosma7")
+impacto_volume_db = -22.0
+
+[node name="Nivel2" type="Node" parent="Torres/SlimeMeleeEspecial" unique_id=200100127]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Cuspidor Acido, Nivel 2. Som ao disparar e ao acertar."
+disparo = ExtResource("at_lumali_disparo")
+disparo_volume_db = -22.0
+impacto = ExtResource("806_gosma7")
+impacto_volume_db = -22.0
+
+[node name="Nivel3" type="Node" parent="Torres/SlimeMeleeEspecial" unique_id=200100128]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Cuspidor Acido, Nivel 3. Som ao disparar e ao acertar."
+disparo = ExtResource("at_lumali_disparo")
+disparo_volume_db = -44.0
+impacto = ExtResource("806_gosma7")
+impacto_volume_db = -17.0
+
+[node name="SlimeAlcance" type="Node" parent="Torres" unique_id=200100129]
+script = ExtResource("900_audio_group")
+volume_db = -4.0
+
+[node name="Nivel1" type="Node" parent="Torres/SlimeAlcance" unique_id=200100130]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Catapulta de Gosma, Nivel 1. Som ao disparar e ao acertar."
+disparo = ExtResource("at_lumali_hit")
+disparo_volume_db = -22.0
+impacto = ExtResource("809_gosma10")
+impacto_volume_db = -22.0
+
+[node name="Nivel2" type="Node" parent="Torres/SlimeAlcance" unique_id=200100131]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Catapulta de Gosma, Nivel 2. Som ao disparar e ao acertar."
+disparo = ExtResource("at_lumali_hit")
+disparo_volume_db = -22.0
+impacto = ExtResource("809_gosma10")
+impacto_volume_db = -22.0
+
+[node name="Nivel3" type="Node" parent="Torres/SlimeAlcance" unique_id=200100132]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Catapulta de Gosma, Nivel 3. Som ao disparar e ao acertar."
+disparo = ExtResource("at_lumali_hit")
+disparo_volume_db = -22.0
+impacto = ExtResource("809_gosma10")
+impacto_volume_db = -22.0
+
+[node name="SlimeEspecial" type="Node" parent="Torres" unique_id=200100133]
+script = ExtResource("900_audio_group")
+volume_db = -4.0
+
+[node name="Nivel1" type="Node" parent="Torres/SlimeEspecial" unique_id=200100134]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Nucleo Gelatinoso, Nivel 1. Som ao disparar e ao acertar."
+disparo = ExtResource("811_nucleo")
+disparo_volume_db = -22.0
+impacto = ExtResource("804_gosma5")
+impacto_volume_db = -22.0
+
+[node name="Nivel2" type="Node" parent="Torres/SlimeEspecial" unique_id=200100135]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Nucleo Gelatinoso, Nivel 2. Som ao disparar e ao acertar."
+disparo = ExtResource("811_nucleo")
+disparo_volume_db = -17.0
+impacto = ExtResource("804_gosma5")
+impacto_volume_db = -17.0
+
+[node name="Nivel3" type="Node" parent="Torres/SlimeEspecial" unique_id=200100136]
+script = ExtResource("1_tower_level_audio")
+descricao = "Torre Slime — Nucleo Gelatinoso, Nivel 3. Som ao disparar e ao acertar."
+disparo = ExtResource("811_nucleo")
+disparo_volume_db = -17.0
+impacto = ExtResource("804_gosma5")
+impacto_volume_db = -17.0
+
+[node name="Herois" type="Node" parent="." unique_id=1108965152]
+script = ExtResource("900_audio_group")
+
+[node name="Comum" type="Node" parent="Herois" unique_id=1681104799]
+script = ExtResource("900_audio_group")
+
+[node name="Passo" type="Node" parent="Herois/Comum" unique_id=705299358]
+script = ExtResource("100_profile")
+descricao = "Passo dos herois no tabuleiro."
+som = ExtResource("106_step")
+volume_db = -26.0
+
+[node name="ImpactoTorre" type="Node" parent="Herois/Comum" unique_id=190000041]
+script = ExtResource("100_profile")
+descricao = "Impacto metalico do golpe do heroi quando atinge uma torre."
+som = ExtResource("39_yv8hx")
+volume_db = -3.0
+
+[node name="Dano" type="Node" parent="Herois/Comum" unique_id=1140252629]
+script = ExtResource("100_profile")
+descricao = "Dano de um heroi ainda sem perfil proprio."
+volume_db = -16.0
+
+[node name="Morte" type="Node" parent="Herois/Comum" unique_id=600198199]
+script = ExtResource("100_profile")
+descricao = "Morte de um heroi ainda sem perfil proprio."
+som = ExtResource("104_human_death")
+volume_db = -16.0
+
+[node name="CancelarZoeira" type="Node" parent="Herois/Comum" unique_id=1541958690]
+script = ExtResource("100_profile")
+descricao = "PROVOCACAO do heroi. Toca 0.35s depois do estalo, e SO quando o ritual cancelado era um FEINT. Quem ri e QUEM BLEFOU, nao quem cancelou. Usado por qualquer heroi que ainda nao tenha voz propria — e a rede de seguranca final: se o slot do heroi estiver vazio, cai aqui."
+som = ExtResource("90_laugh")
+volume_db = -6.0
+
+[node name="Orc" type="Node" parent="Herois" unique_id=57223860]
+script = ExtResource("900_audio_group")
+
+[node name="Dano" type="Node" parent="Herois/Orc" unique_id=1850284118]
+script = ExtResource("100_profile")
+volume_db = -15.0
+
+[node name="Morte" type="Node" parent="Herois/Orc" unique_id=652003357]
+script = ExtResource("100_profile")
+som = ExtResource("104_human_death")
+volume_db = -15.0
+
+[node name="CancelarZoeira" type="Node" parent="Herois/Orc" unique_id=685785332]
+script = ExtResource("100_profile")
+descricao = "PROVOCACAO do heroi. Toca 0.35s depois do estalo, e SO quando o ritual cancelado era um FEINT. Quem ri e QUEM BLEFOU, nao quem cancelou. A gracinha do ORC quando ELE blefa e o inimigo gasta 30 de ouro mordendo a isca. Voz dele: gargalhada bruta, grunhido de deboche."
+som = ExtResource("91_orclaugh")
+volume_db = -6.0
+
+[node name="Vampiro" type="Node" parent="Herois" unique_id=715574337]
+script = ExtResource("900_audio_group")
+
+[node name="Dano" type="Node" parent="Herois/Vampiro" unique_id=1510641621]
+script = ExtResource("100_profile")
+som = ExtResource("103_damage")
+volume_db = -16.0
+
+[node name="Morte" type="Node" parent="Herois/Vampiro" unique_id=1419523713]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = -16.0
+
+[node name="CancelarZoeira" type="Node" parent="Herois/Vampiro" unique_id=430544624]
+script = ExtResource("100_profile")
+descricao = "PROVOCACAO do heroi. Toca 0.35s depois do estalo, e SO quando o ritual cancelado era um FEINT. Quem ri e QUEM BLEFOU, nao quem cancelou. A gracinha do VAMPIRO quando ELE blefa e o inimigo morde a isca. Voz dele: risada baixa, elegante, quase sussurrada - o oposto do Orc."
+som = ExtResource("12_wupwt")
+volume_db = 0.0
+
+[node name="Beholder" type="Node" parent="Herois" unique_id=1222627260]
+script = ExtResource("900_audio_group")
+
+[node name="Dano" type="Node" parent="Herois/Beholder" unique_id=1042293831]
+script = ExtResource("100_profile")
+som = ExtResource("103_damage")
+volume_db = -16.0
+
+[node name="Morte" type="Node" parent="Herois/Beholder" unique_id=1669547647]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = -16.0
+
+[node name="CancelarZoeira" type="Node" parent="Herois/Beholder" unique_id=1020621890]
+script = ExtResource("100_profile")
+descricao = "PROVOCACAO do heroi. Toca 0.35s depois do estalo, e SO quando o ritual cancelado era um FEINT. Quem ri e QUEM BLEFOU, nao quem cancelou. A gracinha do BEHOLDER quando ELE blefa e o inimigo morde a isca."
+volume_db = -6.0
+
+[node name="Espadachim" type="Node" parent="Herois" unique_id=2126454017]
+script = ExtResource("900_audio_group")
+
+[node name="Dano" type="Node" parent="Herois/Espadachim" unique_id=168076486]
+script = ExtResource("100_profile")
+som = ExtResource("103_damage")
+volume_db = -15.0
+
+[node name="Morte" type="Node" parent="Herois/Espadachim" unique_id=626251978]
+script = ExtResource("100_profile")
+som = ExtResource("104_human_death")
+volume_db = -15.0
+
+[node name="CancelarZoeira" type="Node" parent="Herois/Espadachim" unique_id=5498666]
+script = ExtResource("100_profile")
+descricao = "PROVOCACAO do heroi. Toca 0.35s depois do estalo, e SO quando o ritual cancelado era um FEINT. Quem ri e QUEM BLEFOU, nao quem cancelou. A gracinha do ESPADACHIM quando ELE blefa e o inimigo morde a isca."
+volume_db = -6.0
+
+[node name="Tropas" type="Node" parent="." unique_id=1858398032]
+script = ExtResource("900_audio_group")
+volume_db = -10.0
+
+[node name="PolvoraExplosao" type="Node" parent="Tropas" unique_id=300199001]
+script = ExtResource("100_profile")
+descricao = "PÓLVORA — explosão ao morrer."
+som = ExtResource("46_e6v3l")
+volume_db = 6.0
+
+[node name="Comum" type="Node" parent="Tropas" unique_id=1858398100]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Comum" unique_id=1858398101]
+script = ExtResource("100_profile")
+som = ExtResource("12_digtg")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Comum" unique_id=1858398102]
+script = ExtResource("100_profile")
+som = ExtResource("13_ymfr7")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Comum" unique_id=1858398103]
+script = ExtResource("100_profile")
+som = ExtResource("104_human_death")
+volume_db = 0.0
+
+[node name="Esqueleto" type="Node" parent="Tropas" unique_id=1307287660]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="Ataque" type="Node" parent="Tropas/Esqueleto" unique_id=573950799]
+script = ExtResource("100_profile")
+som = ExtResource("12_digtg")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Esqueleto" unique_id=2085770650]
+script = ExtResource("100_profile")
+som = ExtResource("13_ymfr7")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Esqueleto" unique_id=517342698]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = 0.0
+
+[node name="Espadachim" type="Node" parent="Tropas" unique_id=600495380]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="Ataque" type="Node" parent="Tropas/Espadachim" unique_id=15874163]
+script = ExtResource("100_profile")
+som = ExtResource("at_velara_defesa")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Espadachim" unique_id=545487948]
+script = ExtResource("100_profile")
+som = ExtResource("15_fxdbt")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Espadachim" unique_id=966707334]
+script = ExtResource("100_profile")
+som = ExtResource("104_human_death")
+volume_db = 0.0
+
+[node name="Beholder" type="Node" parent="Tropas" unique_id=2118130566]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="Ataque" type="Node" parent="Tropas/Beholder" unique_id=1648056125]
+script = ExtResource("100_profile")
+som = ExtResource("16_qfswg")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Beholder" unique_id=1661277316]
+script = ExtResource("100_profile")
+som = ExtResource("103_damage")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Beholder" unique_id=1919339888]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = 0.0
+
+[node name="Orc" type="Node" parent="Tropas" unique_id=300100001]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="MeleeBase" type="Node" parent="Tropas/Orc" unique_id=300100002]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Orc/MeleeBase" unique_id=300100003]
+script = ExtResource("100_profile")
+som = ExtResource("50_whqp8")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Orc/MeleeBase" unique_id=300100004]
+script = ExtResource("100_profile")
+som = ExtResource("23_borkb")
+volume_db = 4.0
+
+[node name="Morte" type="Node" parent="Tropas/Orc/MeleeBase" unique_id=300100005]
+script = ExtResource("100_profile")
+som = ExtResource("104_human_death")
+volume_db = -4.0
+
+[node name="MeleeEspecial" type="Node" parent="Tropas/Orc" unique_id=300100006]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Orc/MeleeEspecial" unique_id=300100007]
+script = ExtResource("100_profile")
+som = ExtResource("51_esxeb")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Orc/MeleeEspecial" unique_id=300100008]
+script = ExtResource("100_profile")
+som = ExtResource("23_borkb")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Orc/MeleeEspecial" unique_id=300100009]
+script = ExtResource("100_profile")
+som = ExtResource("104_human_death")
+volume_db = 0.0
+
+[node name="Alcance" type="Node" parent="Tropas/Orc" unique_id=300100010]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Orc/Alcance" unique_id=300100011]
+script = ExtResource("100_profile")
+som = ExtResource("8_q75ee")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Orc/Alcance" unique_id=300100012]
+script = ExtResource("100_profile")
+som = ExtResource("14_k3342")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Orc/Alcance" unique_id=300100013]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = -12.5
+
+[node name="Especial" type="Node" parent="Tropas/Orc" unique_id=300100014]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Orc/Especial" unique_id=300100015]
+script = ExtResource("100_profile")
+som = ExtResource("23_v8tbh")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Orc/Especial" unique_id=300100016]
+script = ExtResource("100_profile")
+som = ExtResource("7_0sn53")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Orc/Especial" unique_id=300100017]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = -6.0
+
+[node name="SlamGama" type="Node" parent="Tropas/Orc/Especial" unique_id=300100037]
+script = ExtResource("100_profile")
+descricao = "Gnoll de Pedra — Onda Gama (slam em área). Toca no golpe, ver ts._resolve_splash_impact em troop_abilities.gd."
+som = ExtResource("at_gorlas_hit")
+volume_db = -16.0
+
+[node name="PedregulhoArremesso" type="Node" parent="Tropas/Orc/Especial" unique_id=300100038]
+script = ExtResource("100_profile")
+descricao = "Gnoll de Pedra — arremesso de pedregulho por cima. Toca no arremesso, ver ts._resolve_boulder_throw_impact em troop_abilities.gd."
+som = ExtResource("36_506vy")
+
+[node name="PedregulhoImpacto" type="Node" parent="Tropas/Orc/Especial" unique_id=300100039]
+script = ExtResource("100_profile")
+descricao = "Gnoll de Pedra — pedregulho pousando. Toca no POUSO (não no arremesso, esse é o PedregulhoArremesso acima), ver ts._land_boulder_throw em troop_abilities.gd. Slot vazio até arrastar um som aqui."
+som = ExtResource("37_g2exm")
+volume_db = -20.0
+
+[node name="Vampire" type="Node" parent="Tropas" unique_id=300100018]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="MeleeBase" type="Node" parent="Tropas/Vampire" unique_id=300100019]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Vampire/MeleeBase" unique_id=300100020]
+script = ExtResource("100_profile")
+som = ExtResource("23_v8tbh")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Vampire/MeleeBase" unique_id=300100021]
+script = ExtResource("100_profile")
+som = ExtResource("402_hit6")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Vampire/MeleeBase" unique_id=300100022]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = 0.0
+
+[node name="MeleeEspecial" type="Node" parent="Tropas/Vampire" unique_id=300100023]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Vampire/MeleeEspecial" unique_id=300100024]
+script = ExtResource("100_profile")
+som = ExtResource("23_v8tbh")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Vampire/MeleeEspecial" unique_id=300100025]
+script = ExtResource("100_profile")
+som = ExtResource("at_velara_hit")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Vampire/MeleeEspecial" unique_id=300100026]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = 0.0
+
+[node name="Alcance" type="Node" parent="Tropas/Vampire" unique_id=300100027]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Vampire/Alcance" unique_id=300100028]
+script = ExtResource("100_profile")
+som = ExtResource("at_velara_defesa")
+volume_db = 3.0
+
+[node name="Dano" type="Node" parent="Tropas/Vampire/Alcance" unique_id=300100029]
+script = ExtResource("100_profile")
+som = ExtResource("402_hit6")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Vampire/Alcance" unique_id=300100030]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = 0.0
+
+[node name="Especial" type="Node" parent="Tropas/Vampire" unique_id=300100031]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Vampire/Especial" unique_id=300100032]
+script = ExtResource("100_profile")
+som = ExtResource("51_e1bo2")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Vampire/Especial" unique_id=300100033]
+script = ExtResource("100_profile")
+som = ExtResource("33_h1obh")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Vampire/Especial" unique_id=300100034]
+script = ExtResource("100_profile")
+som = ExtResource("105_alien_death")
+volume_db = 0.0
+
+[node name="MissilArcano" type="Node" parent="Tropas/Vampire/Especial" unique_id=300100035]
+script = ExtResource("100_profile")
+descricao = "Lich — Míssil Arcano. Toca no golpe (5º frame do swing, ver LICH_MISSILE_SHOT_COUNT em troop_abilities.gd)."
+som = ExtResource("at_zarak_hit")
+volume_db = -17.0
+
+[node name="MissilArcano_Impacto" type="Node" parent="Tropas/Vampire/Especial" unique_id=1325465692]
+script = ExtResource("100_profile")
+descricao = "Lich — Míssil Arcano, IMPACTO. Toca quando o projétil chega no alvo (ver _apply_lich_knockback em troop_abilities.gd), separado do som de saída acima."
+som = ExtResource("at_gorlas_disparo")
+volume_db = -16.0
+
+[node name="Grimorio" type="Node" parent="Tropas/Vampire/Especial" unique_id=300100036]
+script = ExtResource("100_profile")
+descricao = "Lich — Grimório (pentagrama/mesa/livros). Toca no golpe (5º frame do swing, ver _fire_lich_book_spell em troop_abilities.gd)."
+som = ExtResource("39_ymh86")
+volume_db = -8.0
+
+[node name="Grimorio_Impacto" type="Node" parent="Tropas/Vampire/Especial" unique_id=300100040]
+script = ExtResource("100_profile")
+descricao = "Lich — Grimório, IMPACTO. Toca quando o livro chega no alvo (ver _launch_lich_book_projectile em arcane_feint_match.gd), separado do som de saída acima."
+som = ExtResource("41_jft8i")
+
+[node name="Infernal" type="Node" parent="Tropas" unique_id=300100041]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="Alcance" type="Node" parent="Tropas/Infernal" unique_id=300100042]
+script = ExtResource("900_audio_group")
+
+[node name="Rojao" type="Node" parent="Tropas/Infernal/Alcance" unique_id=300100043]
+script = ExtResource("100_profile")
+descricao = "Diabrete — rojão (níveis 1/2) e ataque voador (nível 3). Toca no DISPARO (ver AudioManager.play_imp_rojao_shot, chamado em TroopCombat._fire_ranged_shot_now)."
+som = ExtResource("at_zarak_disparo")
+volume_db = -18.0
+
+[node name="Rojao_Impacto" type="Node" parent="Tropas/Infernal/Alcance" unique_id=300100044]
+script = ExtResource("100_profile")
+descricao = "Diabrete — explosão do rojão/ataque voador. Toca no POUSO (não no disparo, esse é o Rojao acima) — ver AudioManager.play_imp_rojao_impact, chamado de dentro do próprio projétil (projectile_imp_rojao.gd/projectile_infernal_especial.gd) no instante em que ele chega."
+som = ExtResource("at_zarak_hit")
+volume_db = -20.0
+
+[node name="Slime" type="Node" parent="Tropas" unique_id=300100060]
+script = ExtResource("900_audio_group")
+volume_db = -11.0
+
+[node name="MeleeBase" type="Node" parent="Tropas/Slime" unique_id=300100061]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Slime/MeleeBase" unique_id=300100062]
+script = ExtResource("100_profile")
+descricao = "Slime Padrao (Divisao) — golpe."
+som = ExtResource("800_gosma1")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Slime/MeleeBase" unique_id=300100063]
+script = ExtResource("100_profile")
+descricao = "Slime Padrao (Divisao) — ao levar dano."
+som = ExtResource("801_gosma2")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Slime/MeleeBase" unique_id=300100064]
+script = ExtResource("100_profile")
+descricao = "Slime Padrao (Divisao) — ao morrer."
+som = ExtResource("at_lumali_defesa")
+volume_db = 0.0
+
+[node name="MeleeEspecial" type="Node" parent="Tropas/Slime" unique_id=300100065]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Slime/MeleeEspecial" unique_id=300100066]
+script = ExtResource("100_profile")
+descricao = "Slime Elite (acido) — golpe."
+som = ExtResource("803_gosma4")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Slime/MeleeEspecial" unique_id=300100067]
+script = ExtResource("100_profile")
+descricao = "Slime Elite (acido) — ao levar dano."
+som = ExtResource("801_gosma2")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Slime/MeleeEspecial" unique_id=300100068]
+script = ExtResource("100_profile")
+descricao = "Slime Elite (acido) — ao morrer."
+som = ExtResource("at_lumali_defesa")
+volume_db = 0.0
+
+[node name="Alcance" type="Node" parent="Tropas/Slime" unique_id=300100069]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Slime/Alcance" unique_id=300100070]
+script = ExtResource("100_profile")
+descricao = "Slime a Distancia (cusparada) — golpe."
+som = ExtResource("805_gosma6")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Slime/Alcance" unique_id=300100071]
+script = ExtResource("100_profile")
+descricao = "Slime a Distancia (cusparada) — ao levar dano."
+som = ExtResource("801_gosma2")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Slime/Alcance" unique_id=300100072]
+script = ExtResource("100_profile")
+descricao = "Slime a Distancia (cusparada) — ao morrer."
+som = ExtResource("at_lumali_defesa")
+volume_db = 0.0
+
+[node name="Especial" type="Node" parent="Tropas/Slime" unique_id=300100073]
+script = ExtResource("900_audio_group")
+
+[node name="Ataque" type="Node" parent="Tropas/Slime/Especial" unique_id=300100074]
+script = ExtResource("100_profile")
+descricao = "Slime Chefe (devora) — golpe."
+som = ExtResource("809_gosma10")
+volume_db = 0.0
+
+[node name="Dano" type="Node" parent="Tropas/Slime/Especial" unique_id=300100075]
+script = ExtResource("100_profile")
+descricao = "Slime Chefe (devora) — ao levar dano."
+som = ExtResource("808_gosma9")
+volume_db = 0.0
+
+[node name="Morte" type="Node" parent="Tropas/Slime/Especial" unique_id=300100076]
+script = ExtResource("100_profile")
+descricao = "Slime Chefe (devora) — ao morrer."
+som = ExtResource("at_lumali_defesa")
+volume_db = 0.0
+
+[node name="Succao" type="Node" parent="Tropas/Slime/Especial" unique_id=460410612]
+script = ExtResource("100_profile")
+descricao = "Slime Chefe — SUCÇÃO (skill 2). Toca quando a boca abre e o ar começa a ser puxado, uma vez por sucção (ver SlimeBossSuction._begin). Som separado do Ataque acima de propósito: o Ataque é a Ninhada, o arremesso de slimezinha que sai no ritmo normal; este é o evento raro dele. Placeholder de gosma até ter um chupão gravado."
+som = ExtResource("65_ytix7")
+volume_db = -10.0
+
+[node name="Cuspe" type="Node" parent="Tropas/Slime/Especial" unique_id=1791374533]
+script = ExtResource("100_profile")
+descricao = "Slime Chefe — o CUSPE que fecha a sucção. Toca uma vez por corpo cuspido (ver SlimeBossSuction._spit_one), então sai 1 a 3 vezes seguidas conforme o nível. Separado da Succao pelo mesmo motivo do Míssil Arcano do Lich: entrada e saída são dois instantes. Placeholder de gosma."
+som = ExtResource("66_8f7se")
+volume_db = -13.0
+
+[node name="UI" type="Node" parent="." unique_id=933431930]
+script = ExtResource("900_audio_group")
+
+[node name="Clique" type="Node" parent="UI" unique_id=1291364424]
+script = ExtResource("100_profile")
+som = ExtResource("14_exrf6")
+volume_db = -6.0
+
+[node name="Selecionar" type="Node" parent="UI" unique_id=1384842175]
+script = ExtResource("100_profile")
+som = ExtResource("15_hhuud")
+volume_db = -6.0
+
+[node name="Hover" type="Node" parent="UI" unique_id=489186053]
+script = ExtResource("100_profile")
+descricao = "Cursor entrou em um botao. Toca uma vez por entrada do mouse."
+som = ExtResource("16_p71v7")
+volume_db = -6.0
+
+[node name="Sucesso" type="Node" parent="UI" unique_id=1973996136]
+script = ExtResource("100_profile")
+som = ExtResource("14_exrf6")
+volume_db = -6.0
+
+[node name="EntrouJogador" type="Node" parent="UI" unique_id=1973996140]
+script = ExtResource("100_profile")
+descricao = "SALA DE AMIGO: alguem entrou na sala (lobby_screen._on_peer_joined no host, _on_connected_to_host no convidado). Som proprio pra trocar depois; por ora e o mesmo do Sucesso."
+som = ExtResource("14_exrf6")
+volume_db = -6.0
+
+[node name="Cutucar" type="Node" parent="UI" unique_id=1973996141]
+script = ExtResource("100_profile")
+descricao = "SALA DE AMIGO: o outro jogador tocou no seu heroi e te CUTUCOU (lobby/room_nudge.gd). Por ora e o mesmo do Selecionar; troque aqui."
+som = ExtResource("15_hhuud")
+volume_db = -4.0
+
+[node name="Moeda" type="Node" parent="UI" unique_id=1973996201]
+script = ExtResource("100_profile")
+descricao = "TILINTAR DE MOEDAS do caca-niquel do ouro (ver scripts/heroes/gold_reel.gd). Toca quando o numero de ouro da plaquinha do heroi GIRA pra cima - caucao de blefe voltando, mordida sendo paga pra voce, renda entrando de uma vez. E o par sonoro do rolo: sem ele o numero girava mudo e o jogador so percebia a mudanca se estivesse olhando pra placa naquele instante."
+som = ExtResource("79_4a4pd")
+volume_db = -22.0
+
+[node name="MoedaPerda" type="Node" parent="UI" unique_id=1973996202]
+script = ExtResource("100_profile")
+descricao = "O MESMO rolo do UI/Moeda, mas quando o numero gira pra BAIXO (blefe mordido sendo cobrado, ritual cancelado, caucao saindo). Som proprio e nao o mesmo com pitch mudado: perder dinheiro e a informacao mais cara da cena e merece um timbre que o ouvido separe do ganho sem precisar olhar."
+som = ExtResource("71_lqesv")
+volume_db = -22.0
+
+[node name="Erro" type="Node" parent="UI" unique_id=1245608395]
+script = ExtResource("100_profile")
+som = ExtResource("17_digtg")
+volume_db = -6.0
+
+[node name="TimeStop" type="Node" parent="UI" unique_id=900190001]
+script = ExtResource("100_profile")
+descricao = "O time-stop de verdade (res://audio/Tempo_Stop.mp3) — usado nas transições de trilha que precisam de um 'o tempo parou' de verdade: hino tomando a trilha (HeroAnthemSystem.claim) e o grito do Ultimate por cima da música (HeroUltimateSystem._begin)."
+som = ExtResource("9001_timestop")
+volume_db = 0.0
+
+[node name="Reliquia" type="Node" parent="UI" unique_id=193785220]
+script = ExtResource("100_profile")
+descricao = "A RELIQUIA acende no mapa (map_event_system._announce_prize). Som proprio, separado do Sucesso generico, pra o ouvido distinguir 'reliquia apareceu' de qualquer outra confirmacao do jogo. Toca junto com o congelamento dramatico, entao pode ser mais chamativo/magico que os outros da familia UI."
+som = ExtResource("92_reliquia")
+volume_db = -4.0
+
+[node name="CelulaEnergia" type="Node" parent="UI" unique_id=193785222]
+script = ExtResource("100_profile")
+descricao = "A CELULA DE ATRIBUTO acende no mapa (map_event_system._announce_prize, GAME_DESIGN.md §9.2.1) - pedido do usuario 2026-08-28: som proprio pra diferenciar da RELIQUIA comum (ouro/torre/wave), mesmo sino da familia (bell_02, a Reliquia usa bell_03) mas timbre diferente pro ouvido distinguir os dois eventos sem olhar a tela."
+som = ExtResource("94_celulaenergia")
+volume_db = -4.0
+
+[node name="LeilaoInicio" type="Node" parent="UI" unique_id=193785221]
+script = ExtResource("100_profile")
+descricao = "DISPUTA PELA TORRE comeca (ritual_system._start_capture_contest_if_needed): os dois lados miraram a mesma celula na mesma batida. Toca junto com o alerta 'DISPUTA PELA TORRE!'."
+som = ExtResource("93_leilaoinicio")
+volume_db = -8.0
+
+[node name="LeilaoVencido" type="Node" parent="UI" unique_id=582264662]
+script = ExtResource("100_profile")
+descricao = "O AZUL (jogador local) venceu a disputa de lances (ritual_system._resolve_capture_contest, branch blue_contest_bid > red_contest_bid)."
+som = ExtResource("62_e1bo2")
+
+[node name="LeilaoPerdido" type="Node" parent="UI" unique_id=193785223]
+script = ExtResource("100_profile")
+descricao = "O VERMELHO venceu a disputa de lances, ou seja o jogador local perdeu (ritual_system._resolve_capture_contest, branch red_contest_bid > blue_contest_bid)."
+som = ExtResource("95_leilaoperdido")
+
+[node name="VirouBatida" type="Node" parent="UI" unique_id=801252848]
+script = ExtResource("100_profile")
+som = ExtResource("31_yu25e")
+volume_db = -6.0
+
+[node name="CancelarPuxao" type="Node" parent="UI" unique_id=496882768]
+script = ExtResource("100_profile")
+descricao = "INTERROMPER, tempo 1 de 4 (0.0s): o \"puxao\". Grave descendo, tipo o mundo sugando o ar, no instante em que a camera lenta comeca. E ele que vende a desaceleracao - sem som, imagem desacelerando parece travamento do jogo."
+som = ExtResource("9001_timestop")
+volume_db = 6.0
+
+[node name="CancelarZumbido" type="Node" parent="UI" unique_id=821416284]
+script = ExtResource("100_profile")
+descricao = "INTERROMPER, tempo 2 de 4 (0.3s): o zumbido da barra condenada. Som continuo SUBINDO enquanto o heroi golpeia e a barra treme. E cortado 60ms antes do impacto, de proposito: o silencio dobra o tamanho do estalo. Use um som longo (>0.5s), ele e interrompido na hora certa."
+volume_db = -8.0
+
+[node name="CancelarEstalo" type="Node" parent="UI" unique_id=134462331]
+script = ExtResource("100_profile")
+descricao = "INTERROMPER, tempo 3 de 4 (0.7s): o ESTALO. Vidro/cristal quebrando com um golpe grave por baixo. Deve ser o som mais alto da partida - mais alto que tiro de torre. E o climax de uma acao-nucleo, pode ser quase desconfortavel."
+som = ExtResource("24_wupwt")
+
+[node name="CancelarMoedas" type="Node" parent="UI" unique_id=1869274523]
+script = ExtResource("100_profile")
+descricao = "INTERROMPER, tempo 4 de 4 (1.5s): as moedas do preco (-30 OURO). Tilintar curto e leve. Discreto de proposito: e a nota de rodape, nao pode competir com o estalo."
+volume_db = -10.0
+
+[node name="ConquistaEvento" type="Node" parent="UI" unique_id=193785224]
+script = ExtResource("100_profile")
+descricao = "CONQUISTA DE EVENTO (2026-09-05): o heroi vencedor chega na celula (reliquia/blackout/celula de energia), o mundo congela ~2s e ele faz a pose de vitoria (ver scripts/events/event_grab.gd/begin). Este e o som desse instante - toca uma vez, junto com o congelamento. Placeholder = fanfare2 do pack Juhani Junkala; troque por um clipe proprio no Inspector."
+som = ExtResource("79_4a4pd")
+
+[node name="CastarInicio" type="Node" parent="UI" unique_id=1075930412]
+script = ExtResource("100_profile")
+descricao = "Som de 'castando', em LOOP enquanto o ritual esta ativo (construir/capturar/evoluir/profanar, feints inclusos). Toca sozinho a cada vez que game.blue_project/red_project deixa de estar vazio (ver ritual_system._sync_cast_loop_audio) e corta no frame em que o ritual some, seja por concluir, ser INTERROMPIDO, ser desistido ou perder disputa. Slot vazio: sem som ainda, arraste um arquivo em 'som' no Inspector. Prefira um clipe curto (<1s) que costure bem em loop, tipo um zumbido/pulso magico continuo."
+som = ExtResource("67_e1bo2")
+volume_db = -22.0
+
+[node name="TorreConcluida" type="Node" parent="UI" unique_id=1620884157]
+script = ExtResource("100_profile")
+descricao = "Toca quando uma TORRE NOVA termina de ser construida (ritual_system._complete_project, so no branch project.type == \"tower\"). Separado do Sucesso generico (que continua valendo pra captura/evolucao/profanacao) porque construir uma torre do zero merece um som com mais peso. Slot vazio: sem som ainda, arraste um arquivo em 'som' no Inspector."
+som = ExtResource("62_i0ulg")
+volume_db = -21.0
+
+[node name="NucleoAcerto" type="Node" parent="UI" unique_id=193785225]
+script = ExtResource("100_profile")
+descricao = "NUCLEO INIMIGO ATINGIDO - do PONTO DE VISTA do jogador local: a tropa DELE chegou no nucleo do adversario e tirou vida (ver game._pulse_core, chamado no host por troop_movement e no cliente pela queda de blue_core/red_core no retrato). O par NucleoDano toca o outro lado. So toca quando o jogador local causou o dano - no solo/vs-IA e sempre o nucleo vermelho; no online cada lado ouve a propria perspectiva. Deve soar POSITIVO/impactante (acerto). Slot vazio: arraste um arquivo em 'som' no Inspector."
+som = ExtResource("82_n7kw6")
+volume_db = -9.0
+
+[node name="NucleoDano" type="Node" parent="UI" unique_id=193785226]
+script = ExtResource("100_profile")
+descricao = "MEU NUCLEO ATINGIDO - do PONTO DE VISTA do jogador local: uma tropa inimiga chegou no nucleo DELE e tirou vida (par de NucleoAcerto, ver game._pulse_core). Deve soar de ALERTA/ameaca - e o aviso auditivo de 'estou tomando'. No solo/vs-IA e sempre o nucleo azul; no online cada lado ouve a propria perspectiva. Slot vazio: arraste um arquivo em 'som' no Inspector."
+som = ExtResource("83_lqesv")
+volume_db = -15.0
+
+[node name="TurnoZero" type="Node" parent="." unique_id=900000100]
+script = ExtResource("900_audio_group")
+
+[node name="Tambor" type="Node" parent="TurnoZero" unique_id=900000103]
+script = ExtResource("100_profile")
+descricao = "O TAMBOR entre o nome de um heroi e o do outro, na tela de heroi vs heroi - e a MESMA batida que faz o 'VS' cair na tela (ver TurnZeroSystem._drive_hero_intros e _vs_intro). QUANDO ele toca se ajusta em res://tuning/turn_zero_tuning.tres (hero_drum_seconds); QUANTO ele toca e aqui. Mesmo arquivo do UI/LeilaoInicio, de proposito - a disputa por torre usa o mesmo taiko, entao o ouvido ja associa esse som a 'vai comecar briga'."
+som = ExtResource("93_leilaoinicio")
+volume_db = -14.0
+
+[node name="Tique" type="Node" parent="TurnoZero" unique_id=900000101]
+script = ExtResource("100_profile")
+descricao = "TIQUE do sorteio: toca UMA vez a cada nome de evento que passa pelo letreiro enquanto o bau sorteia (ver TurnZeroSystem._drive_draw). Como o letreiro vai desacelerando, os tiques rareiam sozinhos - esse espacamento crescente e o que faz o ouvido sentir a roleta freando, sem nenhuma logica de audio a mais. Tem que ser CURTO (<0.15s) e discreto: chegam a tocar 7 por segundo no comeco, entao qualquer cauda vira zumbido."
+som = ExtResource("9010_sorteio_tique")
+volume_db = -16.0
+
+[node name="Parada" type="Node" parent="TurnoZero" unique_id=900000102]
+script = ExtResource("100_profile")
+descricao = "O bau PAROU no evento sorteado (TurnZeroSystem._settle) - a chegada dos tiques acima, entao pede peso e brilho: e o tilintar do bau enchendo de ouro. Substituiu o 'Clique' generico que fazia esse papel; fechar o sorteio com o mesmo som de apertar botao nao dava climax nenhum."
+som = ExtResource("9011_sorteio_parada")
+
+[node name="Falas" type="Node" parent="." unique_id=900000001]
+script = ExtResource("900_audio_group")
+
+[node name="Orc" type="Node" parent="Falas" unique_id=900000010]
+script = ExtResource("900_audio_group")
+
+[node name="Construcao" type="Node" parent="Falas/Orc" unique_id=900000011]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao construir uma torre nova."
+som = ExtResource("720_o_construcao")
+som_en = ExtResource("en_orc_construcao")
+volume_db = -4.0
+
+[node name="Upgrade" type="Node" parent="Falas/Orc" unique_id=900000012]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao fazer upgrade de uma torre."
+som = ExtResource("721_o_upgrade")
+som_en = ExtResource("en_orc_upgrade")
+volume_db = -4.0
+
+[node name="Captura" type="Node" parent="Falas/Orc" unique_id=900000013]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao capturar uma torre/celula."
+som = ExtResource("722_o_captura")
+som_en = ExtResource("en_orc_captura")
+volume_db = -4.0
+
+[node name="Cancelar" type="Node" parent="Falas/Orc" unique_id=900000014]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao interromper (INTERROMPER) um ritual inimigo."
+som = ExtResource("723_o_interromper")
+som_en = ExtResource("en_orc_cancelar")
+volume_db = -4.0
+
+[node name="Feint" type="Node" parent="Falas/Orc" unique_id=900000015]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC quando ELE blefa e o feint da certo (sem gravacao propria ainda — reaproveita a gargalhada de Herois/Orc/CancelarZoeira, aprovado pelo usuario 2026-08-28)."
+som = ExtResource("91_orclaugh")
+som_en = ExtResource("en_orc_feint")
+volume_db = -4.0
+
+[node name="Leilao" type="Node" parent="Falas/Orc" unique_id=900000016]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao vencer um leilao/disputa por torre."
+som = ExtResource("724_o_leilao")
+som_en = ExtResource("en_orc_leilao")
+volume_db = -4.0
+
+[node name="Reliquia" type="Node" parent="Falas/Orc" unique_id=900000017]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao ganhar a reliquia do evento de mapa."
+som = ExtResource("725_o_reliquia")
+som_en = ExtResource("en_orc_reliquia")
+volume_db = -4.0
+
+[node name="Celula" type="Node" parent="Falas/Orc" unique_id=900000018]
+script = ExtResource("100_profile")
+descricao = "Fala do ORC ao ganhar uma celula de energia/atributo."
+som = ExtResource("726_o_celula")
+som_en = ExtResource("en_orc_celula")
+volume_db = -4.0
+
+[node name="Nome" type="Node" parent="Falas/Orc" unique_id=900000019]
+script = ExtResource("100_profile")
+descricao = "NOME DO HEROI, gritado na abertura da partida (tela de heroi vs heroi). Ver TurnZeroSystem._drive_hero_intros."
+som = ExtResource("9102_nome_gorlas")
+volume_db = -13.0
+
+[node name="Vampiro" type="Node" parent="Falas" unique_id=900000020]
+script = ExtResource("900_audio_group")
+volume_db = 2.0
+
+[node name="Construcao" type="Node" parent="Falas/Vampiro" unique_id=900000021]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao construir uma torre nova."
+som = ExtResource("710_v_construcao")
+som_en = ExtResource("en_vampiro_construcao")
+volume_db = -4.0
+
+[node name="Upgrade" type="Node" parent="Falas/Vampiro" unique_id=900000022]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao fazer upgrade de uma torre."
+som = ExtResource("711_v_upgrade")
+som_en = ExtResource("en_vampiro_upgrade")
+volume_db = -4.0
+
+[node name="Captura" type="Node" parent="Falas/Vampiro" unique_id=900000023]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao capturar uma torre/celula."
+som = ExtResource("712_v_captura")
+som_en = ExtResource("en_vampiro_captura")
+volume_db = -4.0
+
+[node name="Cancelar" type="Node" parent="Falas/Vampiro" unique_id=900000024]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao interromper (INTERROMPER) um ritual inimigo."
+som = ExtResource("713_v_interromper")
+som_en = ExtResource("en_vampiro_cancelar")
+volume_db = -4.0
+
+[node name="Feint" type="Node" parent="Falas/Vampiro" unique_id=900000025]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO quando ELE blefa e o feint da certo (sem gravacao propria ainda — reaproveita a risada de Herois/Vampiro/CancelarZoeira, aprovado pelo usuario 2026-08-28)."
+som = ExtResource("12_wupwt")
+som_en = ExtResource("en_vampiro_feint")
+volume_db = -4.0
+
+[node name="Leilao" type="Node" parent="Falas/Vampiro" unique_id=900000026]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao vencer um leilao/disputa por torre."
+som = ExtResource("714_v_leilao")
+som_en = ExtResource("en_vampiro_leilao")
+volume_db = -4.0
+
+[node name="Reliquia" type="Node" parent="Falas/Vampiro" unique_id=900000027]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao ganhar a reliquia do evento de mapa."
+som = ExtResource("715_v_reliquia")
+som_en = ExtResource("en_vampiro_reliquia")
+volume_db = -4.0
+
+[node name="Celula" type="Node" parent="Falas/Vampiro" unique_id=900000028]
+script = ExtResource("100_profile")
+descricao = "Fala do VAMPIRO ao ganhar uma celula de energia/atributo."
+som = ExtResource("716_v_celula")
+som_en = ExtResource("en_vampiro_celula")
+volume_db = -4.0
+
+[node name="Nome" type="Node" parent="Falas/Vampiro" unique_id=900000029]
+script = ExtResource("100_profile")
+descricao = "NOME DO HEROI, gritado na abertura da partida (tela de heroi vs heroi). Ver TurnZeroSystem._drive_hero_intros."
+som = ExtResource("9104_nome_velara")
+volume_db = -13.0
+
+[node name="Infernal" type="Node" parent="Falas" unique_id=900000030]
+script = ExtResource("900_audio_group")
+
+[node name="Construcao" type="Node" parent="Falas/Infernal" unique_id=900000031]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao construir uma torre nova."
+som = ExtResource("730_i_construcao")
+som_en = ExtResource("en_infernal_construcao")
+volume_db = -4.0
+
+[node name="Upgrade" type="Node" parent="Falas/Infernal" unique_id=900000032]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao fazer upgrade de uma torre."
+som = ExtResource("731_i_upgrade")
+som_en = ExtResource("en_infernal_upgrade")
+volume_db = -4.0
+
+[node name="Captura" type="Node" parent="Falas/Infernal" unique_id=900000033]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao capturar uma torre/celula."
+som = ExtResource("732_i_captura")
+som_en = ExtResource("en_infernal_captura")
+volume_db = -4.0
+
+[node name="Cancelar" type="Node" parent="Falas/Infernal" unique_id=900000034]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao interromper um ritual inimigo."
+som = ExtResource("733_i_cancelar")
+som_en = ExtResource("en_infernal_cancelar")
+volume_db = -4.0
+
+[node name="Feint" type="Node" parent="Falas/Infernal" unique_id=900000035]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL quando ELE blefa e o feint da certo."
+som = ExtResource("734_i_feint")
+som_en = ExtResource("en_infernal_feint")
+volume_db = -4.0
+
+[node name="Leilao" type="Node" parent="Falas/Infernal" unique_id=900000036]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao vencer um leilao/disputa por torre."
+som = ExtResource("735_i_leilao")
+som_en = ExtResource("en_infernal_leilao")
+volume_db = -4.0
+
+[node name="Reliquia" type="Node" parent="Falas/Infernal" unique_id=900000037]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao ganhar a reliquia do evento de mapa."
+som = ExtResource("736_i_reliquia")
+som_en = ExtResource("en_infernal_reliquia")
+volume_db = -4.0
+
+[node name="Celula" type="Node" parent="Falas/Infernal" unique_id=900000038]
+script = ExtResource("100_profile")
+descricao = "Fala do INFERNAL ao ganhar uma celula de energia/atributo."
+som = ExtResource("737_i_celula")
+som_en = ExtResource("en_infernal_celula")
+volume_db = -4.0
+
+[node name="Nome" type="Node" parent="Falas/Infernal" unique_id=900000039]
+script = ExtResource("100_profile")
+descricao = "NOME DO HEROI, gritado na abertura da partida (tela de heroi vs heroi). Ver TurnZeroSystem._drive_hero_intros."
+som = ExtResource("9101_nome_zarak")
+volume_db = -16.0
+
+[node name="Slime" type="Node" parent="Falas" unique_id=900000040]
+script = ExtResource("900_audio_group")
+
+[node name="Construcao" type="Node" parent="Falas/Slime" unique_id=900000041]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao construir uma torre nova."
+som = ExtResource("740_s_construcao")
+som_en = ExtResource("en_slime_construcao")
+volume_db = -4.0
+
+[node name="Upgrade" type="Node" parent="Falas/Slime" unique_id=900000042]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao fazer upgrade de uma torre."
+som = ExtResource("741_s_upgrade")
+som_en = ExtResource("en_slime_upgrade")
+volume_db = -4.0
+
+[node name="Captura" type="Node" parent="Falas/Slime" unique_id=900000043]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao capturar uma torre/celula."
+som = ExtResource("742_s_captura")
+som_en = ExtResource("en_slime_captura")
+volume_db = -4.0
+
+[node name="Cancelar" type="Node" parent="Falas/Slime" unique_id=900000044]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao interromper um ritual inimigo."
+som = ExtResource("743_s_cancelar")
+som_en = ExtResource("en_slime_cancelar")
+volume_db = -4.0
+
+[node name="Feint" type="Node" parent="Falas/Slime" unique_id=900000045]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME quando ELE blefa e o feint da certo."
+som = ExtResource("744_s_feint")
+som_en = ExtResource("en_slime_feint")
+volume_db = -4.0
+
+[node name="Leilao" type="Node" parent="Falas/Slime" unique_id=900000046]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao vencer um leilao/disputa por torre."
+som = ExtResource("745_s_leilao")
+som_en = ExtResource("en_slime_leilao")
+volume_db = -4.0
+
+[node name="Reliquia" type="Node" parent="Falas/Slime" unique_id=900000047]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao ganhar a reliquia do evento de mapa."
+som = ExtResource("746_s_reliquia")
+som_en = ExtResource("en_slime_reliquia")
+volume_db = -4.0
+
+[node name="Celula" type="Node" parent="Falas/Slime" unique_id=900000048]
+script = ExtResource("100_profile")
+descricao = "Fala do SLIME ao ganhar uma celula de energia/atributo."
+som = ExtResource("747_s_celula")
+som_en = ExtResource("en_slime_celula")
+volume_db = -4.0
+
+[node name="Nome" type="Node" parent="Falas/Slime" unique_id=900000049]
+script = ExtResource("100_profile")
+descricao = "NOME DO HEROI, gritado na abertura da partida (tela de heroi vs heroi). Ver TurnZeroSystem._drive_hero_intros."
+som = ExtResource("9103_nome_lumali")
+volume_db = -16.0
+
+[node name="Beholder" type="Node" parent="Falas" unique_id=900000050]
+script = ExtResource("900_audio_group")
+
+[node name="Construcao" type="Node" parent="Falas/Beholder" unique_id=900000051]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao construir uma torre nova. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Upgrade" type="Node" parent="Falas/Beholder" unique_id=900000052]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao fazer upgrade de uma torre. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Captura" type="Node" parent="Falas/Beholder" unique_id=900000053]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao capturar uma torre/celula. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Cancelar" type="Node" parent="Falas/Beholder" unique_id=900000054]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao interromper um ritual inimigo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Feint" type="Node" parent="Falas/Beholder" unique_id=900000055]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER quando ELE blefa e o feint da certo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Leilao" type="Node" parent="Falas/Beholder" unique_id=900000056]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao vencer um leilao/disputa por torre. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Reliquia" type="Node" parent="Falas/Beholder" unique_id=900000057]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao ganhar a reliquia do evento de mapa. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Celula" type="Node" parent="Falas/Beholder" unique_id=900000058]
+script = ExtResource("100_profile")
+descricao = "Fala do BEHOLDER ao ganhar uma celula de energia/atributo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Espadachim" type="Node" parent="Falas" unique_id=900000060]
+script = ExtResource("900_audio_group")
+
+[node name="Construcao" type="Node" parent="Falas/Espadachim" unique_id=900000061]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao construir uma torre nova. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Upgrade" type="Node" parent="Falas/Espadachim" unique_id=900000062]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao fazer upgrade de uma torre. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Captura" type="Node" parent="Falas/Espadachim" unique_id=900000063]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao capturar uma torre/celula. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Cancelar" type="Node" parent="Falas/Espadachim" unique_id=900000064]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao interromper um ritual inimigo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Feint" type="Node" parent="Falas/Espadachim" unique_id=900000065]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM quando ELE blefa e o feint da certo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Leilao" type="Node" parent="Falas/Espadachim" unique_id=900000066]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao vencer um leilao/disputa por torre. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Reliquia" type="Node" parent="Falas/Espadachim" unique_id=900000067]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao ganhar a reliquia do evento de mapa. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Celula" type="Node" parent="Falas/Espadachim" unique_id=900000068]
+script = ExtResource("100_profile")
+descricao = "Fala do ESPADACHIM ao ganhar uma celula de energia/atributo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="ReinoHumano" type="Node" parent="Falas" unique_id=900000070]
+script = ExtResource("900_audio_group")
+
+[node name="Construcao" type="Node" parent="Falas/ReinoHumano" unique_id=900000071]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao construir uma torre nova. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Upgrade" type="Node" parent="Falas/ReinoHumano" unique_id=900000072]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao fazer upgrade de uma torre. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Captura" type="Node" parent="Falas/ReinoHumano" unique_id=900000073]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao capturar uma torre/celula. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Cancelar" type="Node" parent="Falas/ReinoHumano" unique_id=900000074]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao interromper um ritual inimigo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Feint" type="Node" parent="Falas/ReinoHumano" unique_id=900000075]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO quando ELE blefa e o feint da certo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Leilao" type="Node" parent="Falas/ReinoHumano" unique_id=900000076]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao vencer um leilao/disputa por torre. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Reliquia" type="Node" parent="Falas/ReinoHumano" unique_id=900000077]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao ganhar a reliquia do evento de mapa. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Celula" type="Node" parent="Falas/ReinoHumano" unique_id=900000078]
+script = ExtResource("100_profile")
+descricao = "Fala do REINO HUMANO ao ganhar uma celula de energia/atributo. Slot vazio: sem gravacao ainda."
+volume_db = -8.0
+
+[node name="Vossan" type="Node" parent="Falas" unique_id=900000080]
+script = ExtResource("900_audio_group")
+volume_db = 3.0
+
+[node name="Construcao" type="Node" parent="Falas/Vossan" unique_id=900000081]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN (Religiosos) ao construir uma torre nova."
+som = ExtResource("9201_vossan_construcao")
+som_en = ExtResource("en_vossan_construcao")
+volume_db = -8.0
+
+[node name="Upgrade" type="Node" parent="Falas/Vossan" unique_id=900000082]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN ao fazer upgrade de uma torre."
+som = ExtResource("9202_vossan_upgrade")
+som_en = ExtResource("en_vossan_upgrade")
+volume_db = -8.0
+
+[node name="Captura" type="Node" parent="Falas/Vossan" unique_id=900000083]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN ao capturar uma torre/celula."
+som = ExtResource("9203_vossan_captura")
+som_en = ExtResource("en_vossan_captura")
+volume_db = -8.0
+
+[node name="Cancelar" type="Node" parent="Falas/Vossan" unique_id=900000084]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN ao interromper um ritual inimigo."
+som = ExtResource("9204_vossan_cancelar")
+som_en = ExtResource("en_vossan_cancelar")
+volume_db = -8.0
+
+[node name="Feint" type="Node" parent="Falas/Vossan" unique_id=900000085]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN quando ELE blefa e o feint da certo."
+som = ExtResource("9205_vossan_feint")
+som_en = ExtResource("en_vossan_feint")
+volume_db = -8.0
+
+[node name="Leilao" type="Node" parent="Falas/Vossan" unique_id=900000086]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN ao vencer um leilao/disputa por torre."
+som = ExtResource("9206_vossan_leilao")
+som_en = ExtResource("en_vossan_leilao")
+volume_db = -8.0
+
+[node name="Reliquia" type="Node" parent="Falas/Vossan" unique_id=900000087]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN ao ganhar a reliquia do evento de mapa."
+som = ExtResource("9207_vossan_reliquia")
+som_en = ExtResource("en_vossan_reliquia")
+volume_db = -8.0
+
+[node name="Celula" type="Node" parent="Falas/Vossan" unique_id=900000088]
+script = ExtResource("100_profile")
+descricao = "Fala do VOSSAN ao ganhar uma celula de energia/atributo."
+som = ExtResource("9208_vossan_celula")
+som_en = ExtResource("en_vossan_celula")
+volume_db = -8.0
+
+[node name="Nome" type="Node" parent="Falas/Vossan" unique_id=900000089]
+script = ExtResource("100_profile")
+descricao = "NOME DO HEROI, gritado na abertura da partida (tela de heroi vs heroi). Ver TurnZeroSystem._drive_hero_intros."
+som = ExtResource("9209_vossan_nome")
+volume_db = -9.0
+
+[node name="ATAQUE TORRES" type="Node" parent="." unique_id=1907000000]
+
+[node name="Gorlas" type="Node" parent="ATAQUE TORRES" unique_id=1907000001]
+
+[node name="Disparo" type="Node" parent="ATAQUE TORRES/Gorlas" unique_id=1907000002]
+script = ExtResource("100_profile")
+descricao = "Martelo batendo no chao (Terremoto sai)"
+som = ExtResource("at_gorlas_disparo")
+volume_db = -4.0
+
+[node name="Hit" type="Node" parent="ATAQUE TORRES/Gorlas" unique_id=1907000003]
+script = ExtResource("100_profile")
+descricao = "Onda do Terremoto chegando na torre/escudo"
+som = ExtResource("at_gorlas_hit")
+volume_db = -4.0
+
+[node name="Defesa" type="Node" parent="ATAQUE TORRES/Gorlas" unique_id=1907000004]
+script = ExtResource("100_profile")
+descricao = "Gorlas rebatendo com o escudo"
+som = ExtResource("at_gorlas_defesa")
+volume_db = -4.0
+
+[node name="Velara" type="Node" parent="ATAQUE TORRES" unique_id=1907000005]
+
+[node name="Disparo" type="Node" parent="ATAQUE TORRES/Velara" unique_id=1907000006]
+script = ExtResource("100_profile")
+descricao = "Revoada saindo (morcegos voando)"
+som = ExtResource("at_velara_disparo")
+volume_db = -4.0
+
+[node name="Hit" type="Node" parent="ATAQUE TORRES/Velara" unique_id=1907000007]
+script = ExtResource("100_profile")
+descricao = "Morcegos acertando a torre/escudo"
+som = ExtResource("at_velara_hit")
+volume_db = -4.0
+
+[node name="Defesa" type="Node" parent="ATAQUE TORRES/Velara" unique_id=1907000008]
+script = ExtResource("100_profile")
+descricao = "Velara fechando as asas (casulo)"
+som = ExtResource("at_velara_defesa")
+volume_db = -4.0
+
+[node name="Zarak" type="Node" parent="ATAQUE TORRES" unique_id=1907000009]
+
+[node name="Disparo" type="Node" parent="ATAQUE TORRES/Zarak" unique_id=1907000010]
+script = ExtResource("100_profile")
+descricao = "Corrente em brasa sendo lancada"
+som = ExtResource("at_zarak_disparo")
+volume_db = -4.0
+
+[node name="Hit" type="Node" parent="ATAQUE TORRES/Zarak" unique_id=1907000011]
+script = ExtResource("100_profile")
+descricao = "Corrente em brasa acertando"
+som = ExtResource("at_zarak_hit")
+volume_db = -4.0
+
+[node name="Defesa" type="Node" parent="ATAQUE TORRES/Zarak" unique_id=1907000012]
+script = ExtResource("100_profile")
+descricao = "Zarak jogando a capa com fogo"
+som = ExtResource("at_zarak_defesa")
+volume_db = -4.0
+
+[node name="Lumali" type="Node" parent="ATAQUE TORRES" unique_id=1907000013]
+
+[node name="Disparo" type="Node" parent="ATAQUE TORRES/Lumali" unique_id=1907000014]
+script = ExtResource("100_profile")
+descricao = "Bolhao soltando da boca"
+som = ExtResource("at_lumali_disparo")
+volume_db = -4.0
+
+[node name="Hit" type="Node" parent="ATAQUE TORRES/Lumali" unique_id=1907000015]
+script = ExtResource("100_profile")
+descricao = "Bolhao estourando na torre/escudo"
+som = ExtResource("at_lumali_hit")
+volume_db = -4.0
+
+[node name="Defesa" type="Node" parent="ATAQUE TORRES/Lumali" unique_id=1907000016]
+script = ExtResource("100_profile")
+descricao = "Lumali virando parede de gelatina"
+som = ExtResource("at_lumali_defesa")
+volume_db = -4.0

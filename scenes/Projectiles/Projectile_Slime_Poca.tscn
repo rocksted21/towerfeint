@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cxiifxtsba8bv"]
+
+[ext_resource type="Script" uid="uid://5cjqrq4vg0oa" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://bmfrfty7k42ld" path="res://FX/kenney_particle_pack/dirt_03.png" id="1_borrao"]
+[ext_resource type="Texture2D" uid="uid://cjvlp82q17np4" path="res://FX/kenney_particle_pack/dirt_02.png" id="2_drop"]
+
+[sub_resource type="Gradient" id="Gradient_lckyp"]
+colors = PackedColorArray(0.21960784, 0.52156866, 0.23921569, 1, 0.21960784, 0.52156866, 0.23921569, 0)
+
+[sub_resource type="Gradient" id="Gradient_0hp03"]
+offsets = PackedFloat32Array(0.009433962, 0.9701258)
+colors = PackedColorArray(0.14901961, 0.38039216, 0.16862746, 1, 0.14901961, 0.38039216, 0.16862746, 0)
+
+[node name="ProjectileSlimePoca" type="Node2D" unique_id=1305021711]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.2, 0.48, 0.22, 0.9)
+impact_scale = 1.1
+metadata/travel_wobble_amplitude = 6.0
+metadata/travel_wobble_cycles = 1.0
+
+[node name="Borrao" type="CPUParticles2D" parent="." unique_id=1912417476]
+scale = Vector2(0.5, 0.5)
+amount = 4
+texture = ExtResource("1_borrao")
+lifetime = 0.3
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 16.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_min = 0.06
+scale_amount_max = 0.12
+color = Color(0.22, 0.52, 0.24, 0.9)
+color_ramp = SubResource("Gradient_lckyp")
+
+[node name="Pingos" type="CPUParticles2D" parent="." unique_id=1501282953]
+amount = 6
+texture = ExtResource("2_drop")
+lifetime = 0.45
+direction = Vector2(-1, 0)
+spread = 25.0
+gravity = Vector2(0, 130)
+initial_velocity_min = 15.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.01
+scale_amount_max = 0.03
+color = Color(0.15, 0.38, 0.17, 0.75)
+color_ramp = SubResource("Gradient_0hp03")

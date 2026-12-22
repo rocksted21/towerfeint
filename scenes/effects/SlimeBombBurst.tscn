@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+; BOMBA do Slime Elite nível 1 (melee_especial, ver TroopCombat.
+; _spawn_slime_elite_burst) — "ele é uma bomba que simplesmente se
+; explode". Estouro de UM golpe (script imp_burst.gd, one-shot + sumiço em
+; alpha) no ATACANTE, não no alvo — é ele que explode, não a vítima.
+;
+; Ele NÃO morre disto (comentário do usuário: "não precisamos fazer ele
+; morrer, só voltar mesmo pra animação") — nenhuma lógica de morte mora
+; aqui nem no chamador, é só o estouro; o corpo volta pro ciclo de ataque
+; normal sozinho, igual qualquer outra tropa. Junto com o estouro, a
+; corrosão da elite (ver ACID_STATUS) agora respinga fraco pra quem estiver
+; colado nele — é a bomba fazendo jus ao nome.
+;
+; Fumaça escura + faíscas — deliberadamente mais ESCURO que os estouros do
+; Diabrete (que são o "fogo" do jogo): esta é uma explosão de gosma, não
+; de pólvora — o miolo é esverdeado, não alaranjado puro.
+;
+; ATENÇÃO — comentário em .tscn é ";", NUNCA "##". E CPUParticles2D sem
+; texture no Godot 4 é um quadrado de 1x1 pixel, ou seja, invisível.
+
+[ext_resource type="Script" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bkhnp7s4llrmt" path="res://FX/kenney_particle_pack/muzzle_02.png" id="2_flash"]
+[ext_resource type="Texture2D" uid="uid://br8negvgqiaju" path="res://FX/kenney_particle_pack/smoke_01.png" id="3_fumaca"]
+[ext_resource type="Texture2D" uid="uid://bt3sk58va3htq" path="res://FX/kenney_particle_pack/spark_04.png" id="4_faisca"]
+
+[node name="SlimeBombBurst" type="Node2D"]
+z_index = 1
+script = ExtResource("1_script")
+
+; O clarão do estouro — curto e forte, esverdeado.
+[node name="Flash" type="CPUParticles2D" parent="."]
+amount = 1
+texture = ExtResource("2_flash")
+lifetime = 0.15
+one_shot = true
+explosiveness = 1.0
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 0.0
+scale_amount_min = 0.22
+scale_amount_max = 0.22
+color = Color(0.55, 0.85, 0.4, 0.9)
+
+; Fumaça escura se espalhando — o corpo da explosão.
+[node name="Fumaca" type="CPUParticles2D" parent="."]
+amount = 5
+texture = ExtResource("3_fumaca")
+lifetime = 0.5
+one_shot = true
+explosiveness = 0.95
+spread = 180.0
+gravity = Vector2(0, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 42.0
+scale_amount_min = 0.05
+scale_amount_max = 0.09
+color = Color(0.2, 0.28, 0.18, 0.65)
+
+; Faíscas esverdeadas espalhando pros lados.
+[node name="Faiscas" type="CPUParticles2D" parent="."]
+amount = 6
+texture = ExtResource("4_faisca")
+lifetime = 0.32
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+gravity = Vector2(0, 90)
+initial_velocity_min = 40.0
+initial_velocity_max = 90.0
+scale_amount_min = 0.02
+scale_amount_max = 0.04
+color = Color(0.65, 0.95, 0.5, 0.9)

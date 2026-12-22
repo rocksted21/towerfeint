@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://kl430vf71h5i"]
+
+[ext_resource type="TileSet" uid="uid://b4pdxxupuylyg" path="res://tilesets/DG_Objetos.tres" id="1_lu4gk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=457184920]
+
+[node name="Eskeletos" type="TileMapLayer" parent="." unique_id=591431104]
+position = Vector2(-7.0000005, -2.0000002)
+rotation = -1.4387028
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 15, 0, 0, 0)
+tile_set = ExtResource("1_lu4gk")
+
+[node name="Area2D" type="Area2D" parent="Eskeletos" unique_id=1879991467]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Eskeletos/Area2D" unique_id=1931479279]
+position = Vector2(2, 6.0000005)
+shape = SubResource("CircleShape2D_q1ivv")

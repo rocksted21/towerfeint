@@ -1,0 +1,9 @@
+[gd_resource type="TileSet" format=3 uid="uid://bh5nrngngu5qu"]
+
+[ext_resource type="Texture2D" uid="uid://bvr7lwuev0tqd" path="res://tilesets/mapas/cursed-land-top-down-pixel-art-tileset/PNG/Objects.png" id="1_48p14"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xcqve"]
+texture = ExtResource("1_48p14")
+
+[resource]
+sources/1 = SubResource("TileSetAtlasSource_xcqve")

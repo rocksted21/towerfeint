@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://debjp4dt2dyo6"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://drvdgxsoqrui" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel1/tile_002.png" id="4_t2"]
+[ext_resource type="Texture2D" uid="uid://wb7qvhuwyhxj" path="res://tilesets/torres_recorte/Torre_Orc_Especial_Nivel1/tile_003.png" id="5_t3"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+
+[sub_resource type="Curve2D" id="Curve2D_trilha_dir"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 14, -66, 159, 0, -12, -4, 9, -66, 205, 10, -6, -9, 0, -88, 220, 9, 0, 3, -10, -120, 220, -4, 13, 0, 0, -112, 189)
+}
+point_count = 5
+
+[sub_resource type="Curve2D" id="Curve2D_trilha_esq"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 14, -158, 159, 0, -12, 4, 9, -158, 205, -10, -6, 9, 0, -136, 220, -9, 0, -3, -10, -104, 220, 4, 13, 0, 0, -112, 189)
+}
+point_count = 5
+
+[node name="TorreOrcEspecial" type="Node2D" unique_id=2015405189]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "OrcEspecial"
+
+[node name="trilha_cave_direita" type="Path2D" parent="." unique_id=473084603]
+position = Vector2(112, -197)
+curve = SubResource("Curve2D_trilha_dir")
+
+[node name="trilha_cave_esquerda" type="Path2D" parent="." unique_id=764624357]
+position = Vector2(112, -197)
+curve = SubResource("Curve2D_trilha_esq")
+
+[node name="torre1" type="Node2D" parent="." unique_id=165447355]
+z_index = -1
+position = Vector2(0, -4)
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=1613514457]
+
+[node name="obj_atras2" type="Node2D" parent="torre1/Nivel1" unique_id=1406053468]
+visible = false
+position = Vector2(-32, -32)
+
+[node name="t2" type="Sprite2D" parent="torre1/Nivel1/obj_atras2" unique_id=1151569320]
+position = Vector2(24, -24)
+texture = ExtResource("4_t2")
+centered = false
+
+[node name="cave" type="Node2D" parent="torre1/Nivel1" unique_id=356905833]
+position = Vector2(-32, -32)
+
+[node name="t3" type="Sprite2D" parent="torre1/Nivel1/cave" unique_id=799151981]
+position = Vector2(0, -8)
+texture = ExtResource("5_t3")
+centered = false
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=253702746]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")
+bar_offset_delta = Vector2(0, 8)

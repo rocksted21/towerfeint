@@ -1,0 +1,90 @@
+[gd_scene format=3]
+
+; GRUDADO (status "grudado", exército Slime) — ver slime_goo_effect.gd pro
+; porquê e pra leitura pretendida. Cena pendurada no CORPO da tropa, com
+; z_index -1 decidido por quem pendura (troop_visuals._sync_status_effect).
+;
+; ATENÇÃO — comentário em .tscn é ";", NUNCA "##". E CPUParticles2D sem
+; texture no Godot 4 é um quadrado de 1x1 pixel, ou seja, invisível.
+
+[ext_resource type="Script" path="res://scenes/effects/slime_goo_effect.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bmfrfty7k42ld" path="res://FX/kenney_particle_pack/dirt_03.png" id="2_poca"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="3_bolha"]
+[ext_resource type="Texture2D" uid="uid://clvi1vv3p65gq" path="res://FX/kenney_particle_pack/trace_01.png" id="4_fio"]
+
+; A poça em si: verde de pântano, opaca no meio e sumindo nas bordas. Fica
+; parada (velocidade zero) — é chão molhado, não jato.
+[sub_resource type="Gradient" id="Gradient_poca"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(0.16, 0.42, 0.18, 0.75, 0.22, 0.55, 0.24, 0.55, 0.25, 0.6, 0.26, 0)
+
+; Bolhas: mais claras que a poça pra se destacarem em cima dela.
+[sub_resource type="Gradient" id="Gradient_bolha"]
+offsets = PackedFloat32Array(0, 0.7, 1)
+colors = PackedColorArray(0.45, 0.85, 0.4, 0.8, 0.38, 0.78, 0.35, 0.6, 0.3, 0.7, 0.3, 0)
+
+; Fios escorrendo: o que dá o "pegajoso". Escuros, quase sem brilho.
+[sub_resource type="Gradient" id="Gradient_fio"]
+colors = PackedColorArray(0.2, 0.5, 0.22, 0.7, 0.14, 0.36, 0.15, 0)
+
+[node name="SlimeGooEffect" type="Node2D"]
+script = ExtResource("1_script")
+
+; Chão embaixo dos pés. emission_rect largo e baixo: espalha pros lados,
+; nunca pra cima — é o desenho da poça.
+[node name="Poca" type="CPUParticles2D" parent="."]
+position = Vector2(0, 10)
+amount = 3
+texture = ExtResource("2_poca")
+lifetime = 1.0
+randomness = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(9, 2)
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 0.0
+scale_amount_min = 0.05
+scale_amount_max = 0.09
+color_ramp = SubResource("Gradient_poca")
+
+; Bolhas subindo DOIS pixels e estourando. initial_velocity baixíssimo de
+; propósito: qualquer coisa mais rápida aqui leria como energia/buff em vez
+; de "ele está atolado".
+[node name="Bolhas" type="CPUParticles2D" parent="."]
+position = Vector2(0, 8)
+amount = 4
+texture = ExtResource("3_bolha")
+lifetime = 0.65
+randomness = 0.8
+emission_shape = 3
+emission_rect_extents = Vector2(8, 2)
+direction = Vector2(0, -1)
+spread = 18.0
+gravity = Vector2(0, 14)
+initial_velocity_min = 5.0
+initial_velocity_max = 14.0
+scale_amount_min = 0.012
+scale_amount_max = 0.03
+color_ramp = SubResource("Gradient_bolha")
+
+; Fios pingando do corpo pra poça — nascem na altura da cintura e caem.
+[node name="Fios" type="CPUParticles2D" parent="."]
+position = Vector2(0, 0)
+amount = 2
+texture = ExtResource("4_fio")
+lifetime = 0.75
+randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(7, 4)
+direction = Vector2(0, 1)
+spread = 10.0
+gravity = Vector2(0, 40)
+initial_velocity_min = 2.0
+initial_velocity_max = 8.0
+angle_min = 90.0
+angle_max = 90.0
+scale_amount_min = 0.02
+scale_amount_max = 0.04
+color_ramp = SubResource("Gradient_fio")

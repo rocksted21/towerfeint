@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3 uid="uid://72rifuo2jpi"]
+
+[ext_resource type="Script" uid="uid://dscy4fe450013" path="res://scripts/ui/card_hand/card_hand_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+left_cards = PackedStringArray("attack", "sabotage")
+right_cards = PackedStringArray("ultimate", "skill")
+plate_cards = PackedStringArray()
+site_cards = PackedStringArray("interrupt", "defend")
+top_left_cards = null
+top_right_cards = null

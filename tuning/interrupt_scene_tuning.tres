@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="InterruptSceneTuning" format=3]
+
+[ext_resource type="Script" uid="uid://csxyabb3oiuqx" path="res://scripts/rituals/interrupt_scene_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

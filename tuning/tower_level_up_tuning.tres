@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="TowerLevelUpTuning" format=3 uid="uid://d2jwkp5hpqc8o"]
+
+[ext_resource type="Script" uid="uid://bioldyxbk6xjx" path="res://scripts/towers/tower_level_up_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

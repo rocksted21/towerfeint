@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://csj5kgol0r777"]
+
+[ext_resource type="Texture2D" uid="uid://baehtpmpal4yy" path="res://tilesets/torres_recorte/Torre_Slime_Especial_Nivel3/tile_001.png" id="1"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[node name="Nivel3" type="Node2D" unique_id=706242041]
+
+[node name="Sombra" type="Sprite2D" parent="." unique_id=1618119586]
+position = Vector2(1, -9)
+scale = Vector2(4, 3)
+texture = ExtResource("shadow_tex")
+
+[node name="tile_001" type="Sprite2D" parent="." unique_id=1442318758]
+position = Vector2(-42, -52)
+texture = ExtResource("1")
+centered = false
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=745736644]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

@@ -1,0 +1,13 @@
+Re-extracting code files in . (no LLM needed)...
+  AST extraction: 58/58 uncached files (100%) [10 workers]
+  warning: 41 source file(s) produced zero nodes and are absent from the graph: settings.json, metadata.json, metadata.json, metadata.json, metadata.json (+36 more). A re-run will retry them (empties are no longer cached); if it persists, please report the file(s) (#1666).
+  warning: 6 file(s) had syntax errors and may be partially extracted: tilesets/forest-top-down-tileset-pixel-art/Tiled_files/Water_detilazation2.tsx (first error at line 1), tilesets/mapas/cave-tileset-top-down-pixel-art/Tiled_files/Water_detilazation2.tsx (first error at line 1), tilesets/mapas/cursed-land-top-down-pixel-art-tileset/Tiled_files/Water_detilazation2.tsx (first error at line 1), tilesets/mapas/desert-tileset-top-down-pixel-art/Tiled_files/Water_detilazation2.tsx (first error at line 1), tilesets/mapas/glowing-cave-top-down-tileset-2d-pixel-art/Tiled_files/Water_detilazation2.tsx (first error at line 1) (+1 more) (#2551)
+[graphify watch] community set changed since labeling (802 saved labels, 803 communities now; renamed 2 community(ies) by their hub). Run `graphify label` to refresh names with the LLM.
+[graphify] backed up curated graph (6 files) -> 2026-10-02/
+Graph has 7091 nodes (above 5000 limit). Building aggregated community view...
+graph.html written (aggregated: 803 community nodes, 28 cross-community edges)
+Tip: run with --obsidian for full node-level detail.
+[graphify watch] Rebuilt: 7091 nodes, 6872 edges, 803 communities
+[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in graphify-out
+Code graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.
+Tip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.

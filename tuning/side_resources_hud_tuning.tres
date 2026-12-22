@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3 uid="uid://c48qdqjbi74g5"]
+
+[ext_resource type="Script" uid="uid://dvy0oafr0oiok" path="res://scripts/ui/side_resources_hud_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+mana_height = 26.0
+cost_icons = false
+show_mana = false
+gold_on_plate = true

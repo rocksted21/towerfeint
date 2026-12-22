@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cy45rfg4l2fp5"
+path="res://.godot/imported/ultiamte-02-16-tempo .mp3-6c86560b3a19d00cf2877f0ddaecebf3.mp3str"
+
+[deps]
+
+source_file="res://audio/Musicas/Herois/Vampire/ultiamte-02-16-tempo .mp3"
+dest_files=["res://.godot/imported/ultiamte-02-16-tempo .mp3-6c86560b3a19d00cf2877f0ddaecebf3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

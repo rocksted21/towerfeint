@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dbgnejdkq520l"]
+
+[ext_resource type="Script" uid="uid://xc10s07u5651" path="res://scenes/torres/tower.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://eptlq0xuts78" path="res://scenes/terrenos/chao_futurista.tscn" id="3_mp576"]
+[ext_resource type="Script" uid="uid://ds65xq2scdka4" path="res://scripts/effects/demon_tail_leash.gd" id="10_rabo"]
+[ext_resource type="Resource" uid="uid://detbbi0q2a1a5" path="res://tuning/demon_tail_leash.tres" id="11_rabo_tuning"]
+[ext_resource type="SpriteFrames" uid="uid://dnw7n5bj6u7mi" path="res://tilesets/torres_recorte/Torre_Infernal_MeleeBase_PixelLab/pilar_de_brasa_frames.tres" id="15_pilar_frames"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q1ivv"]
+
+[node name="TorreInfernalMeleeBase" type="Node2D" unique_id=228992278]
+z_index = 1
+script = ExtResource("1")
+tower_audio_id = "InfernalMeleeBase"
+metadata/_edit_horizontal_guides_ = [-75.0]
+
+[node name="chao_futurista" parent="." unique_id=2120566446 instance=ExtResource("3_mp576")]
+visible = false
+z_index = -2
+position = Vector2(-16, -48)
+
+[node name="torre1" type="Node2D" parent="." unique_id=1697839137]
+position = Vector2(8, 8)
+
+[node name="Nivel1" type="Node2D" parent="torre1" unique_id=1639437362]
+position = Vector2(0, -24)
+
+[node name="torre" type="Node2D" parent="torre1/Nivel1" unique_id=856635961]
+position = Vector2(-8, -8)
+scale = Vector2(0.75, 0.75)
+
+[node name="Sombra" type="Sprite2D" parent="torre1/Nivel1/torre" unique_id=1202699658]
+position = Vector2(0, 25)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("shadow_tex")
+
+[node name="PilarSprite" type="AnimatedSprite2D" parent="torre1/Nivel1/torre" unique_id=1377353319]
+sprite_frames = ExtResource("15_pilar_frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Tiro1" type="Area2D" parent="torre1/Nivel1" unique_id=1563235613]
+position = Vector2(-8, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="torre1/Nivel1/Tiro1" unique_id=1430273033]
+shape = SubResource("CircleShape2D_q1ivv")
+
+[node name="AtaqueProprio" type="Node2D" parent="torre1/Nivel1/Tiro1" unique_id=877314643]
+script = ExtResource("10_rabo")
+tuning = ExtResource("11_rabo_tuning")
+visual_sprite_path = NodePath("../../torre/PilarSprite")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=821513313]
+z_index = 100
+z_as_relative = false
+script = ExtResource("bar_guide")

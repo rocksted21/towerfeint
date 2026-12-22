@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="OrcBruteSwingTuning" format=3 uid="uid://u3r2mvfpjqkv"]
+
+[ext_resource type="Script" uid="uid://be1cuhg6kwcme" path="res://scripts/effects/orc_brute_swing_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+contact_frame_by_level = PackedInt32Array(4, 4, 4)

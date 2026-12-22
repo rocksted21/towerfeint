@@ -1,0 +1,71 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://caaujbwyhumg7"]
+
+[ext_resource type="Texture2D" uid="uid://d01cxssen0yng" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/idle/00.png" id="frame_1"]
+[ext_resource type="Texture2D" uid="uid://c2gik2igotpfh" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/idle/01.png" id="frame_2"]
+[ext_resource type="Texture2D" uid="uid://xbtcdvj7a60u" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/idle/02.png" id="frame_3"]
+[ext_resource type="Texture2D" uid="uid://cerh57rc4d7i3" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/idle/03.png" id="frame_4"]
+[ext_resource type="Texture2D" uid="uid://hjxuqnjqfm4y" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/idle/04.png" id="frame_5"]
+[ext_resource type="Texture2D" uid="uid://bkf055pia7pbu" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/00.png" id="frame_6"]
+[ext_resource type="Texture2D" uid="uid://bqvb4w7nw507k" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/01.png" id="frame_7"]
+[ext_resource type="Texture2D" uid="uid://dv7f13mfwrq74" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/02.png" id="frame_8"]
+[ext_resource type="Texture2D" uid="uid://d4mtmwv6vwvn" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/03.png" id="frame_9"]
+[ext_resource type="Texture2D" uid="uid://bphtb6auyvwid" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/04.png" id="frame_10"]
+[ext_resource type="Texture2D" uid="uid://j8488snjlux1" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/05.png" id="frame_11"]
+[ext_resource type="Texture2D" uid="uid://484btwrlupfh" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/06.png" id="frame_12"]
+[ext_resource type="Texture2D" uid="uid://crs10b5te6ctw" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/07.png" id="frame_13"]
+[ext_resource type="Texture2D" uid="uid://b47g36ldw2t72" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel1_PixelLab/south_animations/attack/08.png" id="frame_14"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("frame_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_14")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("frame_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("frame_5")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}]

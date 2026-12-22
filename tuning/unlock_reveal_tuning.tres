@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="UnlockRevealTuning" format=3]
+
+[ext_resource type="Script" uid="uid://saf5lbeh1maa0" path="res://scripts/progression/unlock_reveal/unlock_reveal_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

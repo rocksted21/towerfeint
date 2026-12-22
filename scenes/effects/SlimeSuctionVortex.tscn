@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cnyvyug31p1he"]
+
+[ext_resource type="Texture2D" uid="uid://0b8sggn40k2y" path="res://FX/kenney_particle_pack/light_02.png" id="2_brilho"]
+
+[sub_resource type="Gradient" id="Gradient_gota"]
+colors = PackedColorArray(0.45, 0.95, 0.5, 0.9, 0.2, 0.6, 0.3, 0)
+
+[sub_resource type="Gradient" id="Gradient_brilho"]
+colors = PackedColorArray(0.75, 1, 0.8, 0.5, 0.3, 0.8, 0.45, 0)
+
+[node name="SlimeSuctionVortex" type="Node2D" unique_id=1031667183]
+
+[node name="Vortice" type="CPUParticles2D" parent="." unique_id=1875903516]
+amount = 14
+lifetime = 0.55
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 46.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 10.0
+radial_accel_min = -240.0
+radial_accel_max = -150.0
+tangential_accel_min = 60.0
+tangential_accel_max = 130.0
+scale_amount_min = 3.0
+scale_amount_max = 5.0
+color_ramp = SubResource("Gradient_gota")
+
+[node name="Boca" type="CPUParticles2D" parent="." unique_id=1209118098]
+amount = 6
+texture = ExtResource("2_brilho")
+lifetime = 0.35
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 14.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 6.0
+radial_accel_min = -90.0
+radial_accel_max = -40.0
+scale_amount_min = 0.06
+scale_amount_max = 0.12
+color_ramp = SubResource("Gradient_brilho")

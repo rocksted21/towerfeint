@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://d03n455ba7n0"]
+
+[ext_resource type="Script" uid="uid://5cjqrq4vg0oa" path="res://scenes/Projectiles/projectile_slime.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://bhfr1tdwrix2k" path="res://FX/kenney_particle_pack/circle_02.png" id="1_bola"]
+[ext_resource type="Texture2D" uid="uid://c6gmte2iv70fs" path="res://FX/kenney_particle_pack/smoke_04.png" id="2_smoke"]
+[ext_resource type="Texture2D" uid="uid://brfidlhsuc366" path="res://FX/Effect and Bullet 16x16/Green Effect and Bullet 16x16.png" id="4_vehma"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_57lgv"]
+atlas = ExtResource("4_vehma")
+region = Rect2(176, 160, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m817g"]
+atlas = ExtResource("4_vehma")
+region = Rect2(160, 160, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ysjks"]
+atlas = ExtResource("4_vehma")
+region = Rect2(192, 160, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1ivv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_57lgv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m817g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ysjks")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="ProjectileSlimeCatapulta" type="Node2D" unique_id=1236655070]
+z_index = 1
+script = ExtResource("0_script")
+impact_tint = Color(0.3, 0.62, 0.28, 0.95)
+impact_scale = 1.9
+metadata/travel_arc_height = 42.0
+metadata/travel_wobble_amplitude = 4.0
+metadata/travel_wobble_cycles = 0.75
+
+[node name="Bola" type="CPUParticles2D" parent="." unique_id=1985945039]
+visible = false
+texture = ExtResource("1_bola")
+lifetime = 0.26
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 8.0
+scale_amount_min = 0.13
+scale_amount_max = 0.19
+color = Color(0.33, 0.66, 0.3, 0.98)
+
+[node name="Rastro" type="CPUParticles2D" parent="." unique_id=1488598648]
+amount = 9
+texture = ExtResource("2_smoke")
+lifetime = 0.6
+direction = Vector2(-1, 0)
+spread = 22.0
+gravity = Vector2(0, 90)
+initial_velocity_min = 14.0
+initial_velocity_max = 38.0
+scale_amount_min = 0.02
+scale_amount_max = 0.06
+color = Color(0.22, 0.5, 0.24, 0.6)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=744280163]
+rotation = -1.5707964
+sprite_frames = SubResource("SpriteFrames_q1ivv")
+autoplay = "default"
+frame_progress = 0.84357184

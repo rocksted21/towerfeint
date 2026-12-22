@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cvqmlie7obvb4"]
+
+[ext_resource type="TileSet" uid="uid://pwia7wjc1lo3" path="res://tilesets/treasures.tres" id="1_l0oeu"]
+[ext_resource type="Texture2D" uid="uid://d2shbfbq2nm5e" path="res://tilesets/glade-objects-top-down-pixel-art/PNG/Objects_separated/Assets_shadow/Idols_grass_shadow6.png" id="2_ie0vk"]
+[ext_resource type="TileSet" uid="uid://dishuouvx6mnq" path="res://tilesets/Glowing_Objects.tres" id="3_5b56r"]
+[ext_resource type="Texture2D" path="res://tilesets/enemys/slime-padrao/PNG/Slime1/Idle/Slime1_Idle_full.png" id="4_slime"]
+[ext_resource type="Texture2D" path="res://tilesets/enemys/skeletons-character-sprite-pack/PNG/Skeleton1/Idle/Skeleton1_Idle_full.png" id="5_skeleton"]
+[ext_resource type="Texture2D" path="res://tilesets/enemys/lizardmen-pixel-art-character-sprite-pack/PNG/Lizardman1/Idle/Lizardman1_Idle_full.png" id="6_lizard"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d4qfw"]
+
+[node name="EventMarker" type="Node2D" unique_id=1029686987]
+z_as_relative = false
+
+[node name="IconGold" type="Sprite2D" parent="." unique_id=1267003215]
+visible = false
+
+[node name="TileMapLayer" type="TileMapLayer" parent="IconGold" unique_id=932563992]
+position = Vector2(-7, 5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 1, 0, 0, 0, 0, 0, 0, 0)
+tile_set = ExtResource("1_l0oeu")
+
+[node name="IconTower1" type="Sprite2D" parent="." unique_id=1080254442]
+visible = false
+
+[node name="IdolsGrassShadow6" type="Sprite2D" parent="IconTower1" unique_id=20709289]
+texture = ExtResource("2_ie0vk")
+
+[node name="IconTower2" type="Sprite2D" parent="." unique_id=1868386521]
+visible = false
+
+[node name="TileMapLayer" type="TileMapLayer" parent="IconTower2" unique_id=1109260065]
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 255, 255, 0, 0, 2, 0, 15, 0, 0, 0)
+tile_set = ExtResource("3_5b56r")
+
+[node name="IconWave" type="Sprite2D" parent="." unique_id=1812334479]
+visible = false
+
+[node name="Esqueleto" type="Sprite2D" parent="IconWave" unique_id=937693482]
+position = Vector2(11, -1)
+texture = ExtResource("5_skeleton")
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 64)
+
+[node name="SlimePadrao" type="Sprite2D" parent="IconWave" unique_id=1534995282]
+position = Vector2(-10, 0)
+texture = ExtResource("4_slime")
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 64)
+
+[node name="Lizardman" type="Sprite2D" parent="IconWave" unique_id=866434827]
+position = Vector2(0, -2)
+texture = ExtResource("6_lizard")
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 64)
+metadata/_edit_lock_ = true
+
+[node name="conexao" type="Area2D" parent="." unique_id=2045697279]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="conexao" unique_id=1358476686]
+shape = SubResource("CircleShape2D_d4qfw")

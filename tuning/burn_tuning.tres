@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="BurnTuning" format=3]
+
+[ext_resource type="Script" path="res://scripts/troops/burn_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+base_seconds = 3.0
+per_level_seconds = 1.0
+damage_per_tick = 1

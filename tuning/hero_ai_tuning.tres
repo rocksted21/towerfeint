@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rituals/hero_ai/hero_ai_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+mine_invest_spacing_seconds = 12.0
+mine_max_danger = 0.3
+mine_profit_margin_turns = 1

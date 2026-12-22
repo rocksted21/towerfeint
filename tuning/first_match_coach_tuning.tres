@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="FirstMatchCoachTuning" format=3]
+
+[ext_resource type="Script" uid="uid://blu24bu7gmn4u" path="res://scripts/ui/first_match/first_match_coach_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")

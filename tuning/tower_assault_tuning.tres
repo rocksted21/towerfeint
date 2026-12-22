@@ -1,0 +1,11 @@
+[gd_resource type="Resource" format=3 uid="uid://b1dms2mm2pef5"]
+
+[ext_resource type="Script" uid="uid://bdhwj30soi7kq" path="res://scripts/towers/tower_assault_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+regen_per_second = 0.0
+bar_width = 26.0
+bar_height = 10.0
+bar_offset = Vector2(0, 6)
+attack_seconds = 4.5

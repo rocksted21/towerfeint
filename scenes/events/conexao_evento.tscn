@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dwsmxmd2ypxd3"]
+
+[ext_resource type="Texture2D" uid="uid://dgve34eq8ciek" path="res://FX/kenney_particle_pack/spark_07.png" id="1_ejvpt"]
+[ext_resource type="Script" uid="uid://dwnpfv67iip6a" path="res://scripts/events/conexao_evento.gd" id="2_conx"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[sub_resource type="Curve" id="Curve_taper"]
+_data = [Vector2(0, 0.2), 0.0, 0.0, 0, 0, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.15), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_core"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 1, 1, 0, 0.9, 0.97, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_arc"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.55, 0.8, 1, 1, 0.35, 0.55, 1, 0)
+
+[node name="Conexao_evento" type="Node2D" unique_id=438149199]
+z_index = 2
+script = ExtResource("2_conx")
+
+[node name="Feixe" type="CPUParticles2D" parent="." unique_id=1641268629]
+z_index = 1
+material = SubResource("CanvasItemMaterial_add")
+amount = 11
+texture = ExtResource("1_ejvpt")
+lifetime = 0.4
+randomness = 1.0
+lifetime_randomness = 0.25
+emission_shape = 3
+emission_rect_extents = Vector2(56, 0.5)
+gravity = Vector2(0, 0)
+angle_min = 90.0
+angle_max = 90.0
+scale_amount_min = 0.04
+scale_amount_max = 0.07
+scale_amount_curve = SubResource("Curve_taper")
+color_ramp = SubResource("Gradient_core")
+
+[node name="Faiscas" type="CPUParticles2D" parent="." unique_id=1641268630]
+z_index = 2
+material = SubResource("CanvasItemMaterial_add")
+amount = 22
+texture = ExtResource("1_ejvpt")
+lifetime = 0.11
+explosiveness = 0.15
+randomness = 1.0
+lifetime_randomness = 0.85
+emission_shape = 3
+emission_rect_extents = Vector2(58, 1.5)
+gravity = Vector2(0, 0)
+angle_min = 87.0
+angle_max = 93.0
+scale_amount_min = 0.018
+scale_amount_max = 0.045
+scale_amount_curve = SubResource("Curve_taper")
+color_ramp = SubResource("Gradient_arc")
+
+[node name="Estalo" type="CPUParticles2D" parent="." unique_id=1641268631]
+z_index = 2
+material = SubResource("CanvasItemMaterial_add")
+amount = 4
+texture = ExtResource("1_ejvpt")
+lifetime = 0.09
+explosiveness = 0.2
+randomness = 1.0
+lifetime_randomness = 0.9
+emission_shape = 3
+emission_rect_extents = Vector2(52, 0.5)
+gravity = Vector2(0, 0)
+angle_min = 90.0
+angle_max = 90.0
+scale_amount_min = 0.05
+scale_amount_max = 0.1
+color_ramp = SubResource("Gradient_arc")

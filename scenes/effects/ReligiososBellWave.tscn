@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c4gwifw1g4dx" path="res://scripts/effects/tower_upgrade_shockwave.gd" id="1_wave"]
+[ext_resource type="Texture2D" uid="uid://wwv72dwi3y5r" path="res://FX/light_ocluder.jpg" id="2_tex"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[sub_resource type="Curve" id="Curve_anel"]
+_data = [Vector2(0, 0.05), 0.0, 0.0, 1, 1, Vector2(0.25, 0.75), 0.0, 0.0, 1, 1, Vector2(1, 1), 0.0, 0.0, 1, 1]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_anel"]
+offsets = PackedFloat32Array(0, 0.15, 0.6, 1)
+colors = PackedColorArray(1, 0.98, 0.85, 0.9, 1, 0.86, 0.35, 0.7, 0.96, 0.7, 0.2, 0.35, 0.9, 0.6, 0.15, 0)
+
+[sub_resource type="Gradient" id="Gradient_poeira"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(1, 0.9, 0.55, 0.8, 1, 0.8, 0.4, 0)
+
+[node name="ReligiososBellWave" type="Node2D"]
+script = ExtResource("1_wave")
+
+[node name="Anel" type="CPUParticles2D" parent="."]
+material = SubResource("CanvasItemMaterial_add")
+emitting = false
+amount = 14
+texture = ExtResource("2_tex")
+lifetime = 0.55
+one_shot = true
+explosiveness = 1.0
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 4.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 90.0
+initial_velocity_max = 130.0
+damping_min = 120.0
+damping_max = 190.0
+scale_amount_min = 0.06
+scale_amount_max = 0.13
+scale_amount_curve = SubResource("Curve_anel")
+color_ramp = SubResource("Gradient_anel")
+
+[node name="Poeira" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 8
+texture = ExtResource("2_tex")
+lifetime = 0.45
+one_shot = true
+explosiveness = 0.9
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 10.0
+spread = 180.0
+gravity = Vector2(0, -20)
+initial_velocity_min = 10.0
+initial_velocity_max = 45.0
+damping_min = 40.0
+damping_max = 90.0
+scale_amount_min = 0.02
+scale_amount_max = 0.05
+color_ramp = SubResource("Gradient_poeira")

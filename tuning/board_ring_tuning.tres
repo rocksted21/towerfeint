@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BoardRingTuning" format=3 uid="uid://d4kd4wkya10og"]
+
+[ext_resource type="Script" uid="uid://c6rjgruh5mkp2" path="res://scripts/ui/board_ring/board_ring_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+build_angles = null
+tower_angles = null
+hero_angles = null
+capture_angles = null
+base_angles = null
+call_body = "erga sua torre no azul"
+call_hint = "mana só enche com o herói em casa"

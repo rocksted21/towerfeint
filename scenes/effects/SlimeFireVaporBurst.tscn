@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+; VAPOR DE FOGO do Slime Padrão nível 3 (melee_base, ver TroopCombat.
+; _spawn_slime_padrao_bite_vfx) — "faz 5 vapor de fogo sairem do chão indo
+; pra cima", mesma leitura do print (colunas de fogo, não uma bola só).
+; Estouro de UM golpe (script imp_burst.gd, one-shot + sumiço em alpha).
+;
+; Mesma composição do esporo do nv1 (5 direções, leque estreito) só que
+; pra cima E de fogo — o par visual do BURN_STATUS que este nível aplica
+; (ver SLIME_PADRAO_BURN_DURATION em troop_combat.gd).
+;
+; ATENÇÃO — comentário em .tscn é ";", NUNCA "##". E CPUParticles2D sem
+; texture no Godot 4 é um quadrado de 1x1 pixel, ou seja, invisível.
+
+[ext_resource type="Script" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://c38vpbvfxmu6a" path="res://FX/kenney_particle_pack/flame_03.png" id="2_coluna"]
+[ext_resource type="Texture2D" uid="uid://br8negvgqiaju" path="res://FX/kenney_particle_pack/smoke_01.png" id="3_fumaca"]
+
+; As 5 colunas de vapor de fogo, cada uma nascendo com um pequeno atraso
+; (randomness alto) pra não subirem todas no mesmo instante — lê como
+; "colunas irrompendo em sequência", igual ao print.
+[node name="SlimeFireVaporBurst" type="Node2D"]
+z_index = 1
+script = ExtResource("1_script")
+
+[node name="Colunas" type="CPUParticles2D" parent="."]
+amount = 2
+texture = ExtResource("2_coluna")
+lifetime = 0.45
+one_shot = true
+explosiveness = 0.75
+randomness = 0.4
+emission_shape = 3
+emission_rect_extents = Vector2(9, 1)
+direction = Vector2(0, -1)
+spread = 6.0
+gravity = Vector2(0, -70)
+initial_velocity_min = 30.0
+initial_velocity_max = 55.0
+scale_amount_min = 0.06
+scale_amount_max = 0.1
+color = Color(1.0, 0.55, 0.15, 0.95)
+
+; Fumaça escura logo atrás das colunas, mais lenta.
+[node name="Fumaca" type="CPUParticles2D" parent="."]
+amount = 3
+texture = ExtResource("3_fumaca")
+lifetime = 0.6
+one_shot = true
+explosiveness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(9, 1)
+direction = Vector2(0, -1)
+spread = 12.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 12.0
+initial_velocity_max = 24.0
+scale_amount_min = 0.03
+scale_amount_max = 0.06
+color = Color(0.35, 0.25, 0.2, 0.45)

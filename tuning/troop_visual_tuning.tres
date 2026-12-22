@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TroopVisualTuning" format=3 uid="uid://bhhncbok1a7ha"]
+
+[ext_resource type="Script" uid="uid://u7bhchwmpbi4" path="res://scripts/troops/troop_visual_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+level_1_base_scale = 1.0
+level_2_base_scale = 1.0
+level_3_base_scale = 1.0
+especial_scale = 1.0
+tipos_escala_propria = PackedStringArray("monge")

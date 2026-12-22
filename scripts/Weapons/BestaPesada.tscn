@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://ckefcsjrtpnct"]
+
+[ext_resource type="Script" uid="uid://c3f02sjs8xhea" path="res://Scripts/WeaponAudioProfile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bc0tivjcxsh7a" path="res://Tilesets/conteudo_chests/Bau_Armas/bow-and-crossbow-pixel-art-icons/PNG/Transperent/Icon44_no_effect.png" id="3_2myd6"]
+[ext_resource type="Texture2D" uid="uid://b5dbeaxmyp382" path="res://Tilesets/conteudo_chests/Bau_Armas/bow-and-crossbow-pixel-art-icons/PNG/Transperent/Icon44.png" id="4_6gmxk"]
+[ext_resource type="PackedScene" path="res://Scenes/Projectiles/Projectile_BestaPesada.tscn" id="proj_scene"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3e1df"]
+atlas = ExtResource("3_2myd6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cso6i"]
+atlas = ExtResource("4_6gmxk")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gut40"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3e1df")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cso6i")
+}],
+"loop": 1,
+"name": &"reforged_upado",
+"speed": 5.0
+}]
+
+[node name="BestaPesada" type="Node2D" unique_id=1787565670]
+script = ExtResource("1")
+item_id = "besta_pesada"
+projectile_scene = ExtResource("proj_scene")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=895650422]
+sprite_frames = SubResource("SpriteFrames_gut40")
+animation = &"reforged_upado"

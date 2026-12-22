@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://k5pv0oej2gwf"]
+
+[ext_resource type="Script" uid="uid://d3e6f4n0srbol" path="res://scenes/Projectiles/impacto_chao_altar_demonio.gd" id="1_script"]
+
+[sub_resource type="Gradient" id="Gradient_impact"]
+offsets = PackedFloat32Array(0, 0.982659)
+colors = PackedColorArray(1, 0.38039216, 0.078431375, 0.8509804, 1, 0.38039216, 0.078431375, 0)
+
+[node name="ImpactoChaoAltarDemonio" type="Node2D" unique_id=1421805352]
+z_index = -1
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="ImpactFire" type="CPUParticles2D" parent="." unique_id=383384096]
+z_index = -2
+emitting = false
+amount = 10
+lifetime = 0.5
+local_coords = true
+spread = 40.0
+gravity = Vector2(0, -14)
+initial_velocity_min = 6.0
+initial_velocity_max = 18.0
+scale_amount_min = 4.0
+scale_amount_max = 8.0
+color = Color(1, 0.45, 0.1, 0.9)
+color_ramp = SubResource("Gradient_impact")

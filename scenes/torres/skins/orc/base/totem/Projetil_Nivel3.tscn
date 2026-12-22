@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c6ljv336vcijx"]
+
+[ext_resource type="TileSet" uid="uid://jiy81ofylx4p" path="res://tilesets/Armor_Weapons.tres" id="1_x5x7h"]
+
+[node name="ProjectileArcoIniciante" type="Node2D" unique_id=1912076286]
+
+[node name="shield" type="TileMapLayer" parent="." unique_id=855829342]
+tile_map_data = PackedByteArray(0, 0, 255, 255, 0, 0, 4, 0, 31, 0, 20, 0, 0, 0)
+tile_set = ExtResource("1_x5x7h")

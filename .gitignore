@@ -1,0 +1,28 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local credentials and generated exports
+.godot/
+.claude/
+android/
+export_credentials.cfg
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+.env
+.env.*
+*.apk
+*.aab
+.DS_Store
+
+# Original art archives and editable source files
+*.zip
+*.7z
+*.rar
+*.psd
+*.psb
+node_modules/
+__pycache__/

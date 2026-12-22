@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bujhjmc3kiy8f"
+path="res://.godot/imported/Out Of Code Intro.mp3-39b9a98c5a0e0fbdf0b94dd4c6c4895d.mp3str"
+
+[deps]
+
+source_file="res://audio/Musicas/Out Of Code Intro.mp3"
+dest_files=["res://.godot/imported/Out Of Code Intro.mp3-39b9a98c5a0e0fbdf0b94dd4c6c4895d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

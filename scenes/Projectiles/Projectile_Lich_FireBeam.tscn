@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://ci05jv0kiy6b2"]
+
+[ext_resource type="Texture2D" uid="uid://fo88d7sqdeac" path="res://FX/New_All_Fire_Bullet_Pixel_16x16/All_Fire_Bullet_Pixel_16x16_00.png" id="7_bj716"]
+
+[sub_resource type="Gradient" id="Gradient_rastro"]
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 0.9, 0.5, 0.9, 1, 0.5, 0.1, 0.7, 0.4, 0.06, 0.02, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g802x"]
+atlas = ExtResource("7_bj716")
+region = Rect2(220, 352, 44, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oacy6"]
+atlas = ExtResource("7_bj716")
+region = Rect2(264, 352, 44, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7in7p"]
+atlas = ExtResource("7_bj716")
+region = Rect2(308, 352, 44, 44)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mek4j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g802x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oacy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7in7p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 16.0
+}]
+
+[node name="ProjectileLichFireBeam" type="Node2D" unique_id=613153187]
+
+[node name="Rastro" type="CPUParticles2D" parent="." unique_id=22580910]
+amount = 11
+lifetime = 0.49
+randomness = 0.5
+emission_shape = 1
+emission_sphere_radius = 0.01
+direction = Vector2(1, -30)
+spread = 31.38
+gravity = Vector2(0, 0)
+initial_velocity_min = 111.74
+initial_velocity_max = 171.38
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color_ramp = SubResource("Gradient_rastro")
+
+[node name="Rastro2" type="CPUParticles2D" parent="." unique_id=2086807222]
+amount = 11
+lifetime = 0.49
+randomness = 0.5
+emission_shape = 1
+emission_sphere_radius = 0.01
+direction = Vector2(1, -30)
+spread = 31.38
+gravity = Vector2(0, 0)
+initial_velocity_min = 111.74
+initial_velocity_max = 171.38
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color_ramp = SubResource("Gradient_rastro")
+
+[node name="Pillar" type="AnimatedSprite2D" parent="." unique_id=134990349]
+position = Vector2(1, -1)
+sprite_frames = SubResource("SpriteFrames_mek4j")
+autoplay = "default"
+frame_progress = 0.6021599

@@ -1,0 +1,10 @@
+{
+  "saida": "tilesets/torres_recorte/Torre_Religiosos_Especial_Nivel1/personagem",
+  "cache": "work/especial-religiosos-n1-padre-2026-09-30/anim_n1",
+  "anims": {
+    "default": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/9f9f3652-dbfe-4245-9daa-49b571af0eac/animations/efdf2929-70ce-421b-95a5-769d29d4f76b/south/%d.png?t=1790807505513", "n": 9},
+    "attack": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/9f9f3652-dbfe-4245-9daa-49b571af0eac/animations/b8376bda-2ca2-4f9b-89a0-514fe9f89fe9/south/%d.png?t=1790807624737", "n": 9}
+  },
+  "cena": "scenes/torres/Torre_Religiosos_Especial.tscn",
+  "no_sprite": "torre1/Nivel1/Torre"
+}

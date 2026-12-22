@@ -1,0 +1,45 @@
+{
+	"layers": [
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 0,
+						"y": 6
+					},
+					"cell": {
+						"x": 1,
+						"y": -1
+					},
+					"local_pos": {
+						"x": 24.0,
+						"y": -8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Infernal_Especial_Nivel1/tile_001.png",
+					"region_size": {
+						"x": 80,
+						"y": 80
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": -8,
+						"y": 8
+					}
+				}
+			],
+			"name": "Nivel1",
+			"path": "torre1/Nivel1",
+			"position": {
+				"x": -30.0,
+				"y": 5.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "torre1/Nivel1",
+	"scene": "res://scenes/torres/Torre_Infernal_Especial.tscn"
+}

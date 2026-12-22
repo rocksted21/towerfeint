@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="SpriteFrames" path="res://scenes/herois/Natureza/sprites/natureza_frames.tres" id="frames"]
+[ext_resource type="Script" path="res://scripts/heroes/hero_anim_scene.gd" id="script"]
+
+[node name="Natureza" type="Node2D"]
+script = ExtResource("script")
+hero_key = "natureza"
+animation = "attack_side"
+flip_h = false
+fps = 12.0
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(4, 4)
+sprite_frames = ExtResource("frames")
+animation = &"attack_side"
+autoplay = "attack_side"
+
+[node name="ImpactPoint" type="Marker2D" parent="."]
+position = Vector2(102.0, 0)

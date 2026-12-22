@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="OrcBruteSwingTuning" format=3]
+
+[ext_resource type="Script" uid="uid://be1cuhg6kwcme" path="res://scripts/effects/orc_brute_swing_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+sprite_node_name = "Slime"
+weapon_node_name = ""
+contact_frame_by_level = PackedInt32Array(6, 6, 6)
+contact_frame_by_anim = {
+"attack_left@1": 5,
+"attack_left@2": 6,
+"attack_left@3": 6,
+"attack_right@1": 6,
+"attack_right@2": 6,
+"attack_right@3": 6,
+"attack_up@1": 5,
+"attack_up@2": 5,
+"attack_up@3": 6
+}
+attack_anim_up = "attack_up"
+attack_anim_left = "attack_left"
+attack_anim_right = "attack_right"
+contact_timeout = 1.0

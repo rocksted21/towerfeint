@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CoreGateTuning" format=3 uid="uid://ccujir2n2ein6"]
+
+[ext_resource type="Script" uid="uid://gcnqqdye8llw" path="res://scripts/rendering/core_gate_tuning.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://biqx112h74r84" path="res://scenes/NucleoP1.tscn" id="1_spn0t"]
+[ext_resource type="PackedScene" path="res://scenes/nucleos/NucleoInfernalOvo.tscn" id="2_shr8g"]
+[ext_resource type="PackedScene" path="res://scenes/nucleos/NucleoOrcTambor.tscn" id="3_hpqwf"]
+[ext_resource type="PackedScene" uid="uid://b0cplry5xr154" path="res://scenes/NucleoP2.tscn" id="4_jue2q"]
+[ext_resource type="PackedScene" path="res://scenes/nucleos/NucleoReligiososSacrario.tscn" id="5_1usly"]
+[ext_resource type="PackedScene" path="res://scenes/nucleos/NucleoSlimeNinho.tscn" id="6_11t5j"]
+[ext_resource type="PackedScene" path="res://scenes/nucleos/NucleoVampiroCalice.tscn" id="7_qgg64"]
+
+[resource]
+script = ExtResource("1_script")
+core_raise = 17.0
+bar_vertical_length = 40.0
+bar_vertical_offset = Vector2(-23, -6)

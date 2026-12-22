@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TowerBaselineTuning" format=3 uid="uid://wjpbn0mbs5qv"]
+
+[ext_resource type="Script" uid="uid://cmic3hkacaskx" path="res://scripts/towers/tower_baseline_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+target_marching_first = false

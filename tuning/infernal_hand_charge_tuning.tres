@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InfernalHandChargeTuning" format=3 uid="uid://b681gs2a3a0i8"]
+
+[ext_resource type="Script" uid="uid://bb4ycg16uvs1y" path="res://scripts/effects/infernal_hand_charge_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+swirl_px_by_level = PackedFloat32Array(0, 4, 8)
+ember_scale_by_level = PackedFloat32Array(0.85, 1.1, 1.35)
+flash_scale_by_level = PackedFloat32Array(0.9, 1.2, 1.55)
+burst_amount_by_level = PackedInt32Array(8, 14, 22)

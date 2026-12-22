@@ -1,0 +1,61 @@
+{
+  "character": {
+    "id": "e486e17a-233d-46cf-9ad5-1e0d36755250",
+    "name": "Idle",
+    "prompt": "Brand-new independent tower character; create from text only, with NO image reference and NOT as a state of another character. Archetype BASE (melee_base): compact upright short-range tower with a solid foot and no legs or hole underneath; simple Level 1 form, visible art about 32-34 px tall and at most 24 px wide within the 48x48 canvas, leaving at least 4 px clear margin. Concept: A narrow basalt pylon with a small ember brazier nested inside its top and one forward-facing fire aperture; simple first-tier, direct-fire tower. Keep it an early Level 1 build with room for later upgrades, not ornate or oversized. Infernal visual identity: soot-black metal and basalt, ember orange and molten red, bone-white details, ominous runic cuts. Low top-down pixel art, crisp readable 8-direction sprite, transparent background, no ground, no base plate, no baked shadow, no text.",
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "INFERNAL_BASE_02_-_Pilar-Idle.png",
+    "cell_size": {
+      "width": 60,
+      "height": 60
+    },
+    "sheet_size": {
+      "width": 540,
+      "height": 180
+    },
+    "columns": 9,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      },
+      {
+        "row": 1,
+        "type": "animation",
+        "frame_count": 9,
+        "animation": "Attack - Fire Whip Lash",
+        "animation_group_id": "a0cd3106-21e3-4989-ab44-2b936c25d308",
+        "direction": "south"
+      },
+      {
+        "row": 2,
+        "type": "animation",
+        "frame_count": 9,
+        "animation": "Idle - Rotating Fire Whip",
+        "animation_group_id": "ec54ba33-e409-49e2-a47b-bf1cfcc45713",
+        "direction": "south"
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-09-15T14:59:02.638111+00:00"
+}

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b5hbwe8desq4o"]
+
+[ext_resource type="Texture2D" uid="uid://bs8xfao8klq16" path="res://tilesets/mapas/mage-tower-top-down-pixel-art-asset-pack/PNG/Interior_objects.png" id="1_at5xd"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qdy5r"]
+texture = ExtResource("1_at5xd")
+9:7/size_in_atlas = Vector2i(3, 4)
+9:7/0 = 0
+12:7/size_in_atlas = Vector2i(6, 5)
+12:7/0 = 0
+3:6/size_in_atlas = Vector2i(3, 3)
+3:6/0 = 0
+3:6/0/texture_origin = Vector2i(0, 8)
+13:12/0 = 0
+17:13/size_in_atlas = Vector2i(1, 2)
+17:13/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0411q"]
+sources/0 = SubResource("TileSetAtlasSource_qdy5r")
+
+[node name="ProjectileSkull" type="Node2D" unique_id=457184920]
+
+[node name="Skull" type="TileMapLayer" parent="." unique_id=1230946547]
+position = Vector2(-4, -3)
+scale = Vector2(0.5, 0.5)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 17, 0, 13, 0, 0, 0)
+tile_set = SubResource("TileSet_0411q")

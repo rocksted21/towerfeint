@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://6f662lup1hjh"]
+
+[ext_resource type="SpriteFrames" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Nivel2_Maos/south_animations.tres" id="1_frames"]
+[ext_resource type="PackedScene" uid="uid://eptlq0xuts78" path="res://scenes/terrenos/chao_futurista.tscn" id="2_chao"]
+[ext_resource type="Script" uid="uid://u473iefvsbur" path="res://scripts/towers/tower_bar_guide.gd" id="bar_guide"]
+[ext_resource type="Texture2D" uid="uid://c0m1t7bmc45w7" path="res://tilesets/sombras/sombra_torre.png" id="shadow_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_left"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_right"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_centro"]
+
+[node name="Nivel2" type="Node2D" unique_id=653385803]
+
+[node name="esquerda" type="Node2D" parent="." unique_id=1250784734]
+position = Vector2(0, 16)
+
+[node name="MaoEsquerda" type="Area2D" parent="esquerda" unique_id=1651121371]
+position = Vector2(-17, -40)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="esquerda/MaoEsquerda" unique_id=525751117]
+shape = SubResource("CircleShape2D_left")
+
+[node name="SombraEsquerda" type="Sprite2D" parent="esquerda" unique_id=889055427]
+position = Vector2(-16, -20)
+scale = Vector2(0.89, 0.89)
+texture = ExtResource("shadow_tex")
+
+[node name="SombraDireita" type="Sprite2D" parent="esquerda" unique_id=2016184164]
+position = Vector2(18, -20)
+scale = Vector2(0.89, 0.89)
+texture = ExtResource("shadow_tex")
+
+[node name="t1" type="AnimatedSprite2D" parent="esquerda" unique_id=771694391]
+position = Vector2(1, -48)
+sprite_frames = ExtResource("1_frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Direita" type="Node2D" parent="." unique_id=1223628487]
+position = Vector2(0, 16)
+
+[node name="Mao Direita" type="Area2D" parent="Direita" unique_id=374150800]
+position = Vector2(19, -40)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Direita/Mao Direita" unique_id=1155801697]
+shape = SubResource("CircleShape2D_right")
+
+[node name="chao_futurista" parent="." unique_id=1509420015 instance=ExtResource("2_chao")]
+visible = false
+z_index = -2
+position = Vector2(-32, -48)
+
+[node name="Centro" type="Area2D" parent="." unique_id=555714906]
+position = Vector2(1, -28)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Centro" unique_id=696269427]
+shape = SubResource("CircleShape2D_centro")
+
+[node name="BarraGuia" type="Node2D" parent="." unique_id=376734538]
+z_index = 100
+z_as_relative = false
+position = Vector2(48, 56)
+script = ExtResource("bar_guide")
+torre1_offset = Vector2(15, 16)

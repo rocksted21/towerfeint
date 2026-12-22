@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://demk5ai1bvdcd" path="res://scripts/arcane_feint_match.gd" id="2_match"]
+
+[node name="mapa_ilha" type="Node2D"]
+z_index = -3
+script = ExtResource("2_match")
+wide_central_lane = true
+island_map = true

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="NetMatchTuning" format=3 uid="uid://c27vl1eaha1o8"]
+
+[ext_resource type="Script" uid="uid://bve5ph153gccr" path="res://scripts/net/net_match_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+stream_window_max = 20
+stream_ack_timeout_seconds = 2.0
+debug_log_stream_stats = true

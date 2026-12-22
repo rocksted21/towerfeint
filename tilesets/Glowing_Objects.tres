@@ -1,0 +1,22 @@
+[gd_resource type="TileSet" format=3 uid="uid://dishuouvx6mnq"]
+
+[ext_resource type="Texture2D" uid="uid://bko7cwv0oyvxg" path="res://tilesets/glowing-cave-objects-pixel-art-asset-pack/Glowing_cave_objects.png" id="1_tbkmn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dtotu"]
+texture = ExtResource("1_tbkmn")
+14:4/size_in_atlas = Vector2i(5, 4)
+14:4/0 = 0
+14:0/size_in_atlas = Vector2i(5, 4)
+14:0/0 = 0
+15:33/size_in_atlas = Vector2i(4, 3)
+15:33/0 = 0
+15:33/0/texture_origin = Vector2i(8, 0)
+15:30/size_in_atlas = Vector2i(4, 3)
+15:30/0 = 0
+15:30/0/texture_origin = Vector2i(8, 0)
+2:15/size_in_atlas = Vector2i(3, 6)
+2:15/0 = 0
+2:15/0/texture_origin = Vector2i(-8, 0)
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_dtotu")

@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cq2glowvela2r0"]
+
+[ext_resource type="TileSet" uid="uid://b4pdxxupuylyg" path="res://tilesets/DG_Objetos.tres" id="2_art"]
+
+[node name="vela2" type="Node2D"]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+position = Vector2(0, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_art")

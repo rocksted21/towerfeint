@@ -1,0 +1,16 @@
+{
+ "saida": "tilesets/torres_recorte/Torre_Religiosos_Especial_Nivel1/personagem",
+ "cache": "work/especial-religiosos-n1-padre-2026-09-30/estatico_n1",
+ "anims": {
+  "default": {
+   "url": "local-%d.png",
+   "n": 9
+  },
+  "attack": {
+   "url": "local-%d.png",
+   "n": 9
+  }
+ },
+ "cena": "scenes/torres/Torre_Religiosos_Especial.tscn",
+ "no_sprite": "torre1/Nivel1/Torre"
+}

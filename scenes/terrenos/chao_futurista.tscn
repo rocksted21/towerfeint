@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://eptlq0xuts78"]
+
+[node name="chao_futurista" type="Node2D" unique_id=291688269]
+
+[node name="Chao" type="ColorRect" parent="." unique_id=1785561141]
+offset_right = 223.0
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(0.105882, 0.082353, 0.14902, 1)
+
+[node name="GradeV1" type="ColorRect" parent="." unique_id=510708485]
+offset_left = 31.5
+offset_right = 32.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeV2" type="ColorRect" parent="." unique_id=2030204506]
+offset_left = 63.5
+offset_right = 64.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeV3" type="ColorRect" parent="." unique_id=547742350]
+offset_left = 95.5
+offset_right = 96.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeV4" type="ColorRect" parent="." unique_id=955742499]
+offset_left = 127.5
+offset_right = 128.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeV5" type="ColorRect" parent="." unique_id=1736683157]
+offset_left = 159.5
+offset_right = 160.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeV6" type="ColorRect" parent="." unique_id=667011644]
+offset_left = 191.5
+offset_right = 192.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeV7" type="ColorRect" parent="." unique_id=1289157651]
+offset_left = 223.5
+offset_right = 224.5
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="GradeH1" type="ColorRect" parent="." unique_id=1616807486]
+offset_top = 31.5
+offset_right = 224.0
+offset_bottom = 32.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.1)
+
+[node name="BordaTopo" type="ColorRect" parent="." unique_id=2022611529]
+offset_right = 223.0
+offset_bottom = 2.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.5)
+
+[node name="BordaBase" type="ColorRect" parent="." unique_id=705296789]
+offset_top = 62.0
+offset_right = 223.0
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.5)
+
+[node name="BordaEsquerda" type="ColorRect" parent="." unique_id=1205557735]
+offset_right = 2.0
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.5)
+
+[node name="BordaDireita" type="ColorRect" parent="." unique_id=1754701051]
+offset_left = 222.0
+offset_right = 224.0
+offset_bottom = 64.0
+mouse_filter = 2
+color = Color(1, 0.827451, 0.419608, 0.5)

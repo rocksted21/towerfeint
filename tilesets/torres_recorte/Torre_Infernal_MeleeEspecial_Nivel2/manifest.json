@@ -1,0 +1,84 @@
+{
+	"layers": [
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 15,
+						"y": 33
+					},
+					"cell": {
+						"x": 0,
+						"y": 0
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": 8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Infernal_MeleeEspecial_Nivel2/tile_001.png",
+					"region_size": {
+						"x": 64,
+						"y": 48
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 8,
+						"y": 0
+					}
+				}
+			],
+			"name": "marca",
+			"path": "Nivel2/marca",
+			"position": {
+				"x": 0.0,
+				"y": -24.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		},
+		{
+			"cells": [
+				{
+					"atlas_coords": {
+						"x": 0,
+						"y": 0
+					},
+					"cell": {
+						"x": 0,
+						"y": 0
+					},
+					"local_pos": {
+						"x": 8.0,
+						"y": 8.0
+					},
+					"png": "tilesets/torres_recorte/Torre_Infernal_MeleeEspecial_Nivel2/tile_002.png",
+					"region_size": {
+						"x": 32,
+						"y": 32
+					},
+					"source_id": 0,
+					"texture_origin": {
+						"x": 8,
+						"y": 8
+					}
+				}
+			],
+			"name": "Caldeirola",
+			"path": "Nivel2/Caldeirola",
+			"position": {
+				"x": 0.0,
+				"y": -8.0
+			},
+			"scale": {
+				"x": 1.0,
+				"y": 1.0
+			},
+			"z_index": 0
+		}
+	],
+	"level_node": "Nivel2",
+	"scene": "res://scenes/torres/Torre_Infernal_MeleeEspecial.tscn"
+}

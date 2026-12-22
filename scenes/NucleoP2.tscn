@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b0cplry5xr154"]
+
+[ext_resource type="Texture2D" uid="uid://dqxxl2viy1oaa" path="res://tilesets/Aseprite/nucleoP2.png" id="1_nqt2w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nqt2w"]
+size = Vector2(20, 29)
+
+[node name="NucleoP2" type="Node2D" unique_id=560969950]
+
+[node name="Placeholder" type="ColorRect" parent="." unique_id=1132726732]
+visible = false
+offset_left = -14.0
+offset_top = -14.0
+offset_right = 14.0
+offset_bottom = 14.0
+mouse_filter = 2
+color = Color(1, 0.396078, 0.47451, 1)
+
+[node name="HitBox" type="Area2D" parent="." unique_id=331573173]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=1167344472]
+position = Vector2(0, -4.5)
+shape = SubResource("RectangleShape2D_nqt2w")
+
+[node name="NucleoP2" type="Sprite2D" parent="." unique_id=1567413124]
+position = Vector2(0, 0)
+texture = ExtResource("1_nqt2w")

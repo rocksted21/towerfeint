@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://dsa8ax7p7tkww"]
+
+[ext_resource type="Script" uid="uid://c02x8h3grrv7" path="res://scenes/Projectiles/ground_slam_effect.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://b1jpc8yvfbjya" path="res://scenes/Projectiles/ground_slam_shockwave.gd" id="2_shockwave"]
+
+[node name="GroundSlamEffect" type="Node2D" unique_id=1272573193]
+script = ExtResource("1_script")
+
+[node name="Shockwave" type="Node2D" parent="." unique_id=864019167]
+script = ExtResource("2_shockwave")
+
+[node name="Rubble" type="CPUParticles2D" parent="." unique_id=734392467]
+visible = false
+emitting = false
+amount = 9
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+randomness = 0.5
+emission_shape = 1
+emission_sphere_radius = 4.0
+direction = Vector2(0, -1)
+spread = 35.0
+gravity = Vector2(0, 420)
+initial_velocity_min = 70.0
+initial_velocity_max = 150.0
+angular_velocity_min = -200.0
+angular_velocity_max = 200.0
+scale_amount_min = 1.6
+scale_amount_max = 3.2
+
+[node name="Ring1" type="CPUParticles2D" parent="." unique_id=1421929495]
+visible = false
+emitting = false
+amount = 5
+lifetime = 0.4
+one_shot = true
+explosiveness = 1.0
+randomness = 0.3
+emission_shape = 6
+emission_ring_inner_radius = 6.0
+emission_ring_radius = 8.0
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 320)
+initial_velocity_min = 40.0
+initial_velocity_max = 70.0
+scale_amount_min = 1.4
+scale_amount_max = 2.4
+
+[node name="Ring2" type="CPUParticles2D" parent="." unique_id=2014997973]
+visible = false
+emitting = false
+amount = 7
+lifetime = 0.45
+one_shot = true
+explosiveness = 1.0
+randomness = 0.3
+emission_shape = 6
+emission_ring_inner_radius = 13.0
+emission_ring_radius = 16.0
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 320)
+initial_velocity_min = 45.0
+initial_velocity_max = 80.0
+scale_amount_min = 1.5
+scale_amount_max = 2.6
+
+[node name="Ring3" type="CPUParticles2D" parent="." unique_id=1719115399]
+visible = false
+emitting = false
+amount = 9
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+randomness = 0.3
+emission_shape = 6
+emission_ring_inner_radius = 20.0
+emission_ring_radius = 24.0
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 320)
+initial_velocity_min = 50.0
+initial_velocity_max = 90.0
+scale_amount_min = 1.6
+scale_amount_max = 2.8

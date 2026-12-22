@@ -1,0 +1,36 @@
+{
+  "group_id": "5fa1f811-76a6-4c85-b061-5f027babb70d",
+  "states": [
+    {
+      "character": {
+        "id": "83b4b356-85a4-47bd-83f5-7fb622a07b2c",
+        "name": "Idle",
+        "prompt": "Brand-new independent tower character; create from text only, with NO image reference and NOT as a state of another character. Archetype BASE (melee_base): compact upright short-range tower with a solid foot and no legs or hole underneath; simple Level 1 form, visible art about 32-34 px tall and at most 24 px wide within the 48x48 canvas, leaving at least 4 px clear margin. Concept: A narrow basalt pylon with a small ember brazier nested inside its top and one forward-facing fire aperture; simple first-tier, direct-fire tower. Keep it an early Level 1 build with room for later upgrades, not ornate or oversized. Infernal visual identity: soot-black metal and basalt, ember orange and molten red, bone-white details, ominous runic cuts. Low top-down pixel art, crisp readable 8-direction sprite, transparent background, no ground, no base plate, no baked shadow, no text.",
+        "size": {
+          "width": 72,
+          "height": 72
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-09-15T17:23:03.092215+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "south.png",
+          "south-east": "south-east.png",
+          "east": "east.png",
+          "north-east": "north-east.png",
+          "north": "north.png",
+          "north-west": "north-west.png",
+          "west": "west.png",
+          "south-west": "south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-09-15T17:31:30.880458"
+}

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/rituals/recording_script_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+first_bite_beat = 14
+bite_delay_seconds = 2.5
+fallback_seconds = 6.0
+ai_bluffs = false

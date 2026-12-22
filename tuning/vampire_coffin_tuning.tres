@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="OrcBruteSwingTuning" format=3 uid="uid://dtn041sj1ahju"]
+
+[ext_resource type="Script" uid="uid://be1cuhg6kwcme" path="res://scripts/effects/orc_brute_swing_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+sprite_node_name = "Caixao"
+weapon_node_name = ""
+contact_frame_by_level = PackedInt32Array(4, 4, 4)
+contact_frame_by_anim = {
+"attack_left@2": 3,
+"attack_right@2": 3,
+"walk_attack_left@2": 3,
+"walk_attack_right@2": 3
+}
+attack_anim_up = "attack_up"
+attack_anim_left = "attack_left"
+attack_anim_right = "attack_right"

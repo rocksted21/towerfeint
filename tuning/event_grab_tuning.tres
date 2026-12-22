@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EventGrabTuning" format=3]
+
+[ext_resource type="Script" uid="uid://baixqmry27a3y" path="res://scripts/events/event_grab_tuning.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+freeze_seconds = 2.0
+icon_offset = Vector2(0, -72)
+icon_rise_fraction = 0.28
+icon_overshoot = 0.35
+icon_exit_fraction = 0.18
+marker_fade_fraction = 0.45
+hop_height = 12.0
+hop_count = 2.0
+hop_squash = 0.12
+hero_grow = 0.06
+victory_anim_speed = 0.5
+burst_enabled = true
+burst_radius = 34.0
+burst_width = 3.0
+burst_seconds = 0.45

@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://diu4nw3tdeiv"]
+
+[ext_resource type="Script" uid="uid://lqa3714j1s8g" path="res://scenes/Tropas/Imp/imp_burst.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dowejojj2dwe0" path="res://FX/kenney_particle_pack/circle_05.png" id="2_circle"]
+[ext_resource type="Texture2D" uid="uid://cmap6xnqtxxa2" path="res://FX/kenney_particle_pack/fire_01.png" id="3_xn44c"]
+[ext_resource type="Texture2D" uid="uid://cdxcpj0v4vb36" path="res://FX/kenney_particle_pack/spark_05.png" id="4_spark"]
+
+[sub_resource type="Gradient" id="Gradient_flash"]
+colors = PackedColorArray(1, 0.95, 0.7, 0.95, 1, 0.45, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_fogo"]
+offsets = PackedFloat32Array(0, 0.39256197, 1)
+colors = PackedColorArray(1, 0.9, 0.5, 1, 1, 0.4, 0.08, 0.9, 0.5, 0.06, 0.02, 0)
+
+[sub_resource type="Gradient" id="Gradient_brasa"]
+colors = PackedColorArray(1, 0.8, 0.35, 1, 0.9, 0.25, 0.05, 0)
+
+[node name="ImpDeathBlast" type="Node2D" unique_id=1569917548]
+z_index = -1
+z_as_relative = false
+script = ExtResource("1_script")
+
+[node name="Flash" type="CPUParticles2D" parent="." unique_id=965146037]
+visible = false
+emitting = false
+texture = ExtResource("2_circle")
+lifetime = 0.22
+one_shot = true
+explosiveness = 1.0
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 6.0
+initial_velocity_max = 22.0
+scale_amount_min = 0.05
+scale_amount_max = 0.09
+color = Color(1, 0.95, 0.7, 0.95)
+color_ramp = SubResource("Gradient_flash")
+
+[node name="Fogo" type="CPUParticles2D" parent="." unique_id=1530589223]
+emitting = false
+amount = 9
+texture = ExtResource("3_xn44c")
+lifetime = 0.3
+one_shot = true
+explosiveness = 0.85
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, -40)
+initial_velocity_min = 24.0
+initial_velocity_max = 70.0
+scale_amount_min = 0.05
+scale_amount_max = 0.09
+color = Color(1, 0.6, 0.15, 1)
+color_ramp = SubResource("Gradient_fogo")
+
+[node name="Brasas" type="CPUParticles2D" parent="." unique_id=443542359]
+visible = false
+emitting = false
+texture = ExtResource("4_spark")
+lifetime = 0.5
+one_shot = true
+explosiveness = 0.95
+spread = 180.0
+gravity = Vector2(0, 90)
+initial_velocity_min = 40.0
+initial_velocity_max = 110.0
+scale_amount_min = 0.015
+scale_amount_max = 0.04
+color = Color(1, 0.8, 0.35, 1)
+color_ramp = SubResource("Gradient_brasa")

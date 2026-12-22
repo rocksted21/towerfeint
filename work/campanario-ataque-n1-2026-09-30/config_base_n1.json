@@ -1,0 +1,13 @@
+{
+  "saida": "tilesets/torres_recorte/Torre_Religiosos_MeleeBase_Nivel1/personagem",
+  "cache": "work/campanario-ataque-n1-2026-09-30/V3_personagem/quadros",
+  "anims": {
+    "default": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/b74dd58a-12d1-4ef0-b18b-8311f891f571/animations/818b5c28-e5c2-4246-81b1-945cdcce1aba/south/%d.png?t=1790781485858", "n": 9},
+    "attack": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/b74dd58a-12d1-4ef0-b18b-8311f891f571/animations/4f373d41-b8c7-4c52-9080-04c4fc715a00/south/%d.png?t=1790779194925", "n": 9},
+    "attack_up": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/b74dd58a-12d1-4ef0-b18b-8311f891f571/animations/8e382dc1-f8c4-4236-9c5f-e14a50a28276/north/%d.png?t=1790781034792", "n": 9},
+    "attack_left": {"url": "https://backblaze.pixellab.ai/file/pixellab-characters/6ad3528d-46f6-4d6e-b8b1-434c393314b7/b74dd58a-12d1-4ef0-b18b-8311f891f571/animations/940abe6d-310c-4e3f-adee-43f34ff49c37/south-west/%d.png?t=1790781316474", "n": 9}
+  },
+  "espelhos": {"attack_right": "attack_left"},
+  "cena": "scenes/torres/Torre_Religiosos_MeleeBase.tscn",
+  "no_sprite": "torre1/Nivel1/Torre"
+}

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://kykcddl6mtrx"]
+
+[ext_resource type="Script" uid="uid://bm3hn7lt5gtik" path="res://scenes/Projectiles/orc_boulder_impact.gd" id="1_script"]
+
+[sub_resource type="Curve" id="Curve_orcrock"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_orcrock"]
+offsets = PackedFloat32Array(0.22297297, 0.6486486, 1)
+colors = PackedColorArray(0.56, 0.48, 0.37, 1, 0.4, 0.34, 0.26, 0.8, 0.32, 0.27, 0.21, 0)
+
+[node name="OrcBoulderImpact" type="Node2D" unique_id=215997436]
+script = ExtResource("1_script")
+
+[node name="Particles" type="CPUParticles2D" parent="." unique_id=1627141019]
+emitting = false
+amount = 10
+lifetime = 0.35
+one_shot = true
+explosiveness = 1.0
+randomness = 0.4
+direction = Vector2(0, -1)
+spread = 105.0
+gravity = Vector2(0, 420)
+initial_velocity_min = 70.0
+initial_velocity_max = 165.0
+angular_velocity_min = -220.0
+angular_velocity_max = 220.0
+scale_amount_min = 2.0
+scale_amount_max = 3.0
+scale_amount_curve = SubResource("Curve_orcrock")
+color_ramp = SubResource("Gradient_orcrock")

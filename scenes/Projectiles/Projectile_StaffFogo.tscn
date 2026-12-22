@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+; Projétil do Cajado de Fogo — bola quente com fagulhas subindo (gravidade negativa no rastro).
+;
+; PLACEHOLDER visual, 100% PARTÍCULA — sem nenhuma arte externa. Duas
+; camadas: "Core" (a cabeça do projétil, presa nele — local_coords ON) e
+; "Trail" (o rastro que fica pra trás no mundo — local_coords OFF).
+; Usado via WeaponAudioProfile.projectile_scene (ver Weapons/StaffFogo.tscn)
+; + CombatManager._resolve_player_projectile_scene. Pra trocar por arte de
+; verdade depois, é só pôr um AnimatedSprite2D aqui — Projectile.gd toca
+; qualquer AnimatedSprite2D que encontrar, em qualquer profundidade.
+;
+; POR QUE PARTÍCULA E NÃO SPRITE TINGIDO (era assim antes, e é o bug de
+; "o projétil do Beholder/Vampiro não aparece"): a versão antiga
+; reaproveitava dois frames de espinho de chão (Spikes.png) e tentava
+; diferenciar as armas com "modulate". Só que modulate MULTIPLICA a cor —
+; em cima de um sprite laranja (R alto, B ~0) nenhum roxo/azul/verde
+; sobrevive, sai tudo laranja-avermelhado do mesmo tamanho de sempre,
+; indistinguível do cenário. "color" de partícula é cor final de verdade,
+; então cada arma sai na cor dela e dá pra ver de relance.
+;
+; ATENÇÃO — COMENTÁRIO EM .tscn É ";", NUNCA "##": o parser de cena do
+; Godot engole em silêncio todas as propriedades que vierem depois de uma
+; linha "##" dentro de um bloco [node] (era assim que o "modulate" antigo
+; sumia sem erro nenhum no console).
+
+[node name="ProjectileStaffFogo" type="Node2D"]
+
+[node name="Core" type="CPUParticles2D" parent="."]
+emitting = true
+amount = 9
+lifetime = 0.16
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0
+initial_velocity_max = 16
+scale_amount_min = 9
+scale_amount_max = 13
+color = Color(1, 0.85, 0.35, 1)
+
+[node name="Trail" type="CPUParticles2D" parent="."]
+emitting = true
+amount = 17
+lifetime = 0.35
+local_coords = false
+direction = Vector2(-1, 0)
+spread = 20.0
+gravity = Vector2(0, -30)
+initial_velocity_min = 36
+initial_velocity_max = 76
+scale_amount_min = 2.8
+scale_amount_max = 6.8
+color = Color(1, 0.42, 0.12, 0.85)

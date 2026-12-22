@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://tilesets/torres_recorte/Torre_Infernal_Alcance_Lineless/south.png" id="1_south"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_south")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_south")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 1.0
+}]
